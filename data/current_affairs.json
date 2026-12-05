@@ -1,12 +1,544 @@
 {
- "updated": "2026-12-04 02:24 UTC",
+ "updated": "2026-12-05 09:37 UTC",
  "items": [
+  {
+   "d": "2026-12-05",
+   "c": "Defence",
+   "h": "1971 War Jointness Before Theaterization",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YLXNMQlRLTF9rNWhyUWFkWlpLNVFYUDM0STNZc2NyLXdBUjRlU2VaZkpsVzZiVWJCX2ZJSXphUmpnV05paHFQVmIwUXZNbGRfZmEyam5XRkhuOTNwbFc1b2R1ZUZDbWhNZ1ZmRklSVjQ4RTJOTHc?oc=5",
+   "s": "DefenceXP"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Defence",
+   "h": "Two IAF officers win awards at Australian Defence College",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVmd3cXVKM05aSy1ZTG9ZR2xwNXpxQWJ2clNmNFVsMGNqWU5TUnhzUEVaSHlHSlQ0emdacVktUTFuWWZ1RDAtNlQ1QzBBMi1tVUVyX1N0dUpaRlA5NVM3QmtTOXNQbjJueXFzcW5zYWVVYXlwZHhpT3ZUU20zNk9WVzN4UllwYjFEdFhFMQ?oc=5",
+   "s": "Telangana Today"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "SC To Examine Law On Appointment Of Election Commissioners, Forms 5-Judge Bench",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVF8ta3FjU21aVHREU1NwMWJuMUY3bnZVc1JKM2VGaHdwR3NKYzNqaVYwSzF2NWhEZXZlQnNDRWcycjkxY1Z2MGlEZ0VHT0RWQnBXcV81QzRLbnVtYlBpQTRCOTZuazdHN1RYdTV3ZVRmQnV2VFRqMno4VXpzYnpZa0NGTmZMREo1RmIwMm5taXpPaGRVMVMtdTVXTTlMel92OXZRc25mRFVxbjBYVUlCR0gxUlVWV0I3dVlpMQ?oc=5",
+   "s": "NDTV Profit"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "SC Constitution bench to hear pleas against CEC, EC appointment law on December 8",
+   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQN2dYTUU5djhMamY4YmtVZmlVQkt0eVh6QktVZmhNejJzajUxdS1QeE4wOXR2RFdac01YczV6cTRZVUFxajhVN0JHRm5Pb003ZHotcGN4WWI5TG1TVHNoTm55eE9uQ2gxaUZTVFB2SlJwTVczOTZ6OUQ0aWdmVEtNazNhUEVwZ0c0WHV0eUtOa0lwR3QyUXJUN1ZIb0dXMVZrWFpkOUI2NTg5RzZTaWNRdVlPRWtURTBWY0FJRHYzS0tyMmE1bF9NRWdLTjIweWhMcXJ0RmxqZjJkUWhUQzl1S1dFbUxneTdqQnM1RGpGdkXSAfYBQVVfeXFMTkpFNjdTNVgtdGNpd3YzS2RwVE1Wc0IydWpEXzBUUjZmQ0hjN1YwajJ0cEZIcWVaelJDRk95dWpyVzdRNU1uMTBoVWRxZXE4ZWZvM1VvYnFhUWF2bDV3Q0tCVVNnZ2ZPYWUyU0RXeDJmRW50OTR5OF9DbFFVazl2RWlpTU1QVkw1b2VrSDVuQUlyN1dJMEJnRElxNUxFOFFEblhHVHAxMlVycEJPeWdIUEJ5TXp0SFVycFhCYjl2TG9nSFFJRVZJVFpfaHlLOEZpRnlTanQ0XzhXbVlSUFpiVmxHVFVETV9qX1lxLTAwZ2g5cWN1YzV3?oc=5",
+   "s": "The Economic Times"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Environment",
+   "h": "Four cheetah cubs born at Kuno National Park on International Cheetah Day",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNHV0ckNqenAtNEJwMVBwdGVQQXUzaDJ4MmVvY0ZSdThTempGZ2d5bW9nZjNoWFJRZDdGWHdWZ3FCM1VNRnNiWWc0T1c1UnFtZldYd041VUtvWjNaWTZFVHN0OXhkRlU2cXVKYkJDMEtkMlFzYXdOQjFFT1R5UWZlbG5MamhCZk1MY1Joc004TDJlZ1dMMElJZWI4VmFFZG80?oc=5",
+   "s": "News On AIR"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Environment",
+   "h": "Bauxite mining cleared near eco zone in Gujarat",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFk2cFA5UUpUdWxSdEptNk9NTzlPMHRwVlJIeWRrUGRLSm1RWWI0RUhYQmJ3dTZ6aFRldUMtdHZvUTNsTUd6eUQzLUxvMWJaS28tcFdYamxyTFVPT1p0a01oNFV3RzFxeksyNXpXVHVkUVNxUzZWRTllTHV0QVpUTlVST2E2SUc3dXpIbDVtUjBsZTVoVUdZRU1rbGlmSmfSAawBQVVfeXFMT081U3czTl9iS3pVMEplcnJfaHRqRU5LMDMyekNNREsyMUxWNzExb0U2SDdwVFc3UjN4d0tuaHdMZnNXS28zWHFTc21kWk9LUzUwSVNHX1IzR0U1b1FvbmVNcVJ0UEpTajVaVkQ3UGxMWC1Qb0FIQ1lrMHBCdFRqd0gtNWxoU1dUdVNHR3k4Xy1wZVR5TTdFSXcyd1hwZnVFMnRtS21ySUtPN0Vjag?oc=5",
+   "s": "The New Indian Express"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Man-eating tiger escapes from rescue centre at Vandalur zoo",
+   "u": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Why did fog form over Hyderabad on December 5 morning?",
+   "u": "https://www.thehindu.com/news/cities/Hyderabad/why-did-fog-form-over-hyderabad-on-december-5-morning/article71780341.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya",
+   "u": "https://www.thehindu.com/news/national/bihar/lalu-prasad-will-not-take-any-action-against-any-mp-over-cross-voting-says-rohini-acharya/article71780223.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Keralam govt sanctions additional ₹44.16 crore for cancer patients’ enhanced monthly aid",
+   "u": "https://www.thehindu.com/news/national/kerala/keralam-govt-sanctions-additional-4416-crore-for-cancer-patients-enhanced-monthly-aid/article71780356.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Government identifies land parcel for additional MPs' accommodation amid proposed Lok Sabha expansion",
+   "u": "https://www.thehindu.com/news/national/government-identifies-land-parcel-for-additional-mps-accommodation-amid-proposed-lok-sabha-expansion/article71780327.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Siddaramaiah becomes star attraction in Assembly; CM sits with him and holds cordial discussion",
+   "u": "https://www.thehindu.com/news/national/karnataka/siddaramaiah-becomes-star-attraction-in-assembly-cm-sits-with-him-and-holds-cordial-discussion/article71776736.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Opposition slams short Winter Session, says Parliament being made increasingly ‘irrelevant’",
+   "u": "https://www.thehindu.com/news/national/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant/article71780301.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Bengal Biennale 2026 brings new attention to Shantiniketan’s art scene",
+   "u": "https://www.thehindu.com/life-and-style/bengal-biennale-2026-brings-new-attention-to-shantiniketans-art-scene/article71772520.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Telangana SAFE raids Suryapet distributor over sale of Tramadol injections, abortion kits",
+   "u": "https://www.thehindu.com/news/national/telangana/telangana-safe-raids-suryapet-distributor-over-sale-of-tramadol-injections-abortion-kits/article71777903.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Vintage car rally in Hyderabad on December 5, vehicles display at HMDA Grounds until 9 p.m.",
+   "u": "https://www.thehindu.com/news/cities/Hyderabad/vintage-car-rally-in-hyderabad-on-december-5-ahead-of-telangana-global-summit/article71780198.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Will future disqualification nullify the Delimitation Bill? | Explained",
+   "u": "https://www.thehindu.com/news/national/will-future-disqualification-nullify-the-delimitationbill-explained/article71780160.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Prime Minister’s visit to Thirupparankundram is politically motivated, alleges CPI(M)",
+   "u": "https://www.thehindu.com/news/cities/Tiruchirapalli/prime-ministers-visit-to-thirupparankundram-is-politically-motivated-alleges-cpim/article71777391.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Examine OU PS CCTV footage to ascertain custodial torture allegations: Telangana HC to Hyderabad Police",
+   "u": "https://www.thehindu.com/news/national/telangana/examine-ou-ps-cctv-footage-to-ascertain-custodial-torture-allegations-telangana-hc-to-hyderabad-police/article71777952.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Odisha liquor tragedy toll mounts to 37 as five more die in two hospitals",
+   "u": "https://www.thehindu.com/news/national/odisha/odisha-liquor-tragedy-death-toll-mounts-december-5-2026/article71780189.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "High alert in Keralam’s Alappuzha as 11-year-old dies of suspected amoebic meningoencephalitis",
+   "u": "https://www.thehindu.com/news/national/kerala/high-alert-in-keralams-alappuzha-as-11-year-old-dies-of-suspected-amoebic-meningoencephalitis/article71780004.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Case against Keralam YouTuber ‘Shaji Pappan’: Home Minister Chennithala vows strict action after wife escalates complaint",
+   "u": "https://www.thehindu.com/news/national/kerala/case-against-keralam-youtuber-shaji-pappan-home-minister-chennithala-vows-strict-action-after-wife-escalates-complaint/article71780187.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "FDA suspends licences of five eateries, including two Mumbai restaurants linked to Malaika Arora, Karan Johar",
+   "u": "https://www.thehindu.com/news/cities/mumbai/fda-suspends-licences-of-five-eateries-including-two-mumbai-restaurants-linked-to-malaika-arora-karan-johar/article71780108.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Transport authorities urged to resolve glitches in HSRP booking portal",
+   "u": "https://www.thehindu.com/news/national/andhra-pradesh/transport-authorities-urged-to-resolve-glitches-in-hsrp-booking-portal/article71780151.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+   "u": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Five-judge Supreme Court Bench to hear on December 8 pleas challenging 2023 law on CEC, EC appointments",
+   "u": "https://www.thehindu.com/news/national/five-judge-supreme-court-bench-to-hear-on-december-8-pleas-challenging-2023-law-on-cec-ec-appointments/article71780119.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Exclusive | Breaking down ‘Devi Mahathme’: Nagaraj Somayaji opens up",
+   "u": "https://www.thehindu.com/the-huddle/videos/exclusive-breaking-down-devi-mahathme-nagaraj-somayaji-opens-up/article71780214.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Jagga Reddy accuses Chandrababu of resorting to political vendetta over Amanchi’s arrest",
+   "u": "https://www.thehindu.com/news/national/andhra-pradesh/jagga-reddy-accuses-chandrababu-of-resorting-to-political-vendetta-over-amanchis-arrest/article71780069.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "TDB to increase Sabarimala online, spot booking slots to ease rush",
+   "u": "https://www.thehindu.com/news/national/kerala/tdb-to-increase-sabarimala-online-spot-booking-slots-to-ease-rush/article71780180.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "Bihar to ratify delimitation, women's quota bills at special session on December 7: CM",
+   "u": "https://www.thehindu.com/news/national/bihar/bihar-to-ratify-delimitation-womens-quota-bills-at-special-session-on-december-7-cm/article71780154.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Polity and economy",
+   "h": "The Stench of Death: the human and environmental cost of juvenile fishing",
+   "u": "https://www.thehindu.com/news/national/kerala/the-stench-of-death-the-human-and-environmental-cost-of-juvenile-fishing/article71771830.ece",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "Raksha Mantri & UP Chief Minister inaugurate ‘Nausena Shaurya Vatika’ in Lucknow",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kbUZZSVJxcEJBcHZtSzJDY2dIN2FtbEFZUE1rZGhTOEY4d21IMzlXdVBEaHhYNVpMQzJCakJoeUdkUk1oWWJzX3NqZ2pNWk04dFpNSndBZ1c1YmFPYkRPcXJDS2dVZ1ZVS28zSWozcHI?oc=5",
+   "s": "www.pib.gov.in"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "Operation Trident Legacy: Indian Navy marks Navy Day with pledge to uphold duty, honour and courage",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVHZmNFF4b0pHS01HWDdZeGd3akw5YU9RU3RGbGdKV1U2X3o0d1pubjY5Z3BweDNmZFEtaGI5SVJ0R0pTQmVhbFdKRmNvN0hUemtDMFZGMUMxcWFwbXZRNUxjb1RxVkdpbWVBOW41VS1fQWNuYXhVYWd5Z1E3YmQ3MUxVYUJVLVk1dmFfQV9hdWVJaW16aEg0VmhxUEdfY1JkY2xIVGF1eV9LbFpaQXg3a2JqWUhCQV9FQjNoYXJIWmo?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "Operation Sindoor Exposed: Indian Army Hit 7 Terror Camps In Pakistan",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1JPNFRXYlN4RVdIeE9jTjlxX01WVGdYQTBGbnZsVEQyaTFyUTNzemVnUFZGcWhmeGVQaDZjSllrTlNDMi1yQXJWM3E1bWkxbWdQOXJISnVPeEMtVTU4Q2hRMkx2SUdyaUNfbE5nMFpON2w2MzdZSDV4SGZ6bm1sMFJzSGpvVHdDMTFvc0NVVU1iNlI1ZkNodTh5bERFZ28?oc=5",
+   "s": "Indian Masterminds"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "'Operation Trident' legacy: Indian Navy marks Navy Day with pledge of duty, honour, courage",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNU0tXNE83aExuZjhjVlUteXNHdVJ2SnItVk5wME00dDgtR1hyT2ZYbVJoUm9zUHBJVWJVV080d3YxSnRIVnM1R3VabVAzZUc3RFJSVkthRXRlQTI1NnE4LVE3eFB2RTducjBfM3ZrZ05CM296Y19hdk05dDgyYmk0OUxubFhSV3FXQXhVMm10WlR1QW5vb2RfR0ZsNE5QdU5tVVkzeGY5VkxOX0p3amVKS1R3QnFmeVVBTnZYM1J6VDZSUnVwODg2bS1CUThySjRPQmZfYXpkVGx4OTl6ZGg2MnhPNzU?oc=5",
+   "s": "ANI News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "Integrated Theatre Command in India, Meaning, Structure and Role",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45NnF0VVR0d1AzSFRWVG1OU1VhcUZPRFhfZW5YUGYxWUNEQnhUNjJlMDg2Y1VGUkRWZk11SF83clZqRmd2bkJUdVpqWHA3WFdkNy1ocWRrbXVqd3MtUVp4QUNubHhCOFBFZmJvaXFkSGMzZHRvTW1BUzNB?oc=5",
+   "s": "Vajiram & Ravi"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "Indian Navy Day 2026: From the fiery Karachi strike of 1971 to a self-reliant blue water force",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX1lRcDliZzRsX0czMnl4NTBEVURzbTdhQXNOaXVlY1c3eFpVMTVGeTZWdldtcEgzSU9QdEhBcjA4Uy1nNjdRWV9JOURleXBTZngyR2xuU281N3FNMjhENkg4RVUwT0NESmZBZjdpWmsycTBseDkwRnR4Y2J4aDFmalRNMVFjNEcwZnZPNklGb1JUbl9QMUdDWmNuVEZCMDhCZ1lzNFhRU0lNLVpIc3A2REtB0gG3AUFVX3lxTE5wdmw4akJUYkc3S212TjRFSzN6eEQ3d2l4Mk5jV29Fck42TnVRWlZjN054YVB1RWVCZTFzODNoTTRKT2pLSFhPQ24tZkljYzVVYkRpS1RrNFRZM2tfc0ZXcFNXUjFCM0tNMXNzNmRtQ1B3cFdoMDBPYWRaaVI4aDBmbnRjNjBmUTlrNjhxdldPMEtsWlFFcnFhaXo0eXdlU2xXRG1FdlpZMTNDR0FucllqbkVUd1F4WQ?oc=5",
+   "s": "Organiser"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "Indian Navy renews commitment to duty and courage on Navy Day",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONUFzM1ZoVVU2S1ozY0RtR2ZQYzlGTUNvdGszNV8tM1ZSQ2VEbjJrUjAycGtQaFZOSHJMYTBrYm0tc25JMHpKU0NkSlRqUUM4XzNkelBxTVh6MlRDUllLUW9iLWgtRnBDWm9YYVZoX3pVeGFrNVppUXZVSW5vM0ExVGRWdkRFblBQeVAwaVJrNkdMVVd1NlBycF93?oc=5",
+   "s": "The News Mill"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "India’s Rafale Fleet Under Scrutiny: What Happened To The Reported 4 Fighter Jets?",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUhFc3ZpcU15czJDMFAzQTJ3S1pWQXBsNzRnbkRNYVAtR2kyYzVJZVpneE53akZncmZNN0hvMEhFUTlaT2ZEUldNN2dXQmlpV3Z3MURaTEJrcHJfVF94TDBfa3NURWdtNG5FRUdFdmZNdlFZdlotb0hqZXU4VDVVNjFTVlk3am0zSEdGMlp1aGUwbVlacnIyMG5CMlZCTzBCcjlyc0dEOA?oc=5",
+   "s": "Indian Masterminds"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "India defence products list: weapons, makers and status",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ub2Z0d3lRMHNMaHJKWkZYbExMVjRMOF9zR2M5b2lLZklYZWU5OG9NOTF1d2NTUk53MmJ1SktpVmdKTGJQZ3B1VVBuaU5OQTJ0bkNieFhnV2hSUU16WFg2OHpwc0VoQjdYMjE0dA?oc=5",
+   "s": "Envanter Medya"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "Made in Hyderabad, Flying Around the World: Tata Advanced Systems and Lockheed Martin Mark 15 Years of Partnership",
+   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRkJLd2IzbkFBOHpJa0kyeWlYQVVGMlBUTGZsWUFnUzlJbUpBQmc1TWJ6aDkycWIyRTNYb3VJOXkzSk0yOC1DYVBiUHExU2V4SVppQUhwU1p3YXBJcDlkRHQxdnlVNUR4ODc1MVRXa1k1S3B3YndaN0pRSy1FZjFzQUR3a2xFY3F5MVpWS1M4d1pSMlc0Y1k3eXcxcXBoXzZzZVJnbUwtVnlibXhZUDZnZndZUVIxVDEwSTJFSHRlVTZiRHFxX3F2MVlWX2FVUHdfek1HVkNSd2k1TUE0ZUE5d1QxcG1ETU1zWGhmRFZCWmNLdi1qU3F1eWdn?oc=5",
+   "s": "SP's Aviation"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "PNB Signs MoU with Indian Air Force, Offers Insurance Cover of Up to Rs 1.5 Crore Under Rakshak Plus Scheme",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcUlyWGVvWVVzWWtaM3NhQ2hmS2NURFdZZXFmdHFkY3BONnpEZktVc0JDaWJQQ01Ca2tXbVR4WndNdk1aRDVEb1ItVVRQVnVVbkNVdWVLNDhFbHg4SVI3bkVIQm8xV2dPdXkwRHBqZmJGbjlSZF9fM1YzbEdudmVUS05NQ1FRZXlnVGZ2MVBWTmdrdjBGOHVNT3R2ZDE?oc=5",
+   "s": "Indian Masterminds"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "Tri-service chiefs pay tribute to fallen heroes at National War Memorial on Navy Day 2026",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRjdZMW8xSTd6c0VUUWszT3hVS2FDOWwxekw1c1B1eGJTdEhPa01fZlkya2xTa3d1ZGdpV1dHX3M5eWxMeW5OUmE0d3ZsQkhXYk1PaU5VeGZfejI3NXh6ckkwUVVOVGpFVHdPVkpKVGs5U1ItQUdSUmRoSC1ScEVDYTFyTmJxaEIybVZCb24tUnJ5LVdobUF4OVV2WkZfb3lWNUV1WWV1SjNzSnBoVVYxRnBMd1VZWGFfdGNxeG9ydjPSAc4BQVVfeXFMTlhUU0pjczdWSy1fcUZpNzJveE5zbzczYUpINzZpeE96Wjk2N1pWT1RQZVlxckQtSUVqbkZnUzBMR0E0REhOUVJjb25FZGlScmRKMEdkUHR2M2pqalNTSDZwU3ppelFoVzR0N3F3eTNCUThlOTM4Q2hXZWcwb0dIelhBaUo0THRNa1RwdkE5MWc4WXh5VGZ2WDBLczM2emtTdVJFMWxhZUc3dEZvdFFmQ2N3eE9MaDFEZzFvMVJvcnJOVjNteHU0QzJxX25QN2c?oc=5",
+   "s": "Defence Watch"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "Ministry of Information & Broadcasting Invites Entries for 73rd National Film Awards, 2025",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wVUM1a3BZdU4zNTdpZnJYVUFtc3NiVXNPSV84cHlLYTRtV0pnVzRvUW9JOU5COENRcTc0YWhMa3VhWjhaVHhudng2SlZ2MHcwMWVkY0lNX1RpY0lWWnlzbTgtLXhyRW9GU0VkUUFGZmFmZThwTFhkV01yWmRnQQ?oc=5",
+   "s": "pib.gov.in"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Defence",
+   "h": "Raksha Mantri invites senior leadership of friendly countries and global industry representatives to participate in Aero India 2027; calls for co-creation, co-production and resilient partnerships for a secure & peaceful world",
+   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqMHdlN1dGQkMxZXBrRWF6a01vQnFFRlBxRHExSkRJaTl4TDRnRmJBdWRZUjQ4a0dHc0Zic3d5ZXVjUlRsc25NeC10ZHB4U1hIVmFkQTZic2E5am5UN1RFMFRhQQ?oc=5",
+   "s": "pib.gov.in"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Science and space",
+   "h": "DRDO successfully flight-tests Pralay missile off Odisha coast",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWjVoN1RBNzhCOWVWSXVYMWZ0OUhXZ1JDZDVFa3FCX2MxM2k3QWxhVlhBTldtY1hlZDdWeDUtZHdDRllPdEFUY3ljVjhnd1VaZ0YxSEtVRl9hRjJ2QVNFWm9GUE9Pek9mbzFMb2JrZGdOcjl5MzgzeXdqN2N5YmYxcjBvM0pfbkZ3bktpZmlzNzU3QQ?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Science and space",
+   "h": "Skyroot to launch first private orbital mission Vikram-1, PM Modi calls it ‘historic frontier’ for India’s space journey",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSkFLd1F0SDh4MEt6NHNsb1RtbFN3TUdyWUx0bVI5RFJzOFNzNk91ZW1UdEtwZ2NSWExBWkdGakhxbU5qNjBOSUNpMlVNYjdhb1lwUlNhTHNuTzNFaUtzcGl1RF9QTDhVdTl2cEMyV24ydUZJUG9od0FIQzZrLXVWb2Y5aHdUVGYzamJTU1pJUExDVVNqWGNBWUFsZ0NKWTI2TkNvb1NycFUxTGxFZFktbUQ0d0lXd1R5MkVtRUhaRTg3dUhMNlVNRUZ3MWVxTm1nM211ckw5cExlZw?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Science and space",
+   "h": "Advancements in materials and manufacturing sector key to upcoming ISRO missions, India’s growth: experts",
+   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNajQ2bjNTV1ZMVlA1WlNMX0lSSE40QnFLZGpjZ0xQX1VFYnBEd2RObEtsRmljRE1CTmRWam5jZDZrdmpaTURYcXRmY2FTT0hZMjZWbmZ2VDNhczNkTWNacHRha1lBanlnLVN4V3VvMnk4RVdtbkhVSjJqUnVyc2VLblNKZ2ZrSWNUU3ZSSHducEZmTFJvVFg1QWlvVFc0eno5YzdqMTlFazM5VUJRY1N5MGVSM0RDQzZhYm5uNFRHVGV2TV9ZRjZsRUxYMXdXWjZJYlE2ZjhYNFZ3bVB0WExXNDU4TlBzVDFqamZLcFZqRVQ1c3hEN1I00gH-AUFVX3lxTFBibDFZRlZiR09fbGRmTjB3MG5pZVhvSjFqSml2SkQ2blRwMUljc2JKdE05MG9xeC1jSzRlU0RPNGgyZno0dU5Iazc2MnJrdDQydGtDYkh5VmxUSDV6NGJHRExGNnI1bnRQaGR2VEt4aHg3ODE3Nl9faVdMSTQxcWF4bHZHS3puYWxjcFZFOE1nZGdoejQ2bE9ZaThvdEFSVjcyZDRNNFJ4NUtFbVRJNVlMMkR4aE14SEYtU2hOMFFGeVRwbzA5RlluUGFzZlJiNmNsLVRMdEdWZUFtX0lwWVU2NUV1ZXJOMWQ2Mk1nWHQ1ZC00MEZOWG9kcmhrc1d3?oc=5",
+   "s": "The Hindu"
+  },
   {
    "d": "2026-12-04",
    "c": "Science and space",
    "h": "From Quiz to Rocket Launch Centre: MyGov Takes National Space Day Winners to ISRO",
    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0FPNWF4QklKbk15VG5KRzdub2RLRlU5amVZZlMxTnhPMGpmYnA3YlRncmxmZEpmMmFyNnNjX2VWam9NOVJGdm05UVpUbk1HWjNSWmN2LTV1S19xeGZUOG1Kck95RUx5UzQwSWI4U05sMmtMeXRzcFNabWs2c1JUbGZLNk5PZWpvVjI1ZENRQkk1dw?oc=5",
    "s": "Indian Masterminds"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Science and space",
+   "h": "\"Minor issue\" in ISRO PSLV PS3 ground test; next test soon: ISRO Chief",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnppVzlSMWx5TnQxZXNvQnIwc1psU1ZEa2ktUEhvamdWdUxsMUV4M1RDMER0MFdpeGswN0hTOW1vcU4wanRYa0RoblozdWpJMTJqeUlhU1FjUzlZUEgwREI0TTNCd3BBZEU2QTRNeC1WNXIzSWVpbzlkZGdHTkpOT1pmajZuSG44VEtXbDZ6Z3NaZUpITzVYUjNHdS0ycE5IYmxEbWpVZ2ppRkZTN1lTcWdOTDRVd9IBuwFBVV95cUxPVUgwSXFQMnNqWGUyeXp3Zjc1aTJGeUhKYnBCdmNWcU1HdnpRbmo2M2g2b2I2WXhSS2ZaY3FRYWtWdE96Y2FvdUh0bkRwT1FyWEtoV2c4a1VyMEMyc0p4cXc1ZFB6VXBicGpyYUh3V1kzMWFkWktOZGgxUWRkUGdxUDZZTG9LLXVaOHkyYS16elcwbzJmNm4zRVBLVXF4UlRvZmdxZHQxSnliTnlneXBSdjVtT2hDVTJpSzVR?oc=5",
+   "s": "WION"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Awards and events",
+   "h": "Over 1,000 medal-winning players given govt jobs in UP: CM Yogi",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORmE5MlltZVhmWmFNQTlxNmd1LUJRVERPeXF4SXp2WUc2QjU0M3lGTHo4WGxENGhFOWR4TS05MXlWaU1tRUhxZU82elpORkhjZ3Z3SFNZV0ZyOGN3ckZoY24zaGNtMVBvMmowbVdtLS0tUlBLV1NTUlFtdHJITktVUndncEY3bFpWSjByQzRXc19BaHB2LWU0am12dTgxRUlJTXptenotOWNzTzNBSjIwb1hNN2RYdm9qQUlFRGJQb1pwVmxXWlBKeVhWQ2hmdFA0QjFz0gHYAUFVX3lxTE9oR255T1FIUHpQSF9tYm9pSElqNW5MdXlCQlBjM0pNaEFLdnZGQ3JJdEJJaUMwZ2hIbVFLLVlHRWR6SEZieWkwSTNSczBUTENaVlFSNnZQMVZiNUx5WlRVM0JzUHF5QzdpckFWUF9COHZLM0Zudm5JalFuYVpTZUtzTzF0cmJIa0JOQ0VlcHlOTXhsOFFEMFA4UnpELU9lTElKZGQ2UGhKSUhyWDRTVkRjVXc2dFBHS2NvSzh6cUpXczh3YkhoMXNDalJWbHc3VUlhV2hiNTdfZw?oc=5",
+   "s": "The Times of India"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Awards and events",
+   "h": "Rohit Sharma Profile - Latest News of Rohit Sharma | Stats & Career Info",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UUFRYa3gxYmMtamN5aWZUNC0xaUdRVkFiQXNnRGJsQkZLdUJtWkotYVM1TnJqc0pWdWJxazdFZmtIU2dzOURxUWlubDdaN3ZuNndRaHdRYWQ1RTA?oc=5",
+   "s": "Khel Now"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Awards and events",
+   "h": "UP Gives Govt Jobs To Over 1,000 Medal-Winning Sportspersons, Says CM Yogi Adityanath",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMkhuUmNxd1laMF9YcXRUZW9fblZ4bll6YnNCNkdEV0ZhNEh4blc1dkczY2pNbF9jMVNlYkZMSFR0cGpiSHdpb3ZHdGZBU216ZFZPN0c0VGRpMXh2a2JXaU9tYjBRc3hZemQ1T2c5UV94dWpsVkstb0dFT0ZwV1QtbjlIWWZOa29TNk1haDRSOHBOOVBWV0dfODRVcjRKb0JEX2R2VXNpWkdkbHg0NnR1Q1hzREY0eWpBLXhLaXY1ajFockYzMExpTE45Ulh2d9IBzgFBVV95cUxQMkhuUmNxd1laMF9YcXRUZW9fblZ4bll6YnNCNkdEV0ZhNEh4blc1dkczY2pNbF9jMVNlYkZMSFR0cGpiSHdpb3ZHdGZBU216ZFZPN0c0VGRpMXh2a2JXaU9tYjBRc3hZemQ1T2c5UV94dWpsVkstb0dFT0ZwV1QtbjlIWWZOa29TNk1haDRSOHBOOVBWV0dfODRVcjRKb0JEX2R2VXNpWkdkbHg0NnR1Q1hzREY0eWpBLXhLaXY1ajFockYzMExpTE45Ulh2dw?oc=5",
+   "s": "Free Press Journal"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "International",
+   "h": "BRICS Summit 2026: India’s Chairship Centres on Four Pillars of Resilience, Innovation, Cooperation, Sustainability",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUGVGMG9EU2pnNDRESDhPMk1oUzVjQmpwYmRLUGF0LUt4blBPalJ6cWYwTGtIajBKZDlERXNfYjRua0NpMllFdFdzMGRsVkxhWjZuVFY4Z284Ui12aF9QVW4xY3BQelNqZDVUTHZkbkJzaFZ1RXNVMmVXQl9xbHo4TDV2QnlVRmEwQTRLc0xwX0NSSE5OT1lPb3U4aVM3WXFiRzZjUWQ2V3k2TDBVVDJVVEpuUHNxNDJET3RpbWcyUE91TFJfMU45WUlQMFZESko1dGc?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "International",
+   "h": "BRICS Summit: Brazil Foreign Minister Mauro Vieira Arrives in Delhi",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1NNUXBrMHJjUDNIWmp4MlNXU0JoZFNjYTRudnViWEE5eG94Y3BUS0RReWhPd0tYLWl6WnhZWTJtXzdGX2UyZ3NFWTk5aF92UlV4RklsOXVxMlBHTFNMMmdROUZ3bU9NVHBIeV8xbFNCZE1COEZhUzlGYmxVTFY0bkZyaGtMUGtsNTFHaS1MQjZVRGU3Y2dV?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "International",
+   "h": "BRICS Summit a valuable opportunity to deepen India-China cooperation: Ambassador Vikram Doraiswami",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZlN6Si1JV2dpNTZqU1lZWWp1cVRuVk95ZWY2Zk9YNWZKMmJMUmVqU0VsWjNtVUhPcHR6Y0h2SkxKRWtPRHdCSWZLckt4TXFPYXI0V0MwbmRaYWRXY2Z2M1Y2RGQzTEZfejBQNi02UXJydmZYSHBrOUpiQTRaeGJQQzBJY2YyZmVLY3doSmpEUE5tX2tpOGFxTVZtS1RDVmpUWHpNVVNZR0UxUlhfMEc0dGJDMXEwaXp2UDlFSl9QdDNrUQ?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "International",
+   "h": "BRICS New Delhi Declaration a statement of India’s growing global influence under PM Modi: Rajnath Singh",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYlVMMUJoVmVsbnNMSW82UWhMWkZnOHV1Z0RHcWtXMFBtTU50NjZzZ2ZES0Q3Y3JLaXpOV1NkMy14QnZvNWF1MkU5dS02VmQ1YlJrSmhEZVdpVjZzZEpQY2NYWHJWamJUWmZCTGI2Vmo5SVI3V0RzbHNwNDFob2dxY2thNDhDNHI3Rzl2Uy0tc1ZBelZzVTNFREM5MGlBOUZHajBHYUMzQmhnZDFyVTFsSy1HcFlzT0czSUd1WHpVQ0tIN2ZYOGRJ?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "International",
+   "h": "India-China ties moving in positive direction; PM Modi to hold bilateral talks with world leaders at BRICS: MEA",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM0FJWWRtVWlJM0YteEt0WnBRd0puUmVHTHBxS2dxWk5JWldjM3RYS1lJZ2tmV011NDQ5Z1NJenVCaHNmM1RVNGJTZDJhVWdxOUdTQXpjY0x2bnM1dVJKRHV4WVRMN2NmSENOMF9iOXRrWmpsTU44OEhBRjdQc1k1bDl2NWhxbUtiN0JfLVktcVQyTjl4SjQ0VWhKcG5fakE5Q3NiY1RtY3pjNE5SaUI4UmtyUHEzWmc5UjNDSWhBZVlrWS1BUjQ4Yk12Wlh0Nk8t?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "International",
+   "h": "PM Modi, Putin arrive at Bharat Mandapam as BRICS Summit begins",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQazZCajBvMTZPbGhUU3h2NjNOd1BjYXJVbm9vMzJIU0JONVY0Z1c5VGJ2LU5DUnZPWVVRRXNEZlZCbncwZDE0cVZHOEtlTkZZQ1M5ZGl0aDVGZy0wMUVzbVR4LVFkRWtZaThjeTVvOUZFakFTREMydDRqLXJaRXE3V2dNT0Z4Ml9PMUdIdU9TeDRtUQ?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "International",
+   "h": "PM Modi meets African Union Chairperson and Burundi President Évariste Ndayishimiye on sidelines of 18th BRICS Summit",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa2J1NFlQVUJpT1dVZkpfLVZ2ZmhuMkNNbU1qMFJRcU4wZTlxQlNMb0NxdVR5UHNVNFJHRmZqTENHbjExQzV2N2hBRjUtN3NFVHU2Qm85dTNERGRLSEw5amx0Q1ZaaHFVdldfMzdkV05tczlsakNQSFNlQ1FKT3dmR3JYUjhqXzljanR0dUxUMDN2dXhFSTJncVZNcTFtSHU4OVotdXhPSGR3c0tZYVFpVGhKUUctUzBuMmY1aUo4Qk1aaXpPWktLNkpVakVNT1hKOFU3MmJwTE53Y0k?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "International",
+   "h": "India, Bangladesh Working to Reset Ties Through Dialogue: MEA",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHJBellFMmxKUExaQW1hb1A3ckp4STFLMEJBRUhzX3l2VDNmSFJIZFc2dWV3bHZJd1BKREhTdVdzMEFoY0JJOXNYUHU2SW9KQVAzMFNwVFNIREZDTjFweUl6dXo1azFXTUZlYUtDTlotZEZMNzBvME54SUxXTTlXaDlYMHJ2TTRlcWo4MFd3?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "International",
+   "h": "BRICS Summit: Tight security arrangements, dog squads deployed at Bharat Mandapam",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblNvdEpxNzZIRXJnX2dhZWZIT1k4VWJvRl9ERHVGMGJNSWU5UUsxNWFkN1Rqc09NUWVxQlhPMkNUY3J5WWNNNWhzT2t3YThDWTN6SVJBaHRGZGJ2NTd4SkhSR1k3VE9heDhZeGdCNUlSY0hxc0kzdFM4RU9hcWJJemxudjFjcUhEZnc2RmpueUxaX1hzRWgwbEUtb1NoOGlLQlJaMENRTnk?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Polity and economy",
+   "h": "Highest fixed deposit interest rates in December 2026 after repo rate hike: SBI, HDFC Bank and other bank FDs compared",
+   "u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNV0VEMWtDbXFlMDd0YTBCZ2NCNnR0bENkdDlncl9pUEEwcWdLNU5KemNKYk1NQjdpQVpGTS1DYm9Zbk4wZThNT1BONXAteGQ3ZG42NmVkN3V5d0NKZEVIOVVYTFpndXpENlp0M1lQeFVfSXI5TDI1ZjBqX2FvanNLanJFYkVDdDRBZU9JRm15TnNKSmNFZ3hZTXh5cFNXRnlJMkJzZ2huUXNYUjFfeFQ4TWpMamxYM19UWVFYRXl5QTZZdkNCY1RHdGR2c0hINzlHSVVUNlVvaFZxcERuMmRIOHRBYmtvUDJHTnh1cUs2RkFsMU4wSmpSd2RuSHdkQVVUdnBWMEc0V2R3VzE3Tk5MdG94OEdTSWNvczJocU4tTG0?oc=5",
+   "s": "Upstox"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Polity and economy",
+   "h": "RBI MPC Meeting 2026: Repo rate hiked by 50 bps to 6.0% as 'silent killer' inflation threatens growth, red",
+   "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaVFLUkdtc2Nrb0lMNmdDQjFQbEhBRDU1V3BBbE5fdzJhNHktRkxCdWtFeGpJYklSY1p3YklZbmdZSWt4ZGVLTlRaY0tOMU9nS3ZqbzZLV1paeFRfdkYtZVhTMXFMcUVqUks3QzMtaXotUElaY1pQRjUtRU0ySURNV3VVOS1KazFOUXViZFpLeklGeGRENzd0QkoxVGVmTGpzRnB4ODI4TU1GZlJxR3paN0k3aEFRcm0tWHhlU3l6SmNrVlNMa2pPLW9LYldWNDdSQjVWZVBBYnJLaTBET241TkhMemE5ZW5JV29MbHM2R1pHcFQ2Y3h2RUF0akZKOTFKbHBNdGNwTUVhQ3JxUHg00gGUAkFVX3lxTFBJLXBqaWI3cmNSejVtNzJCN3gzN2gyR0ZkMkc1YlBfLUUwNk1rWjdPVkczVUtGRzZXaWRReU5tbDVPcXctYm5jQUNmMVlRQjVOd2M2ODdVemkxMEpuMC1scWQ0MlA0RXpfbkxmd1FUNEdnR0lNUVFVRVNUTjlMSWp3ZWRhbEZwMk54RVJhakhDNFJtOGNISUVtcE1xY2VYU3g4UzdLdUhVdERGaUFJdzlRTVFxSk01UVFsTDcycEg5R0tzRWVJUTFVMnpJVEVVZm10VGhJVEltVF8tajFGUFRVTk82cVpzSEx2c2V2alQxZXV6Z1VLRDRhYmZNcjRSZ2Z0NnU2V2Rxam10aXgzakNJZ0tSeg?oc=5",
+   "s": "The Economic Times"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "Project Cheetah moves towards Stabilisation with 66 Cheetahs; Shri Bhupender Yadav calls for Landscape-level Conservation Roadmap while inaugurating National Workshop on International Cheetah Day 2026",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KRVlhY2ZoVnZVSTBxZTVTcU9EaFpZTkN1ZDU1NzBqd2t4WDdLdnJBdl85WG9ZZTVTbjhaSUdxSUtlSlJLYUJQSGN1NnJfWVMtSTVrc1d5VUtoeldlZkJxWmVoU3JQUC1tUnRuVHczVVhuR3FsaXBSY2RB?oc=5",
+   "s": "www.pib.gov.in"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "Four cubs born at MP's Kuno National Park, India's cheetah population rises to 66",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNlQtbWNoS29WRWg4SlBocWpCVjZaQWV6UnlBZjNMdWlhYXpzbWNDT2liVnZPcXloS2FOSE5EOU5rN1JpYUpudE5JdTVIZjNGTENtNUJ3QUh6eHk5aXo2aks3M1lhNVBlbkVSSDlocHNJTC1tWFdSbHZrS3Exa1NEd2Z2UjVHczVwSEhNUVgwclRIc0xQblRYbkwwTkttY0F2VElkM0R4STl0amp4RGp4MUNKNHYyY3dvbno2THFUR2tuLWNlZWJ5ZNIB1gFBVV95cUxObU9ISnQ4ckExSzBzdFZjLWNucWpuZ1RVZTM1OWh0U1dvdmc5czMxVmVTdm1jLVJySUxuMGpSNmpXN2VGZE5KeE81MFpOUkJfeTFVb1FNd1dHeDVuSS0xZlRrakhYNG9pdnFFcTA5bWJ2akRWbDJTZ0FpRFFtZTBuV282eWJ0NGNhbnlsamlqN1lVUVZ0Y1ZjdklVWU00ZGFpX28yYUc5YUdZQkdQcmtwNXE2b1RoUjNKVG1XNGpKMTl5RmxaNFdDN3dUNElsRHV6TjIwcVpR?oc=5",
+   "s": "The New Indian Express"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "International Cheetah Day 2026: Date, History & Kuno Update",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2NCM2dFejYzNWZLSkxzRFNqelhPSTRDOE5jUFBsOXhNb0tjdWQwRklOM0tyTkdIMDZKVkhHOFJqMGhXb3JrUFZPR0xIclNTSDRWNGxOcmItSTVuRGhwenprbnpZTEVmcmRLMkFMb25ScFdlTzM0dFhuczR5Q3M0S0VBMktSUUpXSHBvOW9FUHU0RlJNVHJRVUVPUWJMenNkd3hlZEJzSGNnNjNjdEl4cTg4YXh6cldPZ243Z1QzT3gxN2h3Uklz?oc=5",
+   "s": "Utkarsh Classes"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "Four cheetah cubs born at Kuno National Park, India tally reaches 66",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWEdPV2I4UnE3MjBCTXJqa1BoWDk1RUJVSV8ydGFBSTBaeW11T1FmQ0NRdzdsTXdQU00zYUczU3FQVnR1SElLaWdKWmI2MUdMT0tWVF9VR0Y1SW9yZVl1Q2lwdVlORlhBTkVfbW8tdndwZ0I1elFXVEdtOUdPVTlsTkZ1Z0Jqc3FtM1dMbTcwNXV5Zm0td3owY1lJLTY0WmpTWjVHamR6QmdOeG9BclHSAbMBQVVfeXFMT3V2LW5LaTg3em1pVzhKT2RHTHNvOWR5UEViUWMzSUtVblRxSnhEdUl4bFBwaXUtd3N3M29kVktxNnowOGcxQVpsRWQzVVJTZ0RINXNCNHY5TndyMnV6YmZfazFpbWhFaklFRmU0WFBqRE9SRXZtNUk5MzJ1YXJTTUVUX1E1OW5GTmFxN2ZLbDlBWnl3LUpNY0lRT19fN1JJTDdySHJkNDdPMnVjQXdmX0tfRG8?oc=5",
+   "s": "The Assam Tribune"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "Cheetah count hits 66, majority of them are India-born: Environment Ministry",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcE96N0VBbllvYUFJYjVZWWVvaExWSE9reFBHM09tcFdPcEFpUnFfQWtaaGgxUllUeDY5bmh0R3RSOUFOdm5aRXA1THREb3p2a0NhNlE0eTNzRXQ1UVJBaWlBNlVqLTM5Snd1MWo4bTdKSzZsWFAyMkExZG5nNHRhandXWDc0NVprYjU3OGxBa3JIdDBndDc5UEZ1cklyUlJBd00wTW9DTUlEQ1prOGNudFczV2VfNkdnX2tkUTdOMWhJRXB3U1ZRUVEzSnZidk5udDFQcjd4WGxWTVlLc3RIU25CS29SQdIB7AFBVV95cUxNMk5fSFdWVVRVYmpSRWFBU29XZWNYVDVxNDZoM0M1UGpuOWxXVXBwOVU4TnlGSFJ1WEJiY0VYQkdWZTR1VDJTTVd3a0lTTllBNUpEVWI3WFFkV1VpODZ2VGo4SktWM1pMRXV4OE54OXdOWkh0TDJLeWdYR2oxeXlGZFVUZUladEdnVEF6U2ZPWnVZZXFEY01CTmV2b1puc25uNDlUazdyd0x6SzhxZXI2U3BSSk1ZZlYycnViUVVweEJ2bHdxU3hYZ3NHdzUxVXczQXlJVVhRVVdqdGY0SWc2TGxhaG5fSm1pVEpLZA?oc=5",
+   "s": "The Hindu"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "Winter arrives, drawing vibrant migratory birds to Tamil Nadu",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZlpOWV9XYk1sN2JCSE5nUnZ1U1FERlE2X3E5U1F3QWNOTGtzV05iSHFCNm5lV2FoVWd1T20tbEtpZUNVdm1RdkxEeUF1b29mcnJpMHQyV0d0OEhVbFFMQl9zeVpBeC04akV1VjhhZFJsX0VLQ3hhaDJFdmNkd25JQ0RtVQ?oc=5",
+   "s": "The Avenue Mail"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "Project Cheetah moves towards stabilisation with 66 animals; Bhupender Yadav calls for long-term conservation roadmap",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVmNKbkFZakVpcm1sX0RGQndURjZQZ2o3WXNiQzRzVXFHTlIxa19VNWlzdjlOYkt1NDh3aHY1WVVPT0hYMzZZUUFLcHNaVURtcHNQYVN3R1c0WjRfTkI3RWUtb1VJT2Z5WGNtTi1rMWFPbXVnU2p4RjNmTGJXZjhwak5EWlh6TDlsSkF6bjA0dmpHVFZ5aTBSQU9OblJ0T3JWb1hUbzJGT3VUclJSeklQWDg2eUxSYWtQVXBYRkpUWUhRT3ItdjBvcW1MMEctLWp5QlN5SkhZbkRycmNOVC14UQ?oc=5",
+   "s": "DD India"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "India’s Cheetah Population Climbs To 66 With Birth Of Four Cubs At Madhya Pradesh’s Kuno National Park",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThQTFIwXzNHTmxkQVlDYUd4eFF5bUE5d2twWTNwVVpHakROcHBRSmtmR0ZKU1dxYWpxNXNzTThHbC1LQjBOLWJSNENBX3NIR1llZVc4cUoyUlFEZDRrb0NLVUd3d2lqbm9iak5jd2t6Y2E1THhxSzhlSWZMV2VsSUhrbTBZazZ3by1jdm5aX2ZXeG1lcnBsVDg1c1p0OVRGTlp0SmwtQXpJVlZOMk5aenpKN29UZVhDTWZGaW1GWUxRT0NNQTVSblFsUEptYTdVTk5CS090RdIB5wFBVV95cUxNWkc4QWIzZ242cjdsZzdVLWxobjdQbnlXUi1kY3YtcHNtSi15bWdKem5BZ3FKVHBHbVEtOS1acWZJdzRaTlpHMHA3YWVRMW95cV9zRUQyTkFIUk8tbUZiODJTVnhXdkRfZzdyQVpzd2RTNXFFY2dCNU95aDBYZlh1ZWxMY3dPcGJjOG4ybzdJcThaMFRoNHdPQkU3cUVLOVUxQUVhTVJtV0VwWkVPU3EtRXdScGxvRFJBWmNRMEFLTTVORlctc2NkOTgtZndZelhyRnVKRWdlUlFSUEtlNlpyRXZpVFBuT2s?oc=5",
+   "s": "Swarajya"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "On International Cheetah Day, 'KOMG 2' Gives Birth To 4 Cubs At MP's Kuno National Park; India's Cheetah Population Rises To 66",
+   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdHE3eWhPMHJFWDdTNWZuTDVXSUtPVklxeWVTM3lPSS1pU25nOHB0bl9aVE1fWXFUVVBtdWR1ZWcwX0dGQnY3SHBlRWhXNTVwVDNyUWxPQUUwa1kwUV9qdG9qTU4zNXFpcVE2eVc0V1VPOEJqNFExN3RwOEd0a0FzQ3YyZ0luSFpnSnpKdk01elRVNnpxMVlUSTZYZ01CREU0Q18zY3VFQjFaNS1kanBfUDBYa2U0SUc2R2Fva1VyVng4VEFxQ2dIOTgwRnc5cjNoM3RMdXpmWUxPSGQ3bjQ1cUh4ZHpqbEtFWVh0czZNWE1HWnpMeDRFb9IB_gFBVV95cUxNTk44dXNGamE5U0NkQnhySVZvbXBnOUFRR1l3N3ZPMzJNSWVVZloxYjAxVE9sR0hrTUtJSVBSVFhmcUNsMFh2VXQ2a1NOa282emxTaHM1dlBlc3cwOXpldVBDYjRXdU1LeVRDN3QtZUVaMzJzYW9ZQ1U5eDBvR3pEUWZQaWo1cHl0SjNSM1Y5ZjJtdkJXRllfeGZ3c2Zqek55ZVFuTklxZ24yTUdyX3RVbGlqQUR5OXI5OGlSM2lCcl9zWHpOV2dSa0h5LUJ1eTk1MEJNVlBqTDBIbXdjWkpGUkRYSDlOTWpRdVlSMUR5a0o4T0V1OGhteng3VmhPdw?oc=5",
+   "s": "ETV Bharat"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "India submits seventh national report on biodiversity to CBD",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdU9rU0pha0FxVGR1OTBzemlIQXpvUHFCT195eDc1UUZzWFY5NlNWb0dpcC1xQ2YwT0loUGVxd1NSR2RPYmcwZUFuRzZOTWNGZUZsNGVPZ2dOaTJ1MkNtcEpJS0lpa2F1SU5yanpBeXhJYTVQT0duQTBYWndJMy1ZeGdYc21FcTVGM0pzX01UWQ?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "Bhupender Yadav inaugurates Centre of Excellence on Human-Wildlife Conflict in Coimbatore, launches national portal",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUDU5U3pna3o1ZUNKNV93Q0xzc2VIRWt0Sk02Q0pGWWJRUVBZb1hJdEpNbUhJLW1sMGFRaVZHS3VUUkV3RHNTT2hhQnhZd0dQRmtyNm9ZNVhud3ZRb0w4WXVlMkpJRWFkNmxlY0Rpb1hoeEVvSFphZHpoaG9qcElQYjc1cUdmSTdTMjBvaXoyRDhrZ3JGSUU4akQ4UTFTZVJLbFhJUDBlZjVvTzg0OUdzSlRfVXZKV3BoX1o1cVJ3Z0NSaGhLdTFOclhxQUxJQXFvUzV6bnE3dw?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "International Cheetah Day 2026: How India Turned An Impossible Conservation Bet Into A Success",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcU1yRzh5MjZqYWZabmhFSTV1SFptNG5lSkVhb0Z3S1pYVER6aTFaSXlKZkk5UDFGRl9ERmNBelBLSGFaYzRVZUFwb1FjWDEtYTVWQ0hob1BMV09YbXJBT2tsaERsMHIwd2VSZ3RsVXBZNUU2Yk5zeDBJZC1ma2NkYmRhRzFVbUZUUEFFZDZpQUxQenhNMzhpR1ZEMHBWTG9na21xbXVreE94LUkzR0F3OUNXMNIBuAFBVV95cUxPTURvbVNwU0FVSGxHOHJfdFFKYjRXLVZQQXBFQ2VpdGU5VG94bU9lMERjOEVEbTZZNm9KQkp2aXZFaVFaNTlGRmRGQTFjTm5ZT3oxNWR1d214SVc4cDl3bWltVHhuWHFFczRoUFhGWGJzUEt3eFJibXRFUFhzeVB2QWxOUUwxZDJibEtHbEN3WDVDTk1Cck1KZHlkZWtiQ2NTYTFMSEMtYWt6NjlnUlZmZHZBQm1WSnli?oc=5",
+   "s": "ETV Bharat"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "Environment",
+   "h": "Project Cheetah Has Emerged as a Significant Initiative in Wildlife Conservation: Bhupender Yadav",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb0I2bVVNNXNvemZUYS1GdWpiR2xpTldxUnJOTzJkaWtuSDFULUZRWnl1ZnFTbV9GVkNYNFY5cEFVMXNobVp0ckNINWl6Wm5KMzlENkxNYTVHRFJlSUFXTlpkUnFFanNVclQzN3FWZ21jdEhRMUYtTWpvZHBETHh0VTNsRXB5YmhxX1hDOQ?oc=5",
+   "s": "Hindusthan Samachar English"
   },
   {
    "d": "2026-12-04",
@@ -41,13 +573,6 @@
    "c": "Polity and economy",
    "h": "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan burial in Oman",
    "u": "https://www.thehindu.com/news/international/attack-on-vessel-near-hormuz-strait-deceased-sailor-hailed-from-gujarat-kin-plan-burial-in-oman/article71665279.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "Polity and economy",
-   "h": "The Stench of Death: the human and environmental cost of juvenile fishing",
-   "u": "https://www.thehindu.com/news/national/kerala/the-stench-of-death-the-human-and-environmental-cost-of-juvenile-fishing/article71771830.ece",
    "s": "The Hindu"
   },
   {
@@ -123,37 +648,30 @@
   {
    "d": "2026-12-03",
    "c": "Defence",
-   "h": "Dr Jagannath Nayak takes over as Chairman, DRDO",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR2dnbUUyZklBR0xSZWpqWGdQRlhIc0pxam5oLTNaSWJFWnFsR3dUTVZveThnVkNMVE5kUXY1VWhSLXcyUVJ6Nm1KTmRHdUtzTy1nVmxzMGY2Q2EwcTk5WHNIbkVZRWdyTVRxVE5nRU1pZG9DX2dZUlZvQlBUZEwtSFkwdWxacXhSYVk0OVJJV3UycS1UOVNSRmxUYzBQa1U?oc=5",
-   "s": "SP's Aviation"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "Defence",
-   "h": "Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WYzMxandDcU9Oa3FRVThEcWhla0lxbjZKMmlyWS1Fb2U0Ym1aOHRrS0cwazlRbjNENVZwYnF5Ung0clAtd2F1V0xpNWdfbUZHSE5RcU5FNkxVQ0hRdlRrUEJoT2xnZ2dDWTNF?oc=5",
-   "s": "pib.gov.in"
+   "h": "L&T wins GRSE’s Mega order for building two Next-Gen corvettes",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR2g5dGxVZjBNVGZiS2thY3F3c0t5VHh4MEtFYk9jMExieVFKTEt0ZGpHZ0NmSDdNdTVrOGRPUHBZQk5tc0pNY1JNTUNIcXgyODZqTEFQNFJDZERYQTN2YVZuOXFtTUpVaHVoZHVrbjRTRmdVQnNqemJESGlQdlNmdG5n?oc=5",
+   "s": "Broadsword by Ajai Shukla"
   },
   {
    "d": "2026-12-03",
    "c": "Defence",
    "h": "5th India-Tanzania Joint Defence Cooperation Committee Meeting Concludes in Jaipur",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OSzl1TGV2QS1ocWMybC1IOUlUS3RqcUxJRFBLeXR6NmNqa3R2alJwUFlNTzJ6Yk51anZfWXppUWRWcTRaOEp5Q3dqeDF1RU5vTWVhQWVBWGRxTk8xWHdubU9EcjM4Tkd2?oc=5",
-   "s": "www.pib.gov.in"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "Defence",
-   "h": "Raksha Mantri to grace Ambassadors’ Roundtable Conference ahead of Aero India 2027",
-   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FLVVlcHpoaWJCOW5KdnEzUnk2U1NHNUJvejJ4dFpGdV95ZU03bGFGQmNHUFBKd1d3M2U1dm9HVmhpdGxVNGFPT1oyTWxzSkFHQWdTeERKSXZEa3h3emJ2T1BYQQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRa3JfbUE3V0JUTUtrRnRoYnBwdEl3Vnh6M1ctdkFaVGh4Tjd4ejlBNXhraklaN18zOU16aXdBMFRPZDN2a0dnbkJWa19UM1dWM01hcEp4alMwYTM2Y21US29xV1RnNmNpa24zMUVwbVBLOHJHWkdfeXE2blhKUQ?oc=5",
    "s": "pib.gov.in"
   },
   {
    "d": "2026-12-03",
    "c": "Defence",
    "h": "Aatmanirbhar Bharat: MoD inks Rs 767 crore contract for Self-Propelled Mine Buriers for Indian Army",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VVjQwbzNWS01oYnlRUUpDd0lLNHhrR1lnODBoNTNselFPQ21pVTcyNHA1SlNNYUFEQkFDVjRJMjJDSWo5RjBRVUpZcHN2VTRORTNxWGkwUzhHZVZpX1JfOWJycWVrU25f?oc=5",
-   "s": "www.pib.gov.in"
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OR2s0MGRUZUhoU2c1ZHoxcXVQVzZiY1gwZ2RkdTB6dVczaExRM0YwaDQ4c2pubDVkYWszNThSQUVKejlHUXJER3lfQm50eFEtTTY1RkVHYzVmVUEyZG15V1pYU2NtRVhicE9JLU9wa2FfeXB0dGV4bDNjMUk?oc=5",
+   "s": "pib.gov.in"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Defence",
+   "h": "Raksha Mantri to grace Ambassadors’ Roundtable Conference ahead of Aero India 2027",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sTmJja1hxZlFGb2p1b0pyTXlsdVlqYnNXeGV6SFg3T0dfcUdFUWNWR3FSMEFkU2JfUTVJMXpSenA4cHktc1VHZmtMNFJqRjI3M1dVRjBmekFKVTFzTTVtZE9nMVVFR0phM2lpS0ZRRVFSM29rakJJVEtnaw?oc=5",
+   "s": "pib.gov.in"
   },
   {
    "d": "2026-12-03",
@@ -164,10 +682,10 @@
   },
   {
    "d": "2026-12-03",
-   "c": "Defence",
-   "h": "Vice-President Shri C. P. Radhakrishnan Commissions Indian Navy’s First Indigenous Multi-Purpose Vessel INS Samarthak at Karwar",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SUnVZX0pRZHFoR1hzako4cmN4cEh1TGM5RHNWc0tEZjJic0J6eWdsOVRScW02LVZlaTkwcFhMbkZ1eVBMREFUemtIV1hrU05BSFM5UVB6cW5aZDlOekVZb1h3RS04bEl2RWVCM244QlhOZmh3?oc=5",
-   "s": "pib.gov.in"
+   "c": "Science and space",
+   "h": "Space Wrap Newsletter | India's Space News & Insights",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMVk5Y0txZ3hEYkZWVW1MWDhza3Q0SlVDTmZXc2JRVk1EVklsQjJIbTdaNl9XUTVTVWdrbW8wU3dKZkdqTEFwSTJocHVOLTdaUWVGR0ZNQkZzNUU?oc=5",
+   "s": "The Hindu"
   },
   {
    "d": "2026-12-03",
@@ -179,9 +697,9 @@
   {
    "d": "2026-12-03",
    "c": "Science and space",
-   "h": "PM Modi hails ISRO’s GSLV-F17 launch carrying EOS-05 as proud moment for India",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbFVNQjBoVU5FdXpMcHgyNWl1dFlWNWZRSnhsdGQ0RWZxUXZ0NjRBZ204LXU0SDNRQzF4Y2hCMm9saGFHVWhnbTBwalVWeHJ2TnJoU1BlTC1ndXN4WDk4UThkVHZKdnl4QTdTbERPN0szN0VCVkU3aWVmRGVrcDBTS3p5T3NKQjBxWlN4TUVHQlN3U2QydzhDZU9TRnJFNDhDb0lHTG5B?oc=5",
-   "s": "DD News"
+   "h": "Inside details of Isro's Mission Antariksh: Mini underwater space station on Earth",
+   "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZzRRWmVsSkZsYXUwM1JNY3A3Q3ZkclA4YXBZN1pEN0Y1UHBEdFh6eDRhYkFKSEFHUUlWbkFzNldiTVhoRUtpVGdFWDhvbHdoZnM2SFFRUkhQNURvcjZBRmJ3M2xTU25DS0ZSeDdsYXpOQ2tra3lndUYwUDBTZm9HVEYtRTNoZURpcENKaXdId3VOaVVyaGlDTnpZZHVoMlZsaEV2VXBJU1VDVDl6TGhvbVNHMTF0VWotbzN1bWRQcVhyQ3FlM2U3OWVSaUJkanhhYlRWVlZ5ZXFfYWtWTnAwYmZTV2Q0QlZ1Ty1oVjV30gHzAUFVX3lxTE5tU2pMRXdHTVpZdFBGY0kwLUw3dWZkV1pkRjVrc3VBU3poNUNMcDFqUkpsTE9BQWZZbV8xZDA0VENpeEtsV2Ewa0NHTjUtQjBuUFBQdnItQ283LTV1Z0JtVzJRT09OekxMV3VPUGhzTjQ1MUxBN0dYQmlJUWpwc3BLLUVER0Q2RE1zMUhSaFRaU3pvRzdqenpXaV9ESkpnT0NZbmRHMkwwYkNUTnFORHBLdTRpWGNCbG4wUGROeXA3RnJXcWdnT1Bhd1UxRmp4QlJaWVBUT1Z6M2x2cGtZbTR1OFBUcUdHYUhKM1hDSXFZcURsaw?oc=5",
+   "s": "India Today"
   },
   {
    "d": "2026-12-03",
@@ -199,17 +717,17 @@
   },
   {
    "d": "2026-12-03",
-   "c": "International",
-   "h": "Global leaders praise BRICS Summit under India’s chairmanship",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWZlLUVFTUN0blNWVDFjbzRJSTFRNm5QU1JpNHFtd19PaEhqZ0V5WGZSRUh5MUdCZ2tPVldTaEpGMk9BUGozckh3STV2SkRXTlFnVWJhTTJMSWlrUDRhdWItdF9CUnFwVE5BaWRCY0N0NG1NQkRHbHczQVFaSkJBaXNHd3dMRldMUzJrejlFTQ?oc=5",
-   "s": "News On AIR"
+   "c": "Awards and events",
+   "h": "International Day of Persons With Disabilities: 5 Indian Women Who Turned Challenges Into Strength",
+   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV2h4SlRKMGdmc2tpS2hmVVdnYlIyR1Q3ckUtMktJNnEyemFmN0xWRDA4d1M2SEdhVUpjc3BXaWpxdF80WXY3SXlhQU9ZX3BpbFBCcDhVamlZdmN6OFA5aDBuMXU0NnpDbGJfMU5Ob09CZ050ZHYxcndLaGVZZnFsWENkMmRRSS1aWDROOTBJcHg5Q1pzR25HX19DSzd2VU5KT0xDMlhRQUswSVpleGVHY0t0ZDZHLTM3V0sxQzR2Z3RWSjNPQnNSelhmbGttb0VEQlpkNTdiOFo4M0RqbWs3VElQdUlaV240b3fSAfABQVVfeXFMUDc2NkVxclBFc1BsNURTQXpFS3l1dmlnaDRWd1JwSExfMzRNUC1NN0ZaREVvQXlGTENTUVlxU19CWW9RNVdKR1haTmV1LWoxY0VSZ3hoalJsVHBWdmpsWTJXdmxYOVBaVlczWVZSUkFzaGxSTm9vd2Z3U3A2cUJGWXdOQ1pNV3ZkMk5QVU9KVnhHSkUwLWFwaTdBOEZxWHpnZC1kbGFmQUtwcDg0UjdQRnVyeVF2ZmF0bHdjM2tYWU94UHdXUUxrcEZNTDNxdHUwVXE0Qmo4U3Z4UElDejkwWXRCT3VtNkhKWGtUV1lTQ1dQ?oc=5",
+   "s": "Herzindagi"
   },
   {
    "d": "2026-12-03",
    "c": "International",
-   "h": "Putin’s India visit for BRICS Summit will provide opportunity to discuss bilateral ties: Kremlin",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTnJHMWEwa2xoMjdWQ2hpU1ZHNGpVaDJ0Tm1pMFpBbk03VEtuSXlaSkM2cm4wUmFVVDgxRTBqR3RKVmdqQTdWbU9IWVdObko1elFEajBNSlVmc05oTHNFeUNNUWE0dTJQTVpxRWVreGhXTmNjTlBsWU13TFQ3UnNWZzhDLVJ0RDdRdXBGY0c2LWgzSl9JSXBPQnBuSUhFaVpLeGcxY0wxTWJOZTcyRTJLa2RDVmpQTXdJX3k1Tw?oc=5",
-   "s": "DD News"
+   "h": "Global leaders praise BRICS Summit under India’s chairmanship",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWZlLUVFTUN0blNWVDFjbzRJSTFRNm5QU1JpNHFtd19PaEhqZ0V5WGZSRUh5MUdCZ2tPVldTaEpGMk9BUGozckh3STV2SkRXTlFnVWJhTTJMSWlrUDRhdWItdF9CUnFwVE5BaWRCY0N0NG1NQkRHbHczQVFaSkJBaXNHd3dMRldMUzJrejlFTQ?oc=5",
+   "s": "News On AIR"
   },
   {
    "d": "2026-12-03",
@@ -228,6 +746,153 @@
   {
    "d": "2026-12-03",
    "c": "International",
+   "h": "“Will certainly make use of opportunity provided by BRICS Summit”: Iran hails ties with India ahead of Pezeshkian’s visit",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRXRUMjB6WmRFZGNqaDlGbXJLQXZrTm1Ua3FPWHhPLVhDeGlfVzVxRGJIN09HUThqbDVwOE1TZTFWNmVNTWl5dTdQZ2dLU0JKQkx4dy1LcFNHdjlsb2ZZYXVtaS1VUFRNeW9EV1JJc0UzLUVfcjlfemd1UnZHeGdHaUdrT2cwTnBSbTh1Nk9tTDR1SnhZWlF3RURFSndiNndqUGJQdi1lN1FiS3hDMWpSSmtZeXZyTzIyc3ZpTmprVnUtcktIdFVsZEEtT3U1VERTOThlU1lfMDItejA?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "International",
+   "h": "India hosts 8th BRICS Youth Energy Summit, focuses on energy security, access and innovation",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSTdYbDMxNy1laEJZdWdYNTQxMGJJTFZVQURpRF9RNU0weHBOdlhNczlTODZLSTVNSGZlenh3dWZ5QUoxTlo0WlVpTXZpWXBQVXJ6dEhSd3FLa0RGYVlTRDZMMEhlaTZzMk9PRzRYUy1GZ2tRdzZPbDcxeWlSSHhWVklfcUN4NnBfbGJ4Q0w0QVdOVXJScS1HZU1mR3EtSG9oRzF3WUdDZlhoN3RPRmd1aFlsaG9rNVU?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "International",
+   "h": "PM Modi Thanks BRICS Leaders for New Delhi Declaration, Says Grouping Is ‘Wider in Reach, Stronger in Purpose’",
+   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZWc4U3VtZUZaNU1yZGNkd3JZVVAyNHo5X1lrQUFBVnpQRzdJWkE3NFpqN2otcFNweGNzcXctb09jckpoand1eUxqcWZtUUZrYk9MT1p1bjJtYWIxZDhkN1paTXduM3lZNmtteklYeU9Kc000ZGZueU93eEJYUFFSTkR1aFFrYUdDeVNJQkE3bTNoQTEzVTZPSVgwTXM2SFBtWlR4TkM3X3U5RWZlZDdQU0xoOUJNT083dThJU0phNS1VamF0MlB0MTRqUnA?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "International",
+   "h": "‘Digital world returns to its homeland’: Brazil President Lula hails India AI Impact Summit 2026",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbkNxd2JyZTlBNXZtUU5DLUVpOHdsNlR1YVlZTXczdTFQZG5yN3VuODEydXJ3OFRpb0VDcXZRS19feHNPaXpIWmlyS1dsLTdUTzZVZkZaOWNqTEoxcGRfTTJybm1zVDlabTdJTjNSb2FaTGNHc19Ba094TVdScTNVUU9oWWVFR2pTc1ZmLWZVelpuR2h4Nm5tQW8tbnZHd0pjWl91SEhKbGM3LVJ6c2pUUEhaeWhGbmh5ZkRF?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "International",
+   "h": "Xi Jinping leaves for New Delhi for BRICS Summit, to hold talks with PM Modi",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmtJOVlrTGlyVVZZME85dkNhdGNxZVdhbEtjQTBzb3AtM1R5OXZtelNZSXRrR3BPbFpoV3oyM3ZYcFFWRjdKUl9xSWZUcWxPWEg4TkVtSTNFdWRraDdNMFRQWm9heW1fUG4yN3VRcDVZY1B5SFJDNWtENXpscng2WEpsYWkxN2RUb1IxQkRFeTJKNUhUTVFNNXNBOUc0MHU1bG84?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Polity and economy",
+   "h": "Rajya Sabha approves delimitation, women reservation bills with voice vote",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYzNNMzNvZXRPVm5tdUs3SW1rcGdLZ3FyRnBYd1I4OXBUVDllTWpSQ0xQNFBFdlRGOGs0a21TRTdzY2E2T3NLeE1BRnZqUnVURVdNT2ZRSHBYbDRycW5EX1RWcVVzOVo5WDFpQm5EejlrS2htZk83WWpxMXNremZUelNTdklWSGtVc29zNGQzbjRKdVJ3cWttVTdTUTVXMEZpWFVaN0NEMjBTakxLbmNJdi1vOVc2LTVzWHhWdzZUQzBxYnk2YXlwaldRTnZpQXJGcDMyT9IB2gFBVV95cUxQdUUtY1NFaXNKN1hjUmJUZGxnMDRzLS0wSmlra0NrS1hfYVFzZlEzVXRLXzdjcXR0QkZnQmVBUmR0QkxBQXVaeE1zNXAxaV8xRmt0U0lQVnhBSmRCejljakZjb2RqUVJVUVdEdlFYZFFCTkliU0t4MmhvdWdBM2NyakZ6YjNCWFdKRWN3OUJORWd5cmxDdXFhcmxJTWZKcDFNR25TcEttRUI4MHJGZDBMbWpzQzZDME16ZjB3REtzNldUVTROay10VTl5TkVXa3pFMmgxNU05RlM0Zw?oc=5",
+   "s": "Business Standard"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Polity and economy",
+   "h": "Judiciary's job tough under majority govts: Supreme Court judges",
+   "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQUGFWX19NeVJweUVaLWFOY05EekdlT3lwdkVrS2M2V05iZTU3SzRPamRHS0ZwcUt0ZGQ1RGlWWjdVQllaZzFfSkFmRlRnYzJOeHJnNHJZb0V0c043TVE4Zk9wTV9WRUExZDRUem9Ua1p5WTlRd3pzRjBIMk1tT2d0Q2xiSUdVNnlEb2dud3h6OHRZVEJtemkxN0NpMEZkUkQ1TmF3Z1JuX1FHeTExU0Vpd2JUVW0tTXVmeWVqNmRjTmp0QTZCWk51cFpzTHBFME1kZ2VlUEh6eTY5d2QtOWlkekY0YkdtWWtZblZTOGZGSUdmbjVCWDF4bWRQZFpJRkFmeDFKX1VMMzl5NGVRTUZIN0ZqemhuUWNIcmc?oc=5",
+   "s": "The Times of India"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Polity and economy",
+   "h": "Delhi’s Unauthorised Colonies Set To Get Three-Year Reprieve From Demolition And Sealing As Union Cabinet Clears Bill: Report",
+   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPM0ZIZW56bThZZzQ1ZXhhNmFfdEFoOWxqUE1IT3M5d2RkUUFGbGRzUGRXLXpUTDJSQ3JTeUx2TXN0QmxkR05PY0FRT1FqeVAzYlpvQjRwY1JvN2pvVGlEZlVQd3ctb3RGY3M3TkE5Z0F0eUxkTy04UjFZNUJYeUNIcnpEUEcwN3puZVdKZjV5TURNdzF1Z19yTzZDaXNkVloyUWZYSW9USXZHYVlrdzJSaGZZVnB0ekFhLVpneXZfUXZkM3lHX1J6UEJRcGVsaXZ6ZmdVT1gxRTlsaU9ySFVvSGVLX0VOVDU4WEpGZm81MEJOVERN0gGEAkFVX3lxTE5rQnpOYUYxSFdtWUlxQ0VWOXRhVDVjQ2doMHUteHFseHl1UjFOY3FZRDhBbWtUaTk2V1Z6bEdDUEtwWWVIenpNSzZJS052VW5Kb3hVcDNkMFFiUkZENWZYOUZCSHBIakZsQk5ZZ2wyN1RWV0pLN3FpZXh0TS1mOEZRdU5qWWVPM3JUaDhzZS1QZDg2dWdFelhSWC14akdoY085bEMtRlVUQko2cjR0SkhtenQ1RENmUWtiVkJxcmVrR1BNVzQ2bDlwOWdJVmRTekdiR3ByLXNmSEtiei1jNmk1YzNiWTRFVERtX0t6MnRzMkJhd0hzYUtmM2JZSklkXzN0RDdW?oc=5",
+   "s": "Swarajya"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Polity and economy",
+   "h": "On X, FBI highlights India link in Nikhil Gupta case",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMVQyVzBQT2hBU0NaaEVLcG1fS2JnMkY5T2xHN3ZiZnhSUXZNQ3piZHlSZEZIOWNVZ0t0YkpnaG1pZVBRUVhEMS1pYU9nV0FTYUlBTFBiMk11dEI3bnNTV191b2dubFdYTi05RExocGVZelQxTzVmbHFBX2djTUZyUVFRdzlBNlJ0V2lHRGtTd0t3MWdkajNQTjFuSU5HcG1UNmpGeFRndjA2cVBwRU00TGNNVGJ6cjhWOWdN0gHAAUFVX3lxTE5SdTFaazFJQ05lV21YRjdGbUJYWFFJWVRKSnB6TFF2dlN0MGEtX2VCNW1TamNFVHNYOUJjYnlBRnFTU2Z3WGN2RjZPQkRZTTlGYVJTcFFaVVBfdEN0S09MdHp3VVpYcllRTVBjcFpCWGUzaDhxVW9XMUt0SFZzQXlNUk1Hc3JtT3p0N2pfUVJyelhIaDhnTUNDZTZxTzVwelcxUlhQcTNMMlBKYUV6bTRWZGtVcl9weS1PZWZpVm9WWg?oc=5",
+   "s": "The Times of India"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Polity and economy",
+   "h": "RBI eases forex reserve rules for small firms, removes $2 million threshold",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTXhXVkI0dnJ5M0p0cTkyODhyWUxwaU9Mb2x0NkxXYlVpM3NDTXEyMy1jRkhZUGhkd1ltQmhmaUpoMnJDenltM18yQUE5LVlVRVA1UHZQc2ZUaE9uOVlVVlRoZmt0cnQ3QzFrd096WEp3LVlKVXZ2YkFJUkhCc0g3VzFMWDlJaTlzVTdVYmFuXzc3TFVwcHA3YVpiZ0wtYnFEbDJiZkpQWnhUVXhveU5rTWxFdTM2RDJkeGY0YWI1bnBZQ2dUbUxJaE9uakFfWlkzeHhBX1lpWUtrbXN5a1oxedIB5gFBVV95cUxQV1Z5cnVKeGpiQzM2TFlfbFVwY242SUpmaDRyRnE3UWplaHV6REY4ZVU0QkNrTjZLYlRISExTbWhuS3RtWVBzNXJMTEtnTGhjanRCLTBtX1VyNHQteGVRMjk1M0hFZ0lLd0UtY19qSWxIWjlhc1lpUGdFTmRYeUptTEtmZDRUSmJEcjJKWHcxUE9NeHBiVlZvakx6ck0wUjh4eFNRcXRKZF9KWW1uQmhBTVRxUjhhbkdPRk9VbE5NcmFUMHhmemVRc3JuY29tTTNMcU1uQ3pzdC1WYXZDb0JUZFBmeFRGdw?oc=5",
+   "s": "The Economic Times"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Environment",
+   "h": "Centre notifies 38.9 sq km Eco-Sensitive Zone around Assam's only Ramsar site, Deepar Beel",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPenJMbGxnLVRBUmtudW5HSGllTXotS3NMTjR5SzRHVFpEZmR5TnhsOXFSdzZWTmVhRXVPWTZVcHdCaUlGRkdxWDlyM1FKV2N0d3I2eS1xWWlkMXV3SjlUQ09EdGEtVEd3VG5LRjhIT0FqeHQxTDgtb2lXc2hYMVFmTXhGU2NpeTJ2ck82bTRCWVRJOHh6ZWNacXRFbTI4enFaOEZHcUw2NVFIaFIwanF2OXhyUVRsUWMwMllEcDNkcXdZaFRnaDRDcllnWmZTWllKRjRBeGF4cmdlMnpsRmI4Qk0wd3VnS3Ff0gHuAUFVX3lxTFBFcWlJRkRZUnphVlNEdFhwTVc0TnNMSFZndHQ2OWpoME84d2dzZVM0TWY3eERuZW9vUTVsWDNic3BacEtzMTZPMGdOU1pweldSV3lEN0FOc3RrOGdEODFVQzk3ZGRTNmVaV0JmT2NuVzAwamVQVlBKUXd6ejhjMXNhWDJ5UkhxaThpb1RBN29OYW0yNy1RZWl2MmJWUmpmVUVwdHR1TFZKYmZTYkVta29ybnVMMzR0RDB0SktjQXZkUExRT0g2Nl9JTlRlaTlNLXZKSzN4SzAtakNuY2JqdGp1VXBIc05QV2taOEY4MlE?oc=5",
+   "s": "The Economic Times"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Environment",
+   "h": "Tigers had vanished from Thailand's oldest wildlife sanctuary, Salak Phra, until rangers released nearly",
+   "u": "https://news.google.com/rss/articles/CBMikwNBVV95cUxONHNXMkpiZ1M1NG4yX2Fqek9HVlNVQTRmVUlsYWZyMzZPcGExRkxQV0hCMmFpV3E5UEZubFYtUmlLLTN4SVRBRGUyc29FeGpBS2taQ2J0bTFWN042NzZndjlTY1Y2bkkteGVObVhOSjVRcmtMTmdpajUtZVlveDRKT1VTVjVMcnVLamFFMGU5QjhQYnhaN0ZjVVJTM0VENjF4OUl0WG5vd2hiaU13OGlDWG94S19mN1FSckRJeW1EWVlsTnJaM0MxZy01TUxVVDVoZ1gzWWJYVGFtQk9PSGlXLUdRMHJOYlBKOWxhRWo0aDdVQjJwZDdLaE93LVNaU19fcVBlZHZNNjdqazFVVXZDZlo1bDlQQ3VrTnExelJ5QjBOWlI1ZkswRkgzb1o2ZEVlY3RqV1FkUF9HeFhHbFhCLXZsdmxtdHpPQ0k3RmZMOFdmV0NOSUVNVEpJdXFvbkhBQTl0eUtHSzZ4X0NBQ21tY3Jsb3c4REhzUFh0T0JKeTQ0bzdfVndhU2tfWFlOcGxINDJF0gGYA0FVX3lxTE9JcGpaUXQtaDEyVGJBSTBvUk1aeU5SN3ltVmlNVTlfVTdrZ2xZak9fRDlNdGdMUmw5YjlJZDRQUGZNU0l0ZWo1Zm9NTHhxNUR5MnNXZHhvZWRJbzZUM2x2OWFfblBRNVh1SW9QUXNWREVXcDJNX20zT3VfOHFtSTBpOTl6dWRVMlA5ZGg1V3dpeU1uQ3hoSnNaaXpteDFTUnVsQ0RMNW1wZmVUWU44NzJNWlNqaC1nWkdIUzhVc2cwb1VQd0FTNXVuc2lUcXBXdEhvNlZJbDNQTlVRbElCekJsd2hTd3hUeTQxUVdacXBIN25QLTRwcHJhNkdYd2xxNERmZnE5dWRKOGFzeFhEdnBPY2tRUTVuM0FOMjhyazY1RG50Q2NISFY4MnFjbXNsRmQ4LXp1NThwRkZKcktPSUhhRENIWXJlY3pyQUFOX29nQlBna3VRcGY1bjR5NEtYY1FqQzZNT21BMkVETXZtQ3VXSTI1T3ZQa2d0QjJGeWpYRi16amVVc09IenRxVk15QXZiTzhVTmgwag?oc=5",
+   "s": "The Times of India"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Environment",
+   "h": "Assam says Borail sanctuary land will not be diverted for high-speed corridor",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSzVxc3RENEF1X2ZPY1FId0s0bjV5Y1FlVVVLR1FFRDNrM1lLQkRrRC04LU1zTHAxMW91bEVnUTJNaVczMExxRGU0ckZ2YjFuQmxrQ2k0QnFXMGh6dER4T2pQQWpkdXh0YnJpeFNWMHNRdVl4cUV0SUhzWnBhR1V4MGhwTmJxbGRsTVJST0tJQlNBVVVKNE91eXpSV0NwZVNuV2F5Y0paUi1TSm8tS2VZUWhiOXpMMGhRSU5hczJDdW1LYV9uWWxJbU9jYlBtZy1JcGpVQdIB2gFBVV95cUxNaHYzcXV6V0VQdnJtVzVjeHFxcTFzSmhFUDZvbHVPWE1WdDNoRUJ1Y0VvVU5CWFYyaGV3YUp6Zjg5eUVOay1MVm9qSG0xTWN4M3h5UTE3ay1DZnlUakZKdVlVYnplaEpTSFpfbEFxcXpjM0hyWk5YWkZUMnhMcnNZWmFvVGZCN3ZJQ29ZRlBlOC14eHh5TW5JRnI2bURSYmdENzQzNHpOVGVnYlRTWmpHYk5qdUZHdU82YUt6angzVTNVNE9pTDMwMFN1NHFCTDN4UDR5SkV2RTdpdw?oc=5",
+   "s": "India Today"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Environment",
+   "h": "Cheetah in India: From Extinction in 1952 to 62 in 2026 – The Story From Reintroduction to Natural Reproduction",
+   "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPOEplSjUzQTJHWkF1X25fNjNWUWhRVENYSnRJU3lKS0k2U2U0ci01Um5TSFBiclRFbFhqaTlmVmkwaC1JN1RubnZrRlFfWEI0bU1qeFotYUNzOUZKLXRLa2l6R1VDWTI2UjZaOFFIUVcwNzMweTdRdmpual9XR29MWDN2UFV1QzhnZ2ZTb3U1ek1vT1RocWc1TjdIYzNfc2FmZkxIMW5zQmhQZjRrM2k3bE5rZTVVU2VVS00yR2ViLWFJSW1SSk93SkxrdV83OE5tY2RWdS1uWTd6YWtfbmZxd2RuczZ5ZmpjRElGTjJyT1JNMGdJLVhPTWptVVZwdTE1WVHSAYgCQVVfeXFMT1VjUHoxdmV2SWppTnlpeU96d0FRNnlhWGt2T2U0TnZwN2lQYXBrQVR1Smhxci1KOFJvLUxQMmZraGtFX2x4TWhkX3YzY3VWYzF0ZmNuZ3MyQUtuQng0Q3paTjZFRXAwSG5lOEM5ajBZdFJ0MmMyZTJ4VWlmY2lMcG82WWc4eUN0SXR0aXgxS2tQek1BcTVXWlFxWEtkcU5CdjdmNnp3N0NtUVFnRzBLOUI3UWlTaVRLMkFQZ3BqUng3aGJfSkRRVFh5YlZKZ1hKc2RtOTBwNEtjNV9iV0ktWHJBeFE2WmJhZkowMzZmT0g5MUJGSG9WYy1JZXdUOXJYWEZCaEo1NzlB?oc=5",
+   "s": "Jagran Josh"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Environment",
+   "h": "Conservationists began releasing deer into a Thai wildlife sanctuary in 2011 where tigers had long been a",
+   "u": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOYmlGbVQ2WjQxRG51UlZLNmVDMU52OU5URU1GS3JtTHNIelgzbEYwQVAxUk9vWktlTE55QURiYzNEZDVueVpRNE1OTlk1NUhjRkhUNHUzVzAwaU1oU2FFMEg2aWN4MFg2UVVjSWYzV0F0UzVxMFB1UzM3eDd5c2ZQZHA3ZVI5RXdxY0NoVElwOE5fX3IwQ2hWSlRDRjAyQVRKX0dfWU5VYzBPZU5FSTZKeHdoTEZwRnkyZzdlSWNiUlhSdEQ4SGx2MFVNU2VwcEZMOEZwUDRhVUhBU2hWOEFfZE82UFpyTWVpWEVnM2RRblJpS3dDd2FHQ0NaaG5RRk84ZzY1V3hnc2JvZG55UDhOOXFEMHhoMFl1ZllObHBOTWJFQUpQbWsyTWZlM19MTkQ2RkJrMXFxT3NfcGhrZjJnRWlueDVFQ0p2VUdmSmQ1QXU1UXFZS2Ffd3FrZEpIZ2Y5a2p1eXJFalVkYlFhcllHbEpnVzd3dEdzMUpxNi10TC11aEcwcUxqN2ZNSGZrU1NtMnRkb1ZtUXdzQdIBnwNBVV95cUxQaWpyOWh6dVpIQVczWUprVFlENWNiLVpOeUEtVFpKZFp5NjliRkxsdVU5T2Y0YUt2bGRMUkROYlhBOC04MjQ3eUxxWGkySW9POGVOX3FDT1FiMnJlbmtwb244aElCdWJPbUdnZHJBcXN3d0ZqeEYzbW9iR0wyc0hWQk5yNHZfNjVDdldXcXZiMVk4SFV6MF90TS1EZEd1d1JQN1JuT190cVptMEEwbmlQV2lleFRkTi14Y1JkZE1ucXNseUs1bWoxdkxtYzhpRUtkZmFWSTJObDExOGJrOUpYdjFOTzhETW1WN1B6QllUbkZFdHJIUEVVLURPRHJNd1lBZ2ZLbk80UU1tQVhYczZiRGo3c1lFSUpiMTJHX0haOWltUXNZNlRGdW5NQ1hLMXpaTUNrbW1xSERIRnZOYmVoS0Q2NDlzUlVGS2R3ZXg1a2ZoV1RsUWhxa2YwcEl3S0pBVFJ1T3lhNGszS2FDRno2NnZvRHNBajdFMUlzODI1OTEwVzV4T1VfekdmbW5GV2Rkc1JST1I5a2RkYWxrNk5B?oc=5",
+   "s": "The Times of India"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Environment",
+   "h": "Reversing Human-Wildlife Conflict in Manas Through Grassland Management - Mahabahu.com",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IN29wYU1GcDVCOWFsV0EzS0ZkRjYxWnJja3FzcWFJUFBEZGNFdFljelU0dmVFa1pjalE4REEtM0tFY0lTYVdlSGhmNnhhcXRrOGhMVWM0VFFjUXZzQTB2OV9pRVVGLTI5Mk5Na2tlSWZjQdIBekFVX3lxTE5sNUdFLWM4Q1dtalBKWTh0MzhBM2xITm10X0V6SFNfNUhzUDh5enBicFAxNXktTXFicktyejF1VzRwVHJtaHc1Ri10UF9XcW5KMWRZT0I1NmJqS0xDR1gyaVNqYS1sUmRQQWM3T1F6cGhqUXo5M0hkLWtn?oc=5",
+   "s": "Mahabahu.com"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Defence",
+   "h": "Dr Jagannath Nayak takes over as Chairman, DRDO",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR2dnbUUyZklBR0xSZWpqWGdQRlhIc0pxam5oLTNaSWJFWnFsR3dUTVZveThnVkNMVE5kUXY1VWhSLXcyUVJ6Nm1KTmRHdUtzTy1nVmxzMGY2Q2EwcTk5WHNIbkVZRWdyTVRxVE5nRU1pZG9DX2dZUlZvQlBUZEwtSFkwdWxacXhSYVk0OVJJV3UycS1UOVNSRmxUYzBQa1U?oc=5",
+   "s": "SP's Aviation"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Defence",
+   "h": "Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WYzMxandDcU9Oa3FRVThEcWhla0lxbjZKMmlyWS1Fb2U0Ym1aOHRrS0cwazlRbjNENVZwYnF5Ung0clAtd2F1V0xpNWdfbUZHSE5RcU5FNkxVQ0hRdlRrUEJoT2xnZ2dDWTNF?oc=5",
+   "s": "pib.gov.in"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Defence",
+   "h": "Vice-President Shri C. P. Radhakrishnan Commissions Indian Navy’s First Indigenous Multi-Purpose Vessel INS Samarthak at Karwar",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SUnVZX0pRZHFoR1hzako4cmN4cEh1TGM5RHNWc0tEZjJic0J6eWdsOVRScW02LVZlaTkwcFhMbkZ1eVBMREFUemtIV1hrU05BSFM5UVB6cW5aZDlOekVZb1h3RS04bEl2RWVCM244QlhOZmh3?oc=5",
+   "s": "pib.gov.in"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "Science and space",
+   "h": "PM Modi hails ISRO’s GSLV-F17 launch carrying EOS-05 as proud moment for India",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbFVNQjBoVU5FdXpMcHgyNWl1dFlWNWZRSnhsdGQ0RWZxUXZ0NjRBZ204LXU0SDNRQzF4Y2hCMm9saGFHVWhnbTBwalVWeHJ2TnJoU1BlTC1ndXN4WDk4UThkVHZKdnl4QTdTbERPN0szN0VCVkU3aWVmRGVrcDBTS3p5T3NKQjBxWlN4TUVHQlN3U2QydzhDZU9TRnJFNDhDb0lHTG5B?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "International",
+   "h": "Putin’s India visit for BRICS Summit will provide opportunity to discuss bilateral ties: Kremlin",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTnJHMWEwa2xoMjdWQ2hpU1ZHNGpVaDJ0Tm1pMFpBbk03VEtuSXlaSkM2cm4wUmFVVDgxRTBqR3RKVmdqQTdWbU9IWVdObko1elFEajBNSlVmc05oTHNFeUNNUWE0dTJQTVpxRWVreGhXTmNjTlBsWU13TFQ3UnNWZzhDLVJ0RDdRdXBGY0c2LWgzSl9JSXBPQnBuSUhFaVpLeGcxY0wxTWJOZTcyRTJLa2RDVmpQTXdJX3k1Tw?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "International",
    "h": "India’s BRICS presidency transformed shared vision into win-win collaboration: PM Modi",
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT0FLMDVvWlJIWlhyNHQzMjBxYk5OYXVKSFZyMW1DbzlZeFBlNHZvMEQ2U1FZSlh5UTZlSVpTQzcyTWEtSVBhclJCelAwTEM1bXpBNWd0eVFHUFVMSEJNTUJuckpNc2VFZmZDNjZFNmhqQ2tTTnFwd3VfeW91eTRieDRmYmttQXhQcjl6NnI0WlhJMDFNZVg5OWlRUmFKZTBHSVRnR1NxMVR4aEJlelNz?oc=5",
    "s": "DD News"
@@ -237,13 +902,6 @@
    "c": "International",
    "h": "Ethiopian PM Abiy Ahmed Ali arrives in New Delhi to attend 18th BRICS Summit",
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWRsNFdxbXFuMm9TaFk5UUdaTG1qdWp0TE02Q19ELWItNldKVXNzSFBHNnM1TnE4eXFIUXJXSXFzRmExTVlSVDVlQ0tLckxZRFE4RTlCR3FaUkdNZ3l3NzBiOTFkYUVXRng4OU5GQnJ5X21fRC0zV1I1d0RjWkdjV3VHallLbk0ySW5IWHo0YVBseGpFbkIzUmlGVUxsMkxtc2FETA?oc=5",
-   "s": "DD News"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "International",
-   "h": "“Will certainly make use of opportunity provided by BRICS Summit”: Iran hails ties with India ahead of Pezeshkian’s visit",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRXRUMjB6WmRFZGNqaDlGbXJLQXZrTm1Ua3FPWHhPLVhDeGlfVzVxRGJIN09HUThqbDVwOE1TZTFWNmVNTWl5dTdQZ2dLU0JKQkx4dy1LcFNHdjlsb2ZZYXVtaS1VUFRNeW9EV1JJc0UzLUVfcjlfemd1UnZHeGdHaUdrT2cwTnBSbTh1Nk9tTDR1SnhZWlF3RURFSndiNndqUGJQdi1lN1FiS3hDMWpSSmtZeXZyTzIyc3ZpTmprVnUtcktIdFVsZEEtT3U1VERTOThlU1lfMDItejA?oc=5",
    "s": "DD News"
   },
   {
@@ -269,45 +927,10 @@
   },
   {
    "d": "2026-12-03",
-   "c": "International",
-   "h": "PM Modi Thanks BRICS Leaders for New Delhi Declaration, Says Grouping Is ‘Wider in Reach, Stronger in Purpose’",
-   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZWc4U3VtZUZaNU1yZGNkd3JZVVAyNHo5X1lrQUFBVnpQRzdJWkE3NFpqN2otcFNweGNzcXctb09jckpoand1eUxqcWZtUUZrYk9MT1p1bjJtYWIxZDhkN1paTXduM3lZNmtteklYeU9Kc000ZGZueU93eEJYUFFSTkR1aFFrYUdDeVNJQkE3bTNoQTEzVTZPSVgwTXM2SFBtWlR4TkM3X3U5RWZlZDdQU0xoOUJNT083dThJU0phNS1VamF0MlB0MTRqUnA?oc=5",
-   "s": "DD News"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "Polity and economy",
-   "h": "Judiciary's job tough under majority govts: Supreme Court judges",
-   "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQUGFWX19NeVJweUVaLWFOY05EekdlT3lwdkVrS2M2V05iZTU3SzRPamRHS0ZwcUt0ZGQ1RGlWWjdVQllaZzFfSkFmRlRnYzJOeHJnNHJZb0V0c043TVE4Zk9wTV9WRUExZDRUem9Ua1p5WTlRd3pzRjBIMk1tT2d0Q2xiSUdVNnlEb2dud3h6OHRZVEJtemkxN0NpMEZkUkQ1TmF3Z1JuX1FHeTExU0Vpd2JUVW0tTXVmeWVqNmRjTmp0QTZCWk51cFpzTHBFME1kZ2VlUEh6eTY5d2QtOWlkekY0YkdtWWtZblZTOGZGSUdmbjVCWDF4bWRQZFpJRkFmeDFKX1VMMzl5NGVRTUZIN0ZqemhuUWNIcmc?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "Polity and economy",
-   "h": "Rajya Sabha approves delimitation, women reservation bills with voice vote",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYzNNMzNvZXRPVm5tdUs3SW1rcGdLZ3FyRnBYd1I4OXBUVDllTWpSQ0xQNFBFdlRGOGs0a21TRTdzY2E2T3NLeE1BRnZqUnVURVdNT2ZRSHBYbDRycW5EX1RWcVVzOVo5WDFpQm5EejlrS2htZk83WWpxMXNremZUelNTdklWSGtVc29zNGQzbjRKdVJ3cWttVTdTUTVXMEZpWFVaN0NEMjBTakxLbmNJdi1vOVc2LTVzWHhWdzZUQzBxYnk2YXlwaldRTnZpQXJGcDMyT9IB2gFBVV95cUxQdUUtY1NFaXNKN1hjUmJUZGxnMDRzLS0wSmlra0NrS1hfYVFzZlEzVXRLXzdjcXR0QkZnQmVBUmR0QkxBQXVaeE1zNXAxaV8xRmt0U0lQVnhBSmRCejljakZjb2RqUVJVUVdEdlFYZFFCTkliU0t4MmhvdWdBM2NyakZ6YjNCWFdKRWN3OUJORWd5cmxDdXFhcmxJTWZKcDFNR25TcEttRUI4MHJGZDBMbWpzQzZDME16ZjB3REtzNldUVTROay10VTl5TkVXa3pFMmgxNU05RlM0Zw?oc=5",
-   "s": "Business Standard"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "Environment",
-   "h": "Assam says Borail sanctuary land will not be diverted for high-speed corridor",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSzVxc3RENEF1X2ZPY1FId0s0bjV5Y1FlVVVLR1FFRDNrM1lLQkRrRC04LU1zTHAxMW91bEVnUTJNaVczMExxRGU0ckZ2YjFuQmxrQ2k0QnFXMGh6dER4T2pQQWpkdXh0YnJpeFNWMHNRdVl4cUV0SUhzWnBhR1V4MGhwTmJxbGRsTVJST0tJQlNBVVVKNE91eXpSV0NwZVNuV2F5Y0paUi1TSm8tS2VZUWhiOXpMMGhRSU5hczJDdW1LYV9uWWxJbU9jYlBtZy1JcGpVQdIB2gFBVV95cUxNaHYzcXV6V0VQdnJtVzVjeHFxcTFzSmhFUDZvbHVPWE1WdDNoRUJ1Y0VvVU5CWFYyaGV3YUp6Zjg5eUVOay1MVm9qSG0xTWN4M3h5UTE3ay1DZnlUakZKdVlVYnplaEpTSFpfbEFxcXpjM0hyWk5YWkZUMnhMcnNZWmFvVGZCN3ZJQ29ZRlBlOC14eHh5TW5JRnI2bURSYmdENzQzNHpOVGVnYlRTWmpHYk5qdUZHdU82YUt6angzVTNVNE9pTDMwMFN1NHFCTDN4UDR5SkV2RTdpdw?oc=5",
-   "s": "India Today"
-  },
-  {
-   "d": "2026-12-03",
    "c": "Environment",
    "h": "Assam rules out Borail sanctuary land diversion for Meghalaya-Assam corridor",
    "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPX0hScXNOU1JycnUyN3NNb2RsVzFrVVRzTFNkU0UwMlJtTFA2N1ZaSkVNNzRFMW42a2tMM2QyVnUwZzRoZXdmdG9zT3BXalhTODRsTGtmQWpCRW9wRklacVpjanlsTXY1a0hZNUYxSVR1MlZnd2JGUmtjdjVhQnVzUUk1NXBaMU1qNHM2SDBRdkRyLUtPRDkyV2VvRWtkSElWQV8weWpObExjLWR2ZjZzZEtuam5MVDJ2dXMtU1ZWMURNZF9ibTllUDhQQzZKcU5rdTZDLVFueE51cUY5dlhWcXF1NNIB6AFBVV95cUxOanU5UGp3TXd5dVFsWkh5VzktWDZFdDdBVU9MUEN6RWVXS09ISHhDLXdSdHNLNmhFYzRqd1lVa01NdWk3WWpPWGhlbEhOYmxGV3dWSndOc2htWHJSS3hZUUNSNlAtaW1SWGN3ZVZRalFiWkdUOVdwTE5qeWN3SXJOT0QxMl9NaWJ2QUJreUFSME53akxISlVkdFA1b1Q4ZGZHdy1FczZHdTMtTHRJX0ZpTWoybXMxZ1ZVeTJqM3ZYNmhqZTFEdGFWOTBMNXgwSW55bUJNNWVHdWpCTnNRcDVIb1RkYnR5ekEt?oc=5",
    "s": "ET Infra"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "Environment",
-   "h": "Cheetah in India: From Extinction in 1952 to 62 in 2026 – The Story From Reintroduction to Natural Reproduction",
-   "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPOEplSjUzQTJHWkF1X25fNjNWUWhRVENYSnRJU3lKS0k2U2U0ci01Um5TSFBiclRFbFhqaTlmVmkwaC1JN1RubnZrRlFfWEI0bU1qeFotYUNzOUZKLXRLa2l6R1VDWTI2UjZaOFFIUVcwNzMweTdRdmpual9XR29MWDN2UFV1QzhnZ2ZTb3U1ek1vT1RocWc1TjdIYzNfc2FmZkxIMW5zQmhQZjRrM2k3bE5rZTVVU2VVS00yR2ViLWFJSW1SSk93SkxrdV83OE5tY2RWdS1uWTd6YWtfbmZxd2RuczZ5ZmpjRElGTjJyT1JNMGdJLVhPTWptVVZwdTE1WVHSAYgCQVVfeXFMT1VjUHoxdmV2SWppTnlpeU96d0FRNnlhWGt2T2U0TnZwN2lQYXBrQVR1Smhxci1KOFJvLUxQMmZraGtFX2x4TWhkX3YzY3VWYzF0ZmNuZ3MyQUtuQng0Q3paTjZFRXAwSG5lOEM5ajBZdFJ0MmMyZTJ4VWlmY2lMcG82WWc4eUN0SXR0aXgxS2tQek1BcTVXWlFxWEtkcU5CdjdmNnp3N0NtUVFnRzBLOUI3UWlTaVRLMkFQZ3BqUng3aGJfSkRRVFh5YlZKZ1hKc2RtOTBwNEtjNV9iV0ktWHJBeFE2WmJhZkowMzZmT0g5MUJGSG9WYy1JZXdUOXJYWEZCaEo1NzlB?oc=5",
-   "s": "Jagran Josh"
   },
   {
    "d": "2026-12-03",
@@ -329,13 +952,6 @@
    "h": "Veerangana Durgavati Tiger Reserve set to become third home for cheetahs in Madhya Pradesh",
    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkZZSzItc24wc3otbVY2RUI2SFIzY3hXWXpzVFZDeEdmUVFMUlc1c0x1VWNBYlg2ZmxqYkI1RWUzMkdPLUctSHFwTlp4X3VOcU8zZlRVWjFGb2pIenQwelB6OS0xX2NjQXBicDdxbUVqWGtjTFJCYTF1czFTWGNWYlVfaFViMHVqZy16OEZGNFNOaFczX2I1TnI5aTNvTEhGcmxaVmRTbnlZMWdDYzQ4YUlIYWJIZWM?oc=5",
    "s": "DD News"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "Environment",
-   "h": "Centre notifies 38.9 sq km Eco-Sensitive Zone around Assam's only Ramsar site, Deepar Beel",
-   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPenJMbGxnLVRBUmtudW5HSGllTXotS3NMTjR5SzRHVFpEZmR5TnhsOXFSdzZWTmVhRXVPWTZVcHdCaUlGRkdxWDlyM1FKV2N0d3I2eS1xWWlkMXV3SjlUQ09EdGEtVEd3VG5LRjhIT0FqeHQxTDgtb2lXc2hYMVFmTXhGU2NpeTJ2ck82bTRCWVRJOHh6ZWNacXRFbTI4enFaOEZHcUw2NVFIaFIwanF2OXhyUVRsUWMwMllEcDNkcXdZaFRnaDRDcllnWmZTWllKRjRBeGF4cmdlMnpsRmI4Qk0wd3VnS3Ff0gHuAUFVX3lxTFBFcWlJRkRZUnphVlNEdFhwTVc0TnNMSFZndHQ2OWpoME84d2dzZVM0TWY3eERuZW9vUTVsWDNic3BacEtzMTZPMGdOU1pweldSV3lEN0FOc3RrOGdEODFVQzk3ZGRTNmVaV0JmT2NuVzAwamVQVlBKUXd6ejhjMXNhWDJ5UkhxaThpb1RBN29OYW0yNy1RZWl2MmJWUmpmVUVwdHR1TFZKYmZTYkVta29ybnVMMzR0RDB0SktjQXZkUExRT0g2Nl9JTlRlaTlNLXZKSzN4SzAtakNuY2JqdGp1VXBIc05QV2taOEY4MlE?oc=5",
-   "s": "The Economic Times"
   },
   {
    "d": "2026-12-03",
@@ -452,15 +1068,22 @@
   {
    "d": "2026-12-02",
    "c": "Defence",
-   "h": "Ex-Servicemen Below Commissioned Officer Rank Not Entitled To Last Pay Protection Upon Re-Employment In...",
-   "u": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOZFlaR3ZRSU1hdDJxTWlDNm5KTXhGcVpreUUwOFMxX0ZEZEZiLVlMVDR2RFEyeXR1SlhHZkpGWnVhWTktdy1JNVlLcUw4RHRNXzlOdE1lODdWUEVtS2s4eXZRQVhYa2U0d0F0S1Y3dGtDUG55Z2Z3bUlRekFldjRlaGlXMDdYRDhyLXpoTGtGNFhhU284VVo3eS1obVg5N2w0MGVxYUMzd1o1Y2xtQ3l6dWJwd1pVZkJRZHR4UjJJUS1admhvNlhFODRDb2xiVW01MTdiR1BncUpLNXZadC00cWVLLVpyN1VlQ1UzUEd3a0NNMDAyakVGOENMdXAwQzhpVW1jOGZqSGphUDJpeEtwTXoyOThXRFRzeWFrSGRxbkxmV3pmS3IxYXBR0gGqAkFVX3lxTE5kWVpHdlFJTWF0MnFNaUM2bkpNeEZxWmt5RTA4UzFfRkRkRmItWUxUNHZEUTJ5dHVKWEdmSkZadWFZOS13LUk1WUtxTDhEdE1fOU50TWU4N1ZQRW1Lazh5dlFBWFhrZTR3QXRLVjd0a0NQbnlnZndtSVF6QWV2NGVoaVcwN1hEOHItemhMa0Y0WGFTbzhVWjd5LWhtWDk3bDQwZXFhQzN3WjVjbG1DeXp1YnB3WlVmQlFkdHhSMklRLVp2aG82WEU4NENvbGJVbTUxN2JHUGdxSks1dlp0LTRxZUstWnI3VWVDVTNQR3drQ00wMDJqRUY4Q0x1cDBDOGlVbWM4ZmpIamFQMml4S3BNejI5OFdEVHN5YWtIZHFuTGZXemZLcjFhcFE?oc=5",
-   "s": "Live Law"
+   "h": "Today's battlespace shifts, need adaptable combat capabilities: IAF chief",
+   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaUlSbmlOQTZ4a01hQUhnalRmRlh1WkdabzhUR05ERDBjRDZDZTdwY2lrNlhuRUNyUjlUcm94ZG12anJLdGdWRWFuS0cyNFMyWTkxTnhUcGdrcGlxWXA1WFdlei05VjVIaUUxcHhtb3VfZGh0TGlCd01zWWNtRlFmeHZkQjFWaDgtX0JubnktY2syYksyU1F2X3dzNmxHTk4zTDByU2FRTEtTV0F5ZjRqVGRsaVV0VjRRYVJQYTM4WktUMVVYYUllMUpWSmFYRlVEbi1aT1hCb294WlplMk1hOUM0dkdPYzItODBMR0tpU1VfX3JXYmFj0gH8AUFVX3lxTE9ZcGdIbUtvNk40U1ZfU2ttR0tBRDhzTk0tYzJER21rSG9qOGdsNlR6R2g2em50U2ZnSGRzbkZXTFExS29TbUxMbFNfMERzRTF5NWZUazBPUVZKOVpPU19xZ19MYlVNOEp6UFRGTVFHTDh5SzJxaVR1bVppejZVNjkxbjJUbVd4Y3A3QUgtM0owVVp3dWU2R2pyTFMtWHFIdW9NbGtqV1VXSUlPd2RNUVBOUDRnSHpVZUE0M2JDc0xPWDJwNE1XclhncTdpbEp2ZUtoeVZ0V2pVNE54YmVmWHl0Y0gyTnZOc3paVlFtbTVRN2tPa243RTVmdG14Ug?oc=5",
+   "s": "Business Standard"
   },
   {
    "d": "2026-12-02",
    "c": "Defence",
-   "h": "Today's battlespace shifts, need adaptable combat capabilities: IAF chief",
-   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaUlSbmlOQTZ4a01hQUhnalRmRlh1WkdabzhUR05ERDBjRDZDZTdwY2lrNlhuRUNyUjlUcm94ZG12anJLdGdWRWFuS0cyNFMyWTkxTnhUcGdrcGlxWXA1WFdlei05VjVIaUUxcHhtb3VfZGh0TGlCd01zWWNtRlFmeHZkQjFWaDgtX0JubnktY2syYksyU1F2X3dzNmxHTk4zTDByU2FRTEtTV0F5ZjRqVGRsaVV0VjRRYVJQYTM4WktUMVVYYUllMUpWSmFYRlVEbi1aT1hCb294WlplMk1hOUM0dkdPYzItODBMR0tpU1VfX3JXYmFj0gH8AUFVX3lxTE9ZcGdIbUtvNk40U1ZfU2ttR0tBRDhzTk0tYzJER21rSG9qOGdsNlR6R2g2em50U2ZnSGRzbkZXTFExS29TbUxMbFNfMERzRTF5NWZUazBPUVZKOVpPU19xZ19MYlVNOEp6UFRGTVFHTDh5SzJxaVR1bVppejZVNjkxbjJUbVd4Y3A3QUgtM0owVVp3dWU2R2pyTFMtWHFIdW9NbGtqV1VXSUlPd2RNUVBOUDRnSHpVZUE0M2JDc0xPWDJwNE1XclhncTdpbEp2ZUtoeVZ0V2pVNE54YmVmWHl0Y0gyTnZOc3paVlFtbTVRN2tPa243RTVmdG14Ug?oc=5",
+   "h": "Indian Air Force On High Alert? Air Chief Reviews Combat Readiness At Western Air Command Conference 2026",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVDdYa3RTcnBZUVlXU2R2ak1PY2Y5RXYyYjdjRTM5SE85eFFzMGZQX3ZKeG01bUp6dVJidGFZX0lJa1FMSDBCd3lDNmlESVZEenh2cHBqejBuRWNTMUZPNEFHc0Mtb0hHdjRFR2w2b2QtRWtEbFVhQWFNdWNsOUxHUEd0MEo4dFZ5NGg5NWprbU54WjVDZnEtMkpLWmY3NGZoVEJPN0hKSGJfa0U?oc=5",
+   "s": "Indian Masterminds"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "Defence",
+   "h": "Indian Army Agniveer Final Merit List 2026 out; check zone wise PDF details",
+   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN1ZJbHpTRXhrd19tdV9EdzFPanF6OE9KNzBGQ0VNNjV5SmtycjRJQzRsSUVaQzgtVEY5OElIS0lNdXJJOTg4QVBmVXBOaHQzTEtaeVowSklEMHFXOVNwSmdjRmVXV1QtN0ZtNlpVVENIaFUwY2VqcFlucGItWU5WeUNuQ29lN0xZZ0ZJR2Z5dU5QUVVFaUJaOC1jTTFEM21ST19MVkNQdzNHX2tZdmpySy1hR0dmVklJM2EwMndISVdzM29SOERVYy1LczFxZlUyaWpxOTZQVDRZWkQ1cGJn0gHkAUFVX3lxTFBScW1QdUktQ1B3UkhNNGViOU8yQUk4S1dIOUZ0RVZxbnFudDZRZ0NQZHU2NFpqblpiTkxwV2dPbG1admcwd1Y2TldiNEZQcGdyLUxjeTEyNXNzajRuYU9YaC1XZ3E2ZDdvQnNobTIzUktnLVp4QUkzUV9HTkpRSFdsaERSQ1VlWmZlUnlPa0JwdUZXeDFhaWhNX3ZGTnNtY1Q3MlhINTFPbEpjdFYwUXM5ekd5YjVnYVlWZm8xWExpUXZ4YVh0YWhhOHQwd2VOY21YRFpGMGlnNFpnTHhBQlBFSkRWTA?oc=5",
    "s": "Business Standard"
   },
   {
@@ -473,23 +1096,16 @@
   {
    "d": "2026-12-02",
    "c": "Defence",
-   "h": "Indian Army Agniveer Final Merit List 2026 out; check zone wise PDF details",
-   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN1ZJbHpTRXhrd19tdV9EdzFPanF6OE9KNzBGQ0VNNjV5SmtycjRJQzRsSUVaQzgtVEY5OElIS0lNdXJJOTg4QVBmVXBOaHQzTEtaeVowSklEMHFXOVNwSmdjRmVXV1QtN0ZtNlpVVENIaFUwY2VqcFlucGItWU5WeUNuQ29lN0xZZ0ZJR2Z5dU5QUVVFaUJaOC1jTTFEM21ST19MVkNQdzNHX2tZdmpySy1hR0dmVklJM2EwMndISVdzM29SOERVYy1LczFxZlUyaWpxOTZQVDRZWkQ1cGJn0gHkAUFVX3lxTFBScW1QdUktQ1B3UkhNNGViOU8yQUk4S1dIOUZ0RVZxbnFudDZRZ0NQZHU2NFpqblpiTkxwV2dPbG1admcwd1Y2TldiNEZQcGdyLUxjeTEyNXNzajRuYU9YaC1XZ3E2ZDdvQnNobTIzUktnLVp4QUkzUV9HTkpRSFdsaERSQ1VlWmZlUnlPa0JwdUZXeDFhaWhNX3ZGTnNtY1Q3MlhINTFPbEpjdFYwUXM5ekd5YjVnYVlWZm8xWExpUXZ4YVh0YWhhOHQwd2VOY21YRFpGMGlnNFpnTHhBQlBFSkRWTA?oc=5",
-   "s": "Business Standard"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "Defence",
-   "h": "Who is Jagannath Nayak, the missile scientist named DRDO chairman?",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy1Xd3E2N3JlRVFiVnVKY3VVWHJZRUhQLVktRWZZNGlTeWc2V21EbHQ4WldnRWNoUUJGMTlQZmlfTWF5X2VKYW1WckV5NmxqTTFEMzRlMDJ3Yy1Wb2RvTmtkd3h4akNUS2xRYVpZVHpPS3dHdm1UdFkwcmRYeUtkQ1F2bWRycjJWdjY2V2VrZXIyanZYTW1hTHdIUXRsdG1KUGdSYTRWa1kyMXcxQ1FaN0dNcE45UUxxUGNPTFRPOA?oc=5",
-   "s": "India Sentinels"
+   "h": "Prime Minister congratulates H.E. Ulf Kristersson on his re-election as Prime Minister of Sweden",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aRndfQXoza0NDdkhZQUhFQVhWbnhtcExkd1dhUHAtcDhWaU9rWFpHbmpiNDk3QTd6UmNKdHM2eU0td05PQncxcDFOWlNqWUN2RHFBVzBIUUtQWXkyUUtVT1JJVlg4a0NLMzdkc3V6a2hYUFVCWGV3Y0l4enlpQQ?oc=5",
+   "s": "pib.gov.in"
   },
   {
    "d": "2026-12-02",
    "c": "Defence",
    "h": "VICE ADMIRAL DEEPAK KUMAR GOSWAMI, AVSM, ASSUMES CHARGE AS CONTROLLER OF WARSHIP PRODUCTION & ACQUISITION",
-   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01SXJmOE5DNmR2amNBT0VTVksxZy1vZTl6SkhaSktCQlFxTkdCTHhqY2tDQVFWOWhNakdwbVFxN296Rm5qZEtGZElqeXhyU1BGakY4OFJXLWh6UXB4TkZMcjE2Zw?oc=5",
-   "s": "pib.gov.in"
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4cUFXV044SmlHWVA1WTBGcUQ3SmFNSGNzQVVGTTRudklrSWRjZDhwVlRrWkZzel9lSE9jQTd4Y1NTV3p1TWxweDNFbzZsNTJSSFRUNVl0d1RLMUlpcktqOFFZV3hubF81WHg4VDJTRWlJakVzQWYyc2ZKQQ?oc=5",
+   "s": "www.pib.gov.in"
   },
   {
    "d": "2026-12-02",
@@ -501,34 +1117,6 @@
   {
    "d": "2026-12-02",
    "c": "Science and space",
-   "h": "DRDO successfully flight-tests Pinaka Long Range Guided Rocket with 60-km minimum range",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFNHWEJqekkzcy12aVJ0UEVyNVdmZkpzSnV5QUNNdi11RDRwRGNuUjdwZVlSNTBVZ1FWTXRuajJFSU1TM2dKemtlbHFMa3RQR0JfNExKWjB2Y3hyTEtHSE54NjRvNmZ4VnVmUk1Wc3VZdHA2UTFXUTFQOVZiN3hMa2VqMXZYbHBvcWhkbndzdk1xelJvT2pSRUdBOGJjQTQ2bjJJM3FBYVhIYlpUQmQ3aXhXWQ?oc=5",
-   "s": "DD News"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "Science and space",
-   "h": "DRDO successfully demonstrates next-generation defence capabilities, advances ballistic missile shield",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTktubTBPbjJxQkEySEZiZG1jR0FacWxUeTFjQ0xRV0xvQTZ6bERrQ3QxRHlfcENMeTZYTHlvM29rMFZMQ2RWcmR0LV9tNjdCMTZIZ0loMmpJc2Y1YmtNQjJkLWZGVm44NVYtMk5rYmJ3OVFWYm1TUWdwOVI5N2FzeFpVS1laaE1QaW1tRngzbWItMG5nbVRnOHU5SG9oOGh6ODA5dmFQOTZZMDNZaXBlME9jMG9IVjRxQzBzX2xaWGNRMHUtUkE?oc=5",
-   "s": "DD News"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "Science and space",
-   "h": "India's space startup from Bengaluru successfully tests TEA/TEB rocket ignition, but how could it...",
-   "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNY1BFa0pZc1NaajFESG1oU0NuQVRKdksyaXRiLXdxbUVGRzhyN1pzNVZ6SmJhcGl2UEJJOWlSU1Q1OGNMdUdlLWllck9vcTlSLWY1R0x4SzBIYko3djU0UlF0TjhXb1pUQ0pQUlF3YjlXSzBBaEtESlJNMTEzWGFyVUV4d1RfZi1HQWt0Y2M5R1NHV0V2UzBURDhJWmhRSkxKT19WT3c1bnZ2RG1venNmOC0wT3NIblJJODBsNTd1eElBaTAtRTZaZ1FPbVZRSjNOZ0NXdlBPNTN6RjhvUnRYdzlsSjFScDVZOHp0WmtXM0UxMW1KOWJBTGVSTzVhbWpSZG1DbWJuOHMzeE5XZ2Jz0gGUAkFVX3lxTE90c2lIQkFUcEY1OUZhRFpzeUhGVTdNWnBWc1AwcmppYlN1Q0lvaHd0OVMyelNEbGJEVUlzRHBUU2VEVEFXTmw1dEhwc3Rtb2dZdFdySldzczR1RUhnMk9mNXM5S2F0dzlFQTBGSnlMSTZfbFlEMEpjenE4eFpodWtnakVWeXp6RUlHZDNYdlN6bWNPa3RISEhhZWxjT2E1bDgyWkItY2VFUjQxNkRwUkxJZHZNLTNJenJvaHUzVEx4VElZNDFNVGJvSEFnQm45NlhFVXBzdGdGX0FzQ2xYaTlqTTZFXzhBUzAySHJmVzEwVXFaVDBDM3NBNGlnemhySkRIcUJpOF9DUlZNVW1UUDFZT3VCag?oc=5",
-   "s": "Moneycontrol.com"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "Science and space",
-   "h": "Skyroot to launch first private orbital mission Vikram-1, PM Modi calls it ‘historic frontier’ for India’s space journey",
-   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSkFLd1F0SDh4MEt6NHNsb1RtbFN3TUdyWUx0bVI5RFJzOFNzNk91ZW1UdEtwZ2NSWExBWkdGakhxbU5qNjBOSUNpMlVNYjdhb1lwUlNhTHNuTzNFaUtzcGl1RF9QTDhVdTl2cEMyV24ydUZJUG9od0FIQzZrLXVWb2Y5aHdUVGYzamJTU1pJUExDVVNqWGNBWUFsZ0NKWTI2TkNvb1NycFUxTGxFZFktbUQ0d0lXd1R5MkVtRUhaRTg3dUhMNlVNRUZ3MWVxTm1nM211ckw5cExlZw?oc=5",
-   "s": "DD News"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "Science and space",
    "h": "MyGov Brings Young Space Enthusiasts Closer to India's Space Journey Through ISRO Visit",
    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42VlRYSFkxWkVBUmhmSnNpcGcxOWMxcVFmMy1qMFlFT0FUTDlweENMR2V1YmVHTUk1ZlRFRllGa2c5M0dGVTRnU0NhQnZ1Zy01TWFaOEt5dGo5cUZjWWxGZzRUOTA1NG9V?oc=5",
    "s": "www.pib.gov.in"
@@ -536,9 +1124,16 @@
   {
    "d": "2026-12-02",
    "c": "Science and space",
+   "h": "Missile scientist Nayak to head DRDO after six-month vacancy, defence secy keeps DDR&D charge",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRThYbjlzeEVoOGxTd1lVV2o2TzcwckY1d2hLR2RUUUFfY1VOc1ZVNFA4N1RPcnZuM01WLWFWVUhLMERsaXlDc2VkT19aeEptSXJOZ3BJc2xIbWNWemVDLTd6OUN3Rk1YVVZoNl91NTRjcWJlamhZT0pWcU5yTVdjeExmNHd0VGxiME0tYVV5cVBrb2hhV0FQNS1XNVRueEdMMmNUUFhsN3NQT24wUmluOTdqTzZDMVVWUThLcGppeUh6RnJKcjQ4TUdnQ3BGc3k4Q1FPSk9yRHhfQdIB5wFBVV95cUxNU2ZnVHl6WjNrQ2JTV3MxbkZGVUJBa3k2aTAxZ240clRrZEVYWVk5a0dHeXpOUHJYa3VpWUxlcTZrV0IydkpKMzhfRG1fOS1BYU5rZ05SSWl6MnBXX3FHbkVka2cyWTRMX3Z1Q0hOc1ZBRDBfeWFsMEJEWXgyMmwxSldsWWY0M2VtYTJwaG1SM3ZHWmVkbG9ibEZlQ1kyU0FFQnVOaWlhM1piQ0ZPS3QxR2x2ZFh6S2swMmtsMGtNWGdENnRpVmJRazNuMXQ1WGpEb3VUTl9WN1BKX1dVczZYWWlUdjlSVDg?oc=5",
+   "s": "The New Indian Express"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "Science and space",
    "h": "Decades of neglect left Pakistan without launch capability: Report",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXZId042NlVaWXRUVDYzNTdjNjFsS0xYNDgtWlZ3T3hBTzNOQldTQk41TkpDMlR5NzBFWHA3U0lvMy1hcXFyUUtpMlpkSE9LcTRfZFFfb2h1SndwbXdMQmdDbWszYThoZEoxYzAyMEV6dXhoWGpnUHlNTTFXdXB6U1BPaGRUQlNaVG5NZl83WWRHb1BGc203WFd6MWQ5Mlh0VTU5UkVvUdIBpwFBVV95cUxPWXZId042NlVaWXRUVDYzNTdjNjFsS0xYNDgtWlZ3T3hBTzNOQldTQk41TkpDMlR5NzBFWHA3U0lvMy1hcXFyUUtpMlpkSE9LcTRfZFFfb2h1SndwbXdMQmdDbWszYThoZEoxYzAyMEV6dXhoWGpnUHlNTTFXdXB6U1BPaGRUQlNaVG5NZl83WWRHb1BGc203WFd6MWQ5Mlh0VTU5UkVvUQ?oc=5",
-   "s": "Social News XYZ"
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOE43V2JKTGRpQmI4dTN1bzBnQU55aG0tcVI2S28yLXhodFVUMHl2VkltZktMOVYwSURiMlE4YV9pZmpHZFVodkJndXdkYm1WLUpVUHdLZkJaVGdTVWo3QXF5X05BMzV0VnMtQzB6NzBoWjVLeDNmcmlpaVpYRGM1ZUkzQ3otczNrdDgxa0psSExxSzM3amxTdWtYWjhBYnh5SXdXd1Jja2lPUzZoY284OWxFRU0yUDNkN1ZPb0ZMY2VZZ0t0S2RHejNTTlRYcUNOZ1FHS3VEMU1fOVV2SmE2WWc1TE5pTTdpMTJPZ2did3ZTNG1POHdsOG1tUdIBgAJBVV95cUxPdU13RG42cFFRc1JPOWltXzBvU013dFZwaVRZUFlETjFQYjdxeHRsV1UyZk93MTVkLVhSeFhrRVIzQmRjTXpiM3VFLVU3cUMyMXFFUlA2VWZpM0ZtNk9TSVNFRjlpaDFGTHEyMnZmVWtQemQ0RXgtZzlIaTVBdXF1c0xuUlJOeFRqTHBoQ2xtdS1QYW5EM3VpTlJ1MDRPWnkxTmUzOUlVM0R3LXNYMGFfTzlWUFR1OThVcnFYQkEwZUJVeUdfb1BQX3FsQ09GZ0Nub0dSSERGZlZ5UzdMbVdkajdaRWVwa0JleEs1Ukt0LTdydmlJaHRnalFWM05ldHpW?oc=5",
+   "s": "The Hans India"
   },
   {
    "d": "2026-12-02",
@@ -550,15 +1145,8 @@
   {
    "d": "2026-12-02",
    "c": "Awards and events",
-   "h": "Pat Cummins Makes Big Admission About Winning Test Series In India: 'Last Big Thing To Tick Off'",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWHNtWU5CMnRpb2thd3J3MEVxZzlCLXQwOGEtcnJOaEV4clMzekQ2RndVZTVnbHA4VUdiREh2dFA4TERPcjg3c2pmdzdmSk0xR1pUTUZERUY3RkFscXlZQmt5VnhSNXQ1Q3pGVklKQkl5Uk1nb041a0VmMXFNMU5DamZrLTdzcFFzQVZBZUhUZ08zajFxZGFSVDI0M2k1MFdxR25YVU5CYWpuc2FGaVBVaXp1XzRtTnRoMVBiWW85Z2NtdDJMdG1JVWMwQUFxMEZWNlNEeDlmdE1fMlVnRFZxQ0t0RG9ManNpRG8tRWdSQWzSAfABQVVfeXFMTlhzbVlOQjJ0aW9rYXdydzBFcWc5Qi10MDhhLXJyTmhFeHJTM3pENkZ3VWU1Z2xwOFVHYkRIdnRQOExET3I4N3NqZnc3ZkpNMUdaVE1GREVGN0ZBbHF5WUJreVZ4UjV0NUN6RlZJSkJJeVJNZ29ONWtFZjFxTTFOQ2pmay03c3BRc0FWQWVIVGdPM2oxcWRhUlQyNDNpNTBXcUduWFVOQmFqbnNhRmlQVWl6dV80bU50aDFQYllvOWdjbXQyTHRtSVVjMEFBcTBGVjZTRHg5ZnRNXzJVZ0RWcUNLdERvTGpzaURvLUVnUkFs?oc=5",
-   "s": "Times Now"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "Awards and events",
-   "h": "'May Cause Further Turmoil': Sunil Gavaskar Breaks Silence On Gautam Gambhir's Explosive Rant",
-   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSFNfRDNvSW9MS1haekROWUhZQzE0dktDVFhlNmN0VjBBSXQ1N3I0R0xFQ25ZRmNxV2owdFFUU2FHM042T3pIc1FLZ1pWRkt5bkpWNjA2WFZFeHF6TzhNRU1OZFdqUFFldE5lbVhUX1oxa3hONmNOQ2NNdTFmMmY3Qkk5TW15LVI4V3NfcTRPdEJodk5Ob3JIRWJBdkcwNFBxY3ZsTUpTd1M0SEk2eFhHRFRySUppbnVNVWdmQ3dtbjdaRUhDOVRyNk5WSFRLSHoybjF5WXU2OVRSOWpOTXB5RXdsbnQ3bHF6ZlRj0gHrAUFVX3lxTE5IU19EM29Jb0xLWFp6RE5ZSFlDMTR2S0NUWGU2Y3RWMEFJdDU3cjRHTEVDbllGY3FXajB0UVRTYUczTjZPekhzUUtnWlZGS3luSlY2MDZYVkV4cXpPOE1FTU5kV2pQUWV0TmVtWFRfWjFreE42Y05DY011MWYyZjdCSTlNbXktUjhXc19xNE90Qmh2Tk5vckhFYkF2RzA0UHFjdmxNSlN3UzRISTZ4WEdEVHJJSmludU1VZ2ZDd21uN1pFSEM5VHI2TlZIVEtIejJuMXlZdTY5VFI5ak5NcHlFd2xudDdscXpmVGM?oc=5",
+   "h": "'Looking Very Dire For D Gukesh': Nakamura Writes Off World Champion After Game 6 Defeat",
+   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPd0dnSmYzbnZpeS1ZbExLbVAtZDBPbHc4Y1BlREVtWEhuZHlYWi1PS1hxaDY4d2lUM1V2dVVWS2ExRU1HSzZ0NzZ1djZ2UzYtdUQwZGJHcTk0S0tiXzlGX2dMa19KalA5UVBZTnFpSDQ4U193eGRTXzEzUS1SRTRiRm5FRFc1X0lKbktpTjZpbjlKelB5QmR6OUc0d3JobjBET3VIT2dDMnV0Sm02WFlIQkNvTk1MYXJ0MDZoWHBTT3J2QVh3YzdtUE4zYk5iaUtON3NIOE9qTFpDdGozUExIOHE2WdIB4wFBVV95cUxPd0dnSmYzbnZpeS1ZbExLbVAtZDBPbHc4Y1BlREVtWEhuZHlYWi1PS1hxaDY4d2lUM1V2dVVWS2ExRU1HSzZ0NzZ1djZ2UzYtdUQwZGJHcTk0S0tiXzlGX2dMa19KalA5UVBZTnFpSDQ4U193eGRTXzEzUS1SRTRiRm5FRFc1X0lKbktpTjZpbjlKelB5QmR6OUc0d3JobjBET3VIT2dDMnV0Sm02WFlIQkNvTk1MYXJ0MDZoWHBTT3J2QVh3YzdtUE4zYk5iaUtON3NIOE9qTFpDdGozUExIOHE2WQ?oc=5",
    "s": "Times Now"
   },
   {
@@ -566,13 +1154,6 @@
    "c": "Awards and events",
    "h": "Exclusive | Madan Lal Tears Into Gautam Gambhir Over NRI Remark On Sunil Gavaskar: 'What's The Need?'",
    "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSlUtOC1WZW9UZUt2Sy1yZ3k5RHdMa1E3eTRnVWZTdS00RW5zRmJCalptdVE5ckVZc2hObE1wMi1DTjlNZDJkN2t5NXd4R2doaE9RU2tVVENVSTdWVmV6QnRna1Z5dUhMTVlJdllzS3pQUEVQX09YSzJlQUMwNkp4Q0tZRzRQdVh4YzhBd3diaEFBa2hiS2ZsLVotYXBtQmExTFBpNEw4dDlnejFaWUhaLW12eDdNS0dJZTBwUFZ3SnBhQzNUQmdhNHFyTGlVdzdsTWxkbHRjWEdCcW9sd2R5OUxtWEgwQ0htN19XT1BnMmRlZ9IB8gFBVV95cUxOSlUtOC1WZW9UZUt2Sy1yZ3k5RHdMa1E3eTRnVWZTdS00RW5zRmJCalptdVE5ckVZc2hObE1wMi1DTjlNZDJkN2t5NXd4R2doaE9RU2tVVENVSTdWVmV6QnRna1Z5dUhMTVlJdllzS3pQUEVQX09YSzJlQUMwNkp4Q0tZRzRQdVh4YzhBd3diaEFBa2hiS2ZsLVotYXBtQmExTFBpNEw4dDlnejFaWUhaLW12eDdNS0dJZTBwUFZ3SnBhQzNUQmdhNHFyTGlVdzdsTWxkbHRjWEdCcW9sd2R5OUxtWEgwQ0htN19XT1BnMmRlZw?oc=5",
-   "s": "Times Now"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "Awards and events",
-   "h": "'Looking Very Dire For D Gukesh': Nakamura Writes Off World Champion After Game 6 Defeat",
-   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPd0dnSmYzbnZpeS1ZbExLbVAtZDBPbHc4Y1BlREVtWEhuZHlYWi1PS1hxaDY4d2lUM1V2dVVWS2ExRU1HSzZ0NzZ1djZ2UzYtdUQwZGJHcTk0S0tiXzlGX2dMa19KalA5UVBZTnFpSDQ4U193eGRTXzEzUS1SRTRiRm5FRFc1X0lKbktpTjZpbjlKelB5QmR6OUc0d3JobjBET3VIT2dDMnV0Sm02WFlIQkNvTk1MYXJ0MDZoWHBTT3J2QVh3YzdtUE4zYk5iaUtON3NIOE9qTFpDdGozUExIOHE2WdIB4wFBVV95cUxPd0dnSmYzbnZpeS1ZbExLbVAtZDBPbHc4Y1BlREVtWEhuZHlYWi1PS1hxaDY4d2lUM1V2dVVWS2ExRU1HSzZ0NzZ1djZ2UzYtdUQwZGJHcTk0S0tiXzlGX2dMa19KalA5UVBZTnFpSDQ4U193eGRTXzEzUS1SRTRiRm5FRFc1X0lKbktpTjZpbjlKelB5QmR6OUc0d3JobjBET3VIT2dDMnV0Sm02WFlIQkNvTk1MYXJ0MDZoWHBTT3J2QVh3YzdtUE4zYk5iaUtON3NIOE9qTFpDdGozUExIOHE2WQ?oc=5",
    "s": "Times Now"
   },
   {
@@ -599,22 +1180,8 @@
   {
    "d": "2026-12-02",
    "c": "International",
-   "h": "PM Modi highlights India’s readiness to host BRICS 2026 Summit",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcF9lYm5sa0JVZ2wyNTRFUFFldUN6VUFEc0t4eDRnUlhneWJLRGVTZmp3elQ3T2cxS1hoTEk0UXNVaEZhcERmTTA1bHphYldkcUh6YjRLM2M5cUYycXlCRGpYNDVqT1E0OUtzQzNkMVZKWDVNbEV3QjZ2aTFwSWFSQnBVMVhkTEJwZzZ5ZkFIdko?oc=5",
-   "s": "DD News"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "International",
    "h": "UN chief to stress multipolarity, UNSC reforms at BRICS Summit in India",
    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHRaZXhjdVdLWk1FbHBWX3U0Qy12MnlwbDdQSU9YcmdpcTUtNkY4c184cGdkZGpTNTlPZ1hqVThMWUFGVGVPNEJtcTNVTzVobFpzX0RxblR1Y055Ti0tbjI2azhJdEtXdHY0ZDBiNWhfOXlZRm1pa2E5LV9sY3B6T1R3eGl0TDQ4Y29xMEpxbEdKZHhwWnVER3ltaEc?oc=5",
-   "s": "DD News"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "International",
-   "h": "India welcomes Chinese President Xi Jinping for BRICS Summit, looks forward to constructive discussions",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcUlOODBkUWxmSmt1d2NNY1hxT2tMVnF3ajdMVW85eVMxVmdnOFhPZFpyWi1RaS02c2Q1ei0xLXZjLXJValNfcGlWYzFWdzlaZDc5dTRhQzBwejNIbmhWeHRwbkN6TUJDYWZncXVFalR4WXVPcTVLNVZhTGY0Z1FVX2ZwX0FzeWRBbkdKS1VXUkQ3T3hoSHpkdGxNaFFQQ1U5b3ZTR2tSSEtaRENyM0RVc0VLRWdjY2t0dngwd09aYlJtUml3Wi0w?oc=5",
    "s": "DD News"
   },
   {
@@ -626,9 +1193,79 @@
   },
   {
    "d": "2026-12-02",
+   "c": "Environment",
+   "h": "Bhupender Yadav reviews GIB conservation, grassland restoration and Project Cheetah in Gujarat",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR00wZ3BzTXkzNDJWZ2FRZkJ3cmdjQU9wVHRCTmtfaFY3VTJiTWFZMGRMeWEyTTI0bXkyY2h5UklwWk5HYjhfR0JwMV9OVzMwT1B4cUdaTmNlVTFYUmsxWlRxQVdJbFRCUDliTjdmQ3lhWWlobExicGRnX0c5TTJlVXNRalJweUpDVUFUckQwUlZWVHZETGhzQWxTTGNtdmVhbndpMF9VelJ4SnV4X2FaYkdRU21Da3hFZjZJ?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "Environment",
+   "h": "Project Cheetah",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOXRfRzFLSGZkdzJGZzNRTjllNDZWejI0OEtDM0d1aWVXWG5RUjZlU3VvX3ZoQVJUT01fTmlTQ3NSckhTYmE5TFRpaXBQMHpRMDBJT1luOW0xdFpVZU9mWGJkSDFsNGNFRDhoQmxFV3FHWTY2N19Zc2szd0FZVTNfZFR6QW0?oc=5",
+   "s": "Drishti IAS"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "Defence",
+   "h": "Ex-Servicemen Below Commissioned Officer Rank Not Entitled To Last Pay Protection Upon Re-Employment In...",
+   "u": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOZFlaR3ZRSU1hdDJxTWlDNm5KTXhGcVpreUUwOFMxX0ZEZEZiLVlMVDR2RFEyeXR1SlhHZkpGWnVhWTktdy1JNVlLcUw4RHRNXzlOdE1lODdWUEVtS2s4eXZRQVhYa2U0d0F0S1Y3dGtDUG55Z2Z3bUlRekFldjRlaGlXMDdYRDhyLXpoTGtGNFhhU284VVo3eS1obVg5N2w0MGVxYUMzd1o1Y2xtQ3l6dWJwd1pVZkJRZHR4UjJJUS1admhvNlhFODRDb2xiVW01MTdiR1BncUpLNXZadC00cWVLLVpyN1VlQ1UzUEd3a0NNMDAyakVGOENMdXAwQzhpVW1jOGZqSGphUDJpeEtwTXoyOThXRFRzeWFrSGRxbkxmV3pmS3IxYXBR0gGqAkFVX3lxTE5kWVpHdlFJTWF0MnFNaUM2bkpNeEZxWmt5RTA4UzFfRkRkRmItWUxUNHZEUTJ5dHVKWEdmSkZadWFZOS13LUk1WUtxTDhEdE1fOU50TWU4N1ZQRW1Lazh5dlFBWFhrZTR3QXRLVjd0a0NQbnlnZndtSVF6QWV2NGVoaVcwN1hEOHItemhMa0Y0WGFTbzhVWjd5LWhtWDk3bDQwZXFhQzN3WjVjbG1DeXp1YnB3WlVmQlFkdHhSMklRLVp2aG82WEU4NENvbGJVbTUxN2JHUGdxSks1dlp0LTRxZUstWnI3VWVDVTNQR3drQ00wMDJqRUY4Q0x1cDBDOGlVbWM4ZmpIamFQMml4S3BNejI5OFdEVHN5YWtIZHFuTGZXemZLcjFhcFE?oc=5",
+   "s": "Live Law"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "Defence",
+   "h": "Who is Jagannath Nayak, the missile scientist named DRDO chairman?",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy1Xd3E2N3JlRVFiVnVKY3VVWHJZRUhQLVktRWZZNGlTeWc2V21EbHQ4WldnRWNoUUJGMTlQZmlfTWF5X2VKYW1WckV5NmxqTTFEMzRlMDJ3Yy1Wb2RvTmtkd3h4akNUS2xRYVpZVHpPS3dHdm1UdFkwcmRYeUtkQ1F2bWRycjJWdjY2V2VrZXIyanZYTW1hTHdIUXRsdG1KUGdSYTRWa1kyMXcxQ1FaN0dNcE45UUxxUGNPTFRPOA?oc=5",
+   "s": "India Sentinels"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "Science and space",
+   "h": "DRDO successfully flight-tests Pinaka Long Range Guided Rocket with 60-km minimum range",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFNHWEJqekkzcy12aVJ0UEVyNVdmZkpzSnV5QUNNdi11RDRwRGNuUjdwZVlSNTBVZ1FWTXRuajJFSU1TM2dKemtlbHFMa3RQR0JfNExKWjB2Y3hyTEtHSE54NjRvNmZ4VnVmUk1Wc3VZdHA2UTFXUTFQOVZiN3hMa2VqMXZYbHBvcWhkbndzdk1xelJvT2pSRUdBOGJjQTQ2bjJJM3FBYVhIYlpUQmQ3aXhXWQ?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "Science and space",
+   "h": "DRDO successfully demonstrates next-generation defence capabilities, advances ballistic missile shield",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTktubTBPbjJxQkEySEZiZG1jR0FacWxUeTFjQ0xRV0xvQTZ6bERrQ3QxRHlfcENMeTZYTHlvM29rMFZMQ2RWcmR0LV9tNjdCMTZIZ0loMmpJc2Y1YmtNQjJkLWZGVm44NVYtMk5rYmJ3OVFWYm1TUWdwOVI5N2FzeFpVS1laaE1QaW1tRngzbWItMG5nbVRnOHU5SG9oOGh6ODA5dmFQOTZZMDNZaXBlME9jMG9IVjRxQzBzX2xaWGNRMHUtUkE?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "Science and space",
+   "h": "India's space startup from Bengaluru successfully tests TEA/TEB rocket ignition, but how could it...",
+   "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNY1BFa0pZc1NaajFESG1oU0NuQVRKdksyaXRiLXdxbUVGRzhyN1pzNVZ6SmJhcGl2UEJJOWlSU1Q1OGNMdUdlLWllck9vcTlSLWY1R0x4SzBIYko3djU0UlF0TjhXb1pUQ0pQUlF3YjlXSzBBaEtESlJNMTEzWGFyVUV4d1RfZi1HQWt0Y2M5R1NHV0V2UzBURDhJWmhRSkxKT19WT3c1bnZ2RG1venNmOC0wT3NIblJJODBsNTd1eElBaTAtRTZaZ1FPbVZRSjNOZ0NXdlBPNTN6RjhvUnRYdzlsSjFScDVZOHp0WmtXM0UxMW1KOWJBTGVSTzVhbWpSZG1DbWJuOHMzeE5XZ2Jz0gGUAkFVX3lxTE90c2lIQkFUcEY1OUZhRFpzeUhGVTdNWnBWc1AwcmppYlN1Q0lvaHd0OVMyelNEbGJEVUlzRHBUU2VEVEFXTmw1dEhwc3Rtb2dZdFdySldzczR1RUhnMk9mNXM5S2F0dzlFQTBGSnlMSTZfbFlEMEpjenE4eFpodWtnakVWeXp6RUlHZDNYdlN6bWNPa3RISEhhZWxjT2E1bDgyWkItY2VFUjQxNkRwUkxJZHZNLTNJenJvaHUzVEx4VElZNDFNVGJvSEFnQm45NlhFVXBzdGdGX0FzQ2xYaTlqTTZFXzhBUzAySHJmVzEwVXFaVDBDM3NBNGlnemhySkRIcUJpOF9DUlZNVW1UUDFZT3VCag?oc=5",
+   "s": "Moneycontrol.com"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "Awards and events",
+   "h": "Pat Cummins Makes Big Admission About Winning Test Series In India: 'Last Big Thing To Tick Off'",
+   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWHNtWU5CMnRpb2thd3J3MEVxZzlCLXQwOGEtcnJOaEV4clMzekQ2RndVZTVnbHA4VUdiREh2dFA4TERPcjg3c2pmdzdmSk0xR1pUTUZERUY3RkFscXlZQmt5VnhSNXQ1Q3pGVklKQkl5Uk1nb041a0VmMXFNMU5DamZrLTdzcFFzQVZBZUhUZ08zajFxZGFSVDI0M2k1MFdxR25YVU5CYWpuc2FGaVBVaXp1XzRtTnRoMVBiWW85Z2NtdDJMdG1JVWMwQUFxMEZWNlNEeDlmdE1fMlVnRFZxQ0t0RG9ManNpRG8tRWdSQWzSAfABQVVfeXFMTlhzbVlOQjJ0aW9rYXdydzBFcWc5Qi10MDhhLXJyTmhFeHJTM3pENkZ3VWU1Z2xwOFVHYkRIdnRQOExET3I4N3NqZnc3ZkpNMUdaVE1GREVGN0ZBbHF5WUJreVZ4UjV0NUN6RlZJSkJJeVJNZ29ONWtFZjFxTTFOQ2pmay03c3BRc0FWQWVIVGdPM2oxcWRhUlQyNDNpNTBXcUduWFVOQmFqbnNhRmlQVWl6dV80bU50aDFQYllvOWdjbXQyTHRtSVVjMEFBcTBGVjZTRHg5ZnRNXzJVZ0RWcUNLdERvTGpzaURvLUVnUkFs?oc=5",
+   "s": "Times Now"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "Awards and events",
+   "h": "'May Cause Further Turmoil': Sunil Gavaskar Breaks Silence On Gautam Gambhir's Explosive Rant",
+   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSFNfRDNvSW9MS1haekROWUhZQzE0dktDVFhlNmN0VjBBSXQ1N3I0R0xFQ25ZRmNxV2owdFFUU2FHM042T3pIc1FLZ1pWRkt5bkpWNjA2WFZFeHF6TzhNRU1OZFdqUFFldE5lbVhUX1oxa3hONmNOQ2NNdTFmMmY3Qkk5TW15LVI4V3NfcTRPdEJodk5Ob3JIRWJBdkcwNFBxY3ZsTUpTd1M0SEk2eFhHRFRySUppbnVNVWdmQ3dtbjdaRUhDOVRyNk5WSFRLSHoybjF5WXU2OVRSOWpOTXB5RXdsbnQ3bHF6ZlRj0gHrAUFVX3lxTE5IU19EM29Jb0xLWFp6RE5ZSFlDMTR2S0NUWGU2Y3RWMEFJdDU3cjRHTEVDbllGY3FXajB0UVRTYUczTjZPekhzUUtnWlZGS3luSlY2MDZYVkV4cXpPOE1FTU5kV2pQUWV0TmVtWFRfWjFreE42Y05DY011MWYyZjdCSTlNbXktUjhXc19xNE90Qmh2Tk5vckhFYkF2RzA0UHFjdmxNSlN3UzRISTZ4WEdEVHJJSmludU1VZ2ZDd21uN1pFSEM5VHI2TlZIVEtIejJuMXlZdTY5VFI5ak5NcHlFd2xudDdscXpmVGM?oc=5",
+   "s": "Times Now"
+  },
+  {
+   "d": "2026-12-02",
    "c": "International",
-   "h": "BRICS Summit: Brazil Foreign Minister Mauro Vieira Arrives in Delhi",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1NNUXBrMHJjUDNIWmp4MlNXU0JoZFNjYTRudnViWEE5eG94Y3BUS0RReWhPd0tYLWl6WnhZWTJtXzdGX2UyZ3NFWTk5aF92UlV4RklsOXVxMlBHTFNMMmdROUZ3bU9NVHBIeV8xbFNCZE1COEZhUzlGYmxVTFY0bkZyaGtMUGtsNTFHaS1MQjZVRGU3Y2dV?oc=5",
+   "h": "PM Modi highlights India’s readiness to host BRICS 2026 Summit",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcF9lYm5sa0JVZ2wyNTRFUFFldUN6VUFEc0t4eDRnUlhneWJLRGVTZmp3elQ3T2cxS1hoTEk0UXNVaEZhcERmTTA1bHphYldkcUh6YjRLM2M5cUYycXlCRGpYNDVqT1E0OUtzQzNkMVZKWDVNbEV3QjZ2aTFwSWFSQnBVMVhkTEJwZzZ5ZkFIdko?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "International",
+   "h": "India welcomes Chinese President Xi Jinping for BRICS Summit, looks forward to constructive discussions",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcUlOODBkUWxmSmt1d2NNY1hxT2tMVnF3ajdMVW85eVMxVmdnOFhPZFpyWi1RaS02c2Q1ei0xLXZjLXJValNfcGlWYzFWdzlaZDc5dTRhQzBwejNIbmhWeHRwbkN6TUJDYWZncXVFalR4WXVPcTVLNVZhTGY0Z1FVX2ZwX0FzeWRBbkdKS1VXUkQ3T3hoSHpkdGxNaFFQQ1U5b3ZTR2tSSEtaRENyM0RVc0VLRWdjY2t0dngwd09aYlJtUml3Wi0w?oc=5",
    "s": "DD News"
   },
   {
@@ -651,20 +1288,6 @@
    "h": "BRICS Summit 2026: Nigerian Vice President Kashim Shettima arrives in New Delhi",
    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWm1fQTFaSnlFQ2VMejE3UTFmT2xpcDRHUXdtVjZpR3UtTk9pR0xnWWlrZmJkWDlKZm05QlNNY2RCOGdZRVd5M3RiV1Q4U3VCNWkycnhNVWxUcFRKa2ViUERMUXZPYkVHMlVpVlZxMExZUnFHVGxtNU9ySlR3Nkl3LUVXZWdVZlE4QnVlOXFsQVlYMm91NXJ6N3Z3SFJsSk90NWVMYkxIMA?oc=5",
    "s": "DD News"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "Environment",
-   "h": "Bhupender Yadav reviews GIB conservation, grassland restoration and Project Cheetah in Gujarat",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR00wZ3BzTXkzNDJWZ2FRZkJ3cmdjQU9wVHRCTmtfaFY3VTJiTWFZMGRMeWEyTTI0bXkyY2h5UklwWk5HYjhfR0JwMV9OVzMwT1B4cUdaTmNlVTFYUmsxWlRxQVdJbFRCUDliTjdmQ3lhWWlobExicGRnX0c5TTJlVXNRalJweUpDVUFUckQwUlZWVHZETGhzQWxTTGNtdmVhbndpMF9VelJ4SnV4X2FaYkdRU21Da3hFZjZJ?oc=5",
-   "s": "DD News"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "Environment",
-   "h": "Project Cheetah",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOXRfRzFLSGZkdzJGZzNRTjllNDZWejI0OEtDM0d1aWVXWG5RUjZlU3VvX3ZoQVJUT01fTmlTQ3NSckhTYmE5TFRpaXBQMHpRMDBJT1luOW0xdFpVZU9mWGJkSDFsNGNFRDhoQmxFV3FHWTY2N19Zc2szd0FZVTNfZFR6QW0?oc=5",
-   "s": "Drishti IAS"
   },
   {
    "d": "2026-12-02",
@@ -739,30 +1362,9 @@
   {
    "d": "2026-12-02",
    "c": "Defence",
-   "h": "Prime Minister congratulates H.E. Ulf Kristersson on his re-election as Prime Minister of Sweden",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aRndfQXoza0NDdkhZQUhFQVhWbnhtcExkd1dhUHAtcDhWaU9rWFpHbmpiNDk3QTd6UmNKdHM2eU0td05PQncxcDFOWlNqWUN2RHFBVzBIUUtQWXkyUUtVT1JJVlg4a0NLMzdkc3V6a2hYUFVCWGV3Y0l4enlpQQ?oc=5",
-   "s": "pib.gov.in"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "Defence",
    "h": "NRAA Reviews Progress of REWARD Programme and NDMA Projects in Karnataka",
    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43SXJDYUtmYUtjQlFXVGlab09DQTBuTEFKd2ZSRUJuaFVFeGJZX3gzeFVIRVdEa1QzVjBqYlVJdnZhMUdyNjZfYmw3QXBLRVRxbDdDa3FhRENDQ3Q5MGlTS09UMUZpWHhVaEVUeXJpZ0E0U01ENUNOSklzSGRhUQ?oc=5",
    "s": "pib.gov.in"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "Science and space",
-   "h": "Space Wrap Newsletter | India's Space News & Insights",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMVk5Y0txZ3hEYkZWVW1MWDhza3Q0SlVDTmZXc2JRVk1EVklsQjJIbTdaNl9XUTVTVWdrbW8wU3dKZkdqTEFwSTJocHVOLTdaUWVGR0ZNQkZzNUU?oc=5",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "Science and space",
-   "h": "Missile scientist Nayak to head DRDO after six-month vacancy, defence secy keeps DDR&D charge",
-   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRThYbjlzeEVoOGxTd1lVV2o2TzcwckY1d2hLR2RUUUFfY1VOc1ZVNFA4N1RPcnZuM01WLWFWVUhLMERsaXlDc2VkT19aeEptSXJOZ3BJc2xIbWNWemVDLTd6OUN3Rk1YVVZoNl91NTRjcWJlamhZT0pWcU5yTVdjeExmNHd0VGxiME0tYVV5cVBrb2hhV0FQNS1XNVRueEdMMmNUUFhsN3NQT24wUmluOTdqTzZDMVVWUThLcGppeUh6RnJKcjQ4TUdnQ3BGc3k4Q1FPSk9yRHhfQdIB5wFBVV95cUxNU2ZnVHl6WjNrQ2JTV3MxbkZGVUJBa3k2aTAxZ240clRrZEVYWVk5a0dHeXpOUHJYa3VpWUxlcTZrV0IydkpKMzhfRG1fOS1BYU5rZ05SSWl6MnBXX3FHbkVka2cyWTRMX3Z1Q0hOc1ZBRDBfeWFsMEJEWXgyMmwxSldsWWY0M2VtYTJwaG1SM3ZHWmVkbG9ibEZlQ1kyU0FFQnVOaWlhM1piQ0ZPS3QxR2x2ZFh6S2swMmtsMGtNWGdENnRpVmJRazNuMXQ1WGpEb3VUTl9WN1BKX1dVczZYWWlUdjlSVDg?oc=5",
-   "s": "The New Indian Express"
   },
   {
    "d": "2026-12-02",
@@ -998,16 +1600,79 @@
   {
    "d": "2026-12-01",
    "c": "Defence",
-   "h": "Raksha Mantri & UP Chief Minister inaugurate ‘Nausena Shaurya Vatika’ in Lucknow",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kbUZZSVJxcEJBcHZtSzJDY2dIN2FtbEFZUE1rZGhTOEY4d21IMzlXdVBEaHhYNVpMQzJCakJoeUdkUk1oWWJzX3NqZ2pNWk04dFpNSndBZ1c1YmFPYkRPcXJDS2dVZ1ZVS28zSWozcHI?oc=5",
+   "h": "Raksha Rajya Mantri virtually inaugurates Resilience and Innovation Centre in Gurugram to strengthen MRO ecosystem for MRSAM",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPSndIV2hUWFZpTWVES2FpRGFsS2pZT1U1cjBJQ0J3eWEzMmtGNGpfZk4zTGF6X2RwaGdWNzZYRkVFUlJaR0VWUHVWWVQycFBGZWlxVllWdmNjVEljQnZWcnNhakZvbXV3?oc=5",
    "s": "www.pib.gov.in"
   },
   {
    "d": "2026-12-01",
    "c": "Defence",
-   "h": "Raksha Rajya Mantri virtually inaugurates Resilience and Innovation Centre in Gurugram to strengthen MRO ecosystem for MRSAM",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPSndIV2hUWFZpTWVES2FpRGFsS2pZT1U1cjBJQ0J3eWEzMmtGNGpfZk4zTGF6X2RwaGdWNzZYRkVFUlJaR0VWUHVWWVQycFBGZWlxVllWdmNjVEljQnZWcnNhakZvbXV3?oc=5",
+   "h": "MAHARISHI Research Fellowship 2026 Inaugurated at Global Centre of Excellence on Millets (GCoE), ICAR–IIMR, Hyderabad",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vRm5CbFVrYXpNUzNRTGtOeTF2MGZJMHNwT0x6bHpwVmZTY3B0TmFtRVJtT0FCcXJtQ1h3X3hKZXJTWDB2SGNrZjlNbGhHNEt3MEhmbENWVlVuU3JveEI4X3l1QXQwYmN1OW1PZzhFN3NTSTZkZy1sZ1ZfdVA1Zw?oc=5",
+   "s": "pib.gov.in"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "Defence",
+   "h": "English Releases",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00bW4xWmRpQzRqa3VoYkJpaE1lZ0Zsckh4SldlS0ZkdXM0RGpDZDFYY1pFTEN6VmNXcVVxdXZQdTJWZEJUMGh1b3M4dUVPb0ktQ1RlSkR1STRMNk9WeXB3SE42MDZqOWF5amlDNV93?oc=5",
+   "s": "pib.gov.in"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "Science and space",
+   "h": "3-Day NOTAM Alert! Is India Preparing A Major Missile Test In Bay Of Bengal?",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFl0RXJ0Vm43VzFzaEI4U241NGIwX1ZhaHkzM1ZqbTZzdndGYnJBeUVKYkE0eE92d0JualN4WFNMazZybG5Uc1RLYkZxQUtyRVNfbW1ERW92T2ZROF9vQUZ6LTlrRE9tSmZvcVFKS3lmTEZmSEF3Zl9xRWZZRjg5T3NROW1QSC1vV09kNzJWMmlBLWVKMUZYU25rbw?oc=5",
+   "s": "Indian Masterminds"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "Science and space",
+   "h": "ISRO scientist to USD 75 million startup: This IITian is building reusable rockets",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMjZLSS1yenhmZEJPRTc3ZTFHNTl5S1hmaHdyU1JYTkhrMUFTY2dkVU51cldWLUhXSXREUTJTUzEwb3NocFRDc19samxxenhEX05IMFcxNW92R2JEem54TG5NaWdxN2JONm5scU90TGlmRkdSMjJNcDNaZmhmeERaMWZtNGlmTVR1aHlkYm5lZ21PZnBCQXg5eU5QYWNYOVUxWFppaG9WRXlEb19SSF9jcGVnUy1HWDk5ZkxuT2hRU1N2RFBCYkU5Y0xTOER3a0NNN2pDT3Q5TFhieGVBc2ZsaVdGLVhpODBp0gHuAUFVX3lxTE9IanV0aVk5UG1NU0lZbFFEX09WNTdPQk1rRmZVRlVXOFRENUhPbF9JcmRjZVdZQmxlcWZBZ0dPOHk5R3hZMmFpYkVWaXdZUENuTUtsa3BOT3FPNnBPSmgzOUZEbzNmMlBBV3BJQklWX2hzQ3RPelJBSzk2T3NTQldhd1FfdmVUUnlydlRZcGdxcjV2UWZXTWF4dS1Sbk0wRVFuUjlTVGRUaG9tMm52VHRhVzZ4ZEMyUkxpZmFWYUFDdGxUXzZ5cjdkUnB0aWlQeVExamVZdmIzcVlZOFZSdHhpa09veHBCVjF1NVNxUVE?oc=5",
+   "s": "India Today"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "Science and space",
+   "h": "DRDO conducts successful flight-test of quasi-ballistic missile ‘Pralay’",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcE5maXYtX0k0ZDhMUXBoU1R4T3FrUWNGb3B3eUhCcDItSmZHc3pMbXJqTHZ0Q3c3ZnlSc3dCekkzZ19wX0xoeWZObkZvaDRRcE8wTWlGdU96a19ZNG5USndxdElBU0pPSjFrR25QT2hGYWlObjB4X1E5dEU?oc=5",
    "s": "www.pib.gov.in"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "Science and space",
+   "h": "India Preparing for Workhorse Rocket Launch After Two Fails",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSzRyYlNXeW9kZk9uQXA5a215MjZPZXhIZElJU3lVWjJuaVU2RVNucUFmNEtCdmdwOGpSQ3hDMTNlcGhCYnltRl9GLVl5azJQeTZRZmlObDBEZThsVkZQX00ybUF2WGpfdkxRakxCVFVRNkFzMWFMNHZManZKeWZLWlZoS2NzYnh2LVl2YTVXb01zN3hBNkpWWDBwdHkzTmxhMXRUSTdHTkVuTUl2MV83YkVYMDNUUQ?oc=5",
+   "s": "Bloomberg.com"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "Science and space",
+   "h": "ISRO to launch PSLV next month after two successive failures, says report",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWllPa25Kd0hNc0d1TUtPcmZlWUVMaF9qSEtJc2JWNW84TEVrc3ZjQ0p1V0VJcldRRG9uUm9PcHJxZEgtaWhrNmY2cEliTExSNmR5SUVRdk1UWmhXOE5YUE5Kclk4R1lRQk9QczFmZ2NJTk1XZ25vWURmeF92cEVkdktmYTFoQlZMWkxsRm1DMHNSSy0zWEN0U1NVbkllLXZwTV9Pd3owMzBvZjkyMVJpRDE5anBKVGFGOF9FaVozLVNCb240d2RFdTJyRdIB0AFBVV95cUxNVFZnVXB3LVR5U1VOaC1MS0xDOFhRd09LZGtrRHRvVW94MFNfaFM3dUtBempDZGJ3WlJvNGNoVUF4TXhIekREdzRtZ1M3UFU0ZTJjbWZmRDB5aURuazFpbzg2T2lvZlgtRElEWl9VMk9qTU01LVlHSm1JQ01RdWF4T1ZCWHJnb3ZCZUlwUldWMmtPUUdHRUVfVlpIVVVkY2p6dWREYW9sdzVERmJRdDgzaTRob1Bia25fRTNJRkM0djN5bDRSamY5QnJ2RERJb05U?oc=5",
+   "s": "Business Today"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "Science and space",
+   "h": "ISRO prepares PSLV relaunch for possible January 2027 liftoff",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWYtYWZhUzJxdGlVWjd4VDVUN2Y3bVNTZkdGSlo3M1FiR19kdGRxZTdua2JoUlZqTmxTMmh4X1FvQ0NidkFpc2hJeTFNZ0hvR19zVmlNRlhyeHVyaExXZlFkTndZVnpPQXVDLWFKVFZOaWhCeWFCNDJNS1pjcm9RQm9KQTc4aHoxNFRsMGd0X3ptc2Q4VmpQR2hYZ0trdmJwd2RBNkdXenlYclBM?oc=5",
+   "s": "NewsBytes"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "International",
+   "h": "Photo Album | PIB",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yeDd4QTlwRy1CWGh5TVhjaEttSWRxaFh5NUdwMjNsZF9hVF9lT20xSEc0S1dDdXgwdWQ5MnU0cUJNWXRTX0ZYYm91bWNvcVFKYjNMYnYyNFJSMklJckRNOUEzSEZFQl80RWNuLUN0eTY5Uzg?oc=5",
+   "s": "www.pib.gov.in"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "International",
+   "h": "Licensable picture: India hosts the 18th BRICS Summit in New Delhi",
+   "u": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOeW5JazFEbVBNWEphUkdOVWFZS1ZGRVQ0cnJnNFlQY21TNHpfdUFBVnR2ME1raFB3TXhTX1h1QkotUjVHaFZpLVRhd05pRU1ETVZqbmxJUlVhOC1aTVdDS0dpdnBIODU3NkhIT1ZhTVQ5aTNhZWV5cXpwTmE3TWxydDJOT2g4Wm14SE96aldnOW1NTXdRWkVuOUhleU1OX0s4VGpFc3UwNGtRNm90NE1SYmdrd1hBblM2SWFJR2l4MGJFV3lRY0FNUm1qdkM1d3ZfeEc4aU9BTW0yOEdnb1Z6Qno3OGI4VTJrellBRUdRWk1YUWpvMjZ3WVN1UXc0cXNFV1BCRWlzMm4tZ05NZGVSZlRHWUx6My1FZ2REbUx5dGdOdW16ZndSaWE0M1JSTzdOSVFuZ2VqMTFYdw?oc=5",
+   "s": "Reuters Connect"
   },
   {
    "d": "2026-12-01",
@@ -1032,24 +1697,10 @@
   },
   {
    "d": "2026-12-01",
-   "c": "Defence",
-   "h": "English Releases",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00bW4xWmRpQzRqa3VoYkJpaE1lZ0Zsckh4SldlS0ZkdXM0RGpDZDFYY1pFTEN6VmNXcVVxdXZQdTJWZEJUMGh1b3M4dUVPb0ktQ1RlSkR1STRMNk9WeXB3SE42MDZqOWF5amlDNV93?oc=5",
-   "s": "pib.gov.in"
-  },
-  {
-   "d": "2026-12-01",
    "c": "Science and space",
    "h": "Draft DAP 2026 Allows Private Firms to Missile Production Industry in India",
    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcjNoZy1sazYxTTZabGV5bTBMeVZHREY5T2N3NHducmRJV05ORG1IekJFZHZBbGhfcXAxbUg3bmlvMEFDbjdpSHpSSF9aOWMzd2ZvRHllZ0hkVnRmeXFQck5qaGpHRVV5c1VDTWYzVXAteWU5bWJnX2F5SlBOOG1BT0FWT2Jtb2JMVWgtbS11azctRTEyQ281MHZZNkw0MFFMelNjRmhJZw?oc=5",
    "s": "Bisinfotech"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "Science and space",
-   "h": "India Preparing for Workhorse Rocket Launch After Two Fails",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSzRyYlNXeW9kZk9uQXA5a215MjZPZXhIZElJU3lVWjJuaVU2RVNucUFmNEtCdmdwOGpSQ3hDMTNlcGhCYnltRl9GLVl5azJQeTZRZmlObDBEZThsVkZQX00ybUF2WGpfdkxRakxCVFVRNkFzMWFMNHZManZKeWZLWlZoS2NzYnh2LVl2YTVXb01zN3hBNkpWWDBwdHkzTmxhMXRUSTdHTkVuTUl2MV83YkVYMDNUUQ?oc=5",
-   "s": "Bloomberg"
   },
   {
    "d": "2026-12-01",
@@ -1075,20 +1726,6 @@
   {
    "d": "2026-12-01",
    "c": "Science and space",
-   "h": "DRDO conducts successful flight-test of quasi-ballistic missile ‘Pralay’",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcE5maXYtX0k0ZDhMUXBoU1R4T3FrUWNGb3B3eUhCcDItSmZHc3pMbXJqTHZ0Q3c3ZnlSc3dCekkzZ19wX0xoeWZObkZvaDRRcE8wTWlGdU96a19ZNG5USndxdElBU0pPSjFrR25QT2hGYWlObjB4X1E5dEU?oc=5",
-   "s": "www.pib.gov.in"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "Science and space",
-   "h": "3-Day NOTAM Alert! Is India Preparing A Major Missile Test In Bay Of Bengal?",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFl0RXJ0Vm43VzFzaEI4U241NGIwX1ZhaHkzM1ZqbTZzdndGYnJBeUVKYkE0eE92d0JualN4WFNMazZybG5Uc1RLYkZxQUtyRVNfbW1ERW92T2ZROF9vQUZ6LTlrRE9tSmZvcVFKS3lmTEZmSEF3Zl9xRWZZRjg5T3NROW1QSC1vV09kNzJWMmlBLWVKMUZYU25rbw?oc=5",
-   "s": "Indian Masterminds"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "Science and space",
    "h": "ISRO Achieves Major Rocket Breakthrough With Successful 200-Second Methane Engine Test",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU3ZSR056R0ZkTDBCMGp2UTlYSGlSbkgtbTl1UkZTenVUSnFIZVJVS3pPWnZaMFVIbnVRVEhFOU9odkxzSGx6THZSM2JJdGNOajBod19aQWdMRjZ2ckppS1k2d2wwejB5YnVqUXNnWjlNMTBweHFPeUJCbEZ1aFUzMzhfUUM1dw?oc=5",
    "s": "Indian Masterminds"
@@ -1099,34 +1736,6 @@
    "h": "ISRO to launch its PSLV rocket in early 2027",
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVHc1VTk5WXVyaFJhd0YxX1ktTkRUd1Z4SmpGdTUwRjdMcmc0cVBEVy1pYlduOFV1dFVGZ1I0RGRaU3VaNTJNaVd4TkxEREkzMzJXWF9qSU0xUU82WDdDT1k1UUI2ZVpWR0VNdC1FZmttc2JhampSVndkNk4yZXNtMmYtOWJ2Tkp1Z2tlWDlaQ0xKcjhrNG9xUUR0ZWNBU3U4dm5MRw?oc=5",
    "s": "NewsBytes"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "Science and space",
-   "h": "ISRO to launch PSLV next month after two successive failures, says report",
-   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVFZnVXB3LVR5U1VOaC1MS0xDOFhRd09LZGtrRHRvVW94MFNfaFM3dUtBempDZGJ3WlJvNGNoVUF4TXhIekREdzRtZ1M3UFU0ZTJjbWZmRDB5aURuazFpbzg2T2lvZlgtRElEWl9VMk9qTU01LVlHSm1JQ01RdWF4T1ZCWHJnb3ZCZUlwUldWMmtPUUdHRUVfVlpIVVVkY2p6dWREYW9sdzVERmJRdDgzaTRob1Bia25fRTNJRkM0djN5bDRSamY5QnJ2RERJb05U0gHQAUFVX3lxTE1UVmdVcHctVHlTVU5oLUxLTEM4WFF3T0tka2tEdG9Vb3gwU19oUzd1S0F6akNkYndaUm80Y2hVQXhNeEh6RER3NG1nUzdQVTRlMmNtZmZEMHlpRG5rMWlvODZPaW9mWC1ESURaX1UyT2pNTTUtWUdKbUlDTVF1YXhPVkJYcmdvdkJlSXBSV1Yya09RR0dFRV9WWkhVVWRjanp1ZERhb2x3NURGYlF0ODNpNGhvUGJrbl9FM0lGQzR2M3lsNFJqZjlCcnZERElvTlQ?oc=5",
-   "s": "Business Today"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "International",
-   "h": "Photo Album | PIB",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yeDd4QTlwRy1CWGh5TVhjaEttSWRxaFh5NUdwMjNsZF9hVF9lT20xSEc0S1dDdXgwdWQ5MnU0cUJNWXRTX0ZYYm91bWNvcVFKYjNMYnYyNFJSMklJckRNOUEzSEZFQl80RWNuLUN0eTY5Uzg?oc=5",
-   "s": "www.pib.gov.in"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "International",
-   "h": "India-China ties moving in positive direction; PM Modi to hold bilateral talks with world leaders at BRICS: MEA",
-   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM0FJWWRtVWlJM0YteEt0WnBRd0puUmVHTHBxS2dxWk5JWldjM3RYS1lJZ2tmV011NDQ5Z1NJenVCaHNmM1RVNGJTZDJhVWdxOUdTQXpjY0x2bnM1dVJKRHV4WVRMN2NmSENOMF9iOXRrWmpsTU44OEhBRjdQc1k1bDl2NWhxbUtiN0JfLVktcVQyTjl4SjQ0VWhKcG5fakE5Q3NiY1RtY3pjNE5SaUI4UmtyUHEzWmc5UjNDSWhBZVlrWS1BUjQ4Yk12Wlh0Nk8t?oc=5",
-   "s": "DD News"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "International",
-   "h": "PM Modi meets African Union Chairperson and Burundi President Évariste Ndayishimiye on sidelines of 18th BRICS Summit",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa2J1NFlQVUJpT1dVZkpfLVZ2ZmhuMkNNbU1qMFJRcU4wZTlxQlNMb0NxdVR5UHNVNFJHRmZqTENHbjExQzV2N2hBRjUtN3NFVHU2Qm85dTNERGRLSEw5amx0Q1ZaaHFVdldfMzdkV05tczlsakNQSFNlQ1FKT3dmR3JYUjhqXzljanR0dUxUMDN2dXhFSTJncVZNcTFtSHU4OVotdXhPSGR3c0tZYVFpVGhKUUctUzBuMmY1aUo4Qk1aaXpPWktLNkpVakVNT1hKOFU3MmJwTE53Y0k?oc=5",
-   "s": "DD News"
   },
   {
    "d": "2026-12-01",
@@ -1267,13 +1876,6 @@
    "h": "Bryson DeChambeau first used an AI-powered golf training platform and later invested in it; in 2026, the",
    "u": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQQlA4T0FpZlVhUTJ6YnRjN0JRZDhRRnlzbzBfSHVGV1dJOGduMHhMcmtGU05hX1A3ZFZTLTdhd1U2MDAyLUFQZ2VUTzcxZ0p6eFZ4SjBBdFZnMmJqZHNBTXdUdEFuQTZ4LWptSUZhQVIzT0dNMmdEM1VJVXhkU0g4R21xU055TjNCTG5Ud09Id2N5cC01VG53clBjT1I5bEpmVU43ZFNQUTZhb0lzeWY0T1BMTjVwX2tURmVSUTI2eDBsTUxPZTRxbmM2ejVOMlNJQ2h5RVFzNnFrWVdyQXNVaTVRcXFZZWJsLWZ2RmtsM0N6bEhBTUxIbi1YR1BfdFA4NnoyakRDdUh1R1V2WnFVQm43RFYtVUtOZDNIYVpEY3Q5cTRKODN1QmNCVEZxb0ozWndpUXR3Q1lpc1M0Y3cwZk10eFRNVGFMVm4weXhCU0FxVTh3T1ZMRGZuNlpsakJKUDBRdUZJWGVIYTV5bTdyY18tMUdqZklOak5R0gGAA0FVX3lxTE11eGhZcE9IOUthY1E5YWdodzlROWdqZmppT3RKTThQUkI0ZnJfYk9CT0t3c1UxdkVHSkx1X1N5bkdmeVdWV2lzSWhFSjlYa19YRS01N1F5MWFsUF9YMGNlQnN6R0NfeW52SmRnT3dlOU9WdVZSeEpIdzgyVjJ6aDBPSTJUeHF1OTR2RUFGWTdLSmV1UFpudVlja2VjajdxSTFPVmkwRWF5djUtV01FYWx0NUJjZE5TTk1HRm1NZHdlNU5wQzkxMDBXbnJsNUZiR2JHSUVvWHVxdW4wRklQdktzQVpyNkxuTnZUYi1nUUZuck5IejdaTWEya01oQWMxZDBnazZMQlR5UUpRb1p5SXN0TENtZlM2SHJnS0FwUHlUcjJLR1plXzliVlFfMHFXVHlROXdCcExHX3hyY2lxTnRsUUlHX05tdExSVHJjRExhZTBpU0lvS1lVQXNmSFU5RXNOZDgtM0VaYThHUlZfN0dFQ2JqM1R4TlZ4UjNDN3dUSw?oc=5",
    "s": "The Times of India"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "International",
-   "h": "India, Bangladesh Working to Reset Ties Through Dialogue: MEA",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHJBellFMmxKUExaQW1hb1A3ckp4STFLMEJBRUhzX3l2VDNmSFJIZFc2dWV3bHZJd1BKREhTdVdzMEFoY0JJOXNYUHU2SW9KQVAzMFNwVFNIREZDTjFweUl6dXo1azFXTUZlYUtDTlotZEZMNzBvME54SUxXTTlXaDlYMHJ2TTRlcWo4MFd3?oc=5",
-   "s": "DD News"
   },
   {
    "d": "2026-12-01",
@@ -1481,13 +2083,6 @@
   {
    "d": "2026-11-30",
    "c": "Defence",
-   "h": "S-400, Kusha, Akash and beyond: How India is building a multi-layered air defence shield",
-   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVWFfQmVQeFN6aFdNVy02b0h4VE03LTN3NmtjY2ZtVzNDOWlSeXhpbV8wTGlKazhsTWY2UEtLN2hIVmNSUVF3RVdndDQtYmdNMEI2WVpDZUpUTWZnQXJQOUNMN2M2b0laOHYzVFg4Z0M0YkRPRk0tRVQ3TUotOVVQX244b1UyeHNhbFo1bVAwUVZTNFZYT3c5d2tFdGlJSE8yeFp6dWh5U2dqRi1yWTBxT2I5T0Rkd0xpNzhJZGQ2aHhzV2RfZWhuWG5fZnl2UVpESHYxZ2d0S3hneXhsQ3Q5cm9sRzJMSXJKY0Y0MzU2Y2JLdw?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "Defence",
    "h": "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting",
    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qRy0zM1Mxd2FoMktSR1dxallFWU5hN19NUWMxZFNpNDhTLXE3RDcwNFppQ2xyYlNFQWNFaEpTZnBROXBXSGJPMFpscDBjRGMyZ1hIdGdzX2VMLXVIQWtsUElMV1BpR3pC?oc=5",
    "s": "www.pib.gov.in"
@@ -1495,9 +2090,23 @@
   {
    "d": "2026-11-30",
    "c": "Defence",
-   "h": "India-France joint exercises key to improving interoperability, paving way for more Ops: French Rear Admiral Bossu",
-   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUnFDSEJFNS1DOS1lM2ZnSldTbzlMWGZySDZVNTdLNmJnX3J6RkxYdW4yRlQ4eWJab01BcXJDSlJhQXdSZ09RWGE0WW12amlkbnBkWkZWamo0bTZQWndabDRZeWdVTmRQLVVFX3pXMTU0WUtNdkpnc3owQkVaWWlDQ0hRQzl2R3g0OTdDUEdLT1FIQXBVS25sZkFyWVF4LV9HWEVwZ240S2ZXMk56V2xXSHpvNUt1dDFLeFV4QzNPODBSTldZRDdFaS1ncmtNZGZlM1IxMnNXamhiZ3pyNFZXT0UyM2pfYmxwOXFNN052YnFqTldIUmlQclo0T0FjdFdI0gGGAkFVX3lxTFA5MXZ5SXRhQWZpNm9MeXN0UWhRLWxIVENkOEwtTFU1cEhoYWdYNGZCd2VJUGZ1VUY0R0trUGM4aUVud2huazVmVjY0V0FrTmltdXY0NVRUVjFPQnZmQ3h1RUxOeXZKVkgybTF6MUgyLWdFTTRpcTZCWXFFcmRNYVkzNC1aZ2N5STN1eTQ2cjhYbE5IWnhUYmxnU1ItRXhxVzFON1VWcEFzS3JxeDNuWFFQY1JDOFJudWYzMmx2ZU42TFRkN3U3YmxJZHd6R2VHUUpwY01STm5fcm43V0tRWGVEZUlfT3VJX2RYMWgzSlhrQTNFaWZKWHYtRFJQQ2hOMVNiUTRHT3c?oc=5",
-   "s": "Devdiscourse"
+   "h": "S-400, Kusha, Akash and beyond: How India is building a multi-layered air defence shield",
+   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVWFfQmVQeFN6aFdNVy02b0h4VE03LTN3NmtjY2ZtVzNDOWlSeXhpbV8wTGlKazhsTWY2UEtLN2hIVmNSUVF3RVdndDQtYmdNMEI2WVpDZUpUTWZnQXJQOUNMN2M2b0laOHYzVFg4Z0M0YkRPRk0tRVQ3TUotOVVQX244b1UyeHNhbFo1bVAwUVZTNFZYT3c5d2tFdGlJSE8yeFp6dWh5U2dqRi1yWTBxT2I5T0Rkd0xpNzhJZGQ2aHhzV2RfZWhuWG5fZnl2UVpESHYxZ2d0S3hneXhsQ3Q5cm9sRzJMSXJKY0Y0MzU2Y2JLdw?oc=5",
+   "s": "The Times of India"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "Defence",
+   "h": "CyberEx-2026: Joint Cyber Exercise Commences Under the Aegis of Headquarters Integrated Defence Staff",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXYmczcHRaNTYxOEl5TllEb1JCc1RrVm05dUNJMS1DZk9zd2d5ZWg0bkhIZm94dDhTc3FVNU1OYlQtOV9lUm5rRnpDSmstQzViWTg2N1ZQd3dZM3Flc1pxTG1kMDBrX2hJOElna1NvdFZBVEN1SzNRaGRrV2xSZw?oc=5",
+   "s": "pib.gov.in"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "Defence",
+   "h": "Colonel Prem Singh Panwar Retires After 32 Years of Distinguished Service in Indian Army",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OWjRGWW9sV21JVWx3eEo1MzRMM2dkeTQ1T1JwMDJ0dmR1LXZwc0lFc3RVSlRqWGRseW1lNlN1RHlBaFk2SGo2V3ZYOExzLVVYLXJLTkFyMDk1bHI1NWN2RDZMOG5TX2Z2?oc=5",
+   "s": "www.pib.gov.in"
   },
   {
    "d": "2026-11-30",
@@ -1523,22 +2132,8 @@
   {
    "d": "2026-11-30",
    "c": "Defence",
-   "h": "India and UAE agree to accelerate co-development & co-production of next generation defence equipment at 14th JDCC meeting in Abu Dhabi",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOczdNYW5EX0YwMGlQVEU4VE1mWWEzaGVneWFCV2thZ2NUek1OdU5peDgtTnNpaU9TT0tYZnIzQXNhdDY0a0lOcWpNVkNhbngxYWk3X0pueFdKSkxGZFBYNXlWZHpLVUlmNFBKd2stUEt3dkJUMzRxZGIxMFE?oc=5",
-   "s": "pib.gov.in"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "Defence",
    "h": "Technological superiority & adaptability, not quantity of weaponry, will define military strength: Raksha Mantri at 42nd DRDO Directors’ Conference",
    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfcE9HcDl6YkJtRzZyb2tid3hYdXpfRlkySnc1cnZnQ292a3JjLW5vbkE5LWpPdDhHZV9FWDA0VlVlSDRSSU5ob0xzODhqaE1Lbk1vcmVWdnA3elkzM2dKcEYzNHRXNG5s?oc=5",
-   "s": "www.pib.gov.in"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "Defence",
-   "h": "CyberEx-2026: Joint Cyber Exercise Commences Under the Aegis of Headquarters Integrated Defence Staff",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GVExBWFFIWHBfTEl1bkhwaHBENzhMZWF0Z3pETVRocG9MYVE1Nk5wWHotRTR2bUJTdWt4NXZuZlUyU2pZdDZ2TWlRbWxCQlR2TVRVdzNTQnJlTW1QLURUb2dHandqSnI2VWZFVFM1MmFqN2NJbjhF?oc=5",
    "s": "www.pib.gov.in"
   },
   {
@@ -1550,10 +2145,31 @@
   },
   {
    "d": "2026-11-30",
+   "c": "Science and space",
+   "h": "Satish Dhawan | Aerospace Engineer, Space Scientist, Fluid Dynamics Research, ISRO, & Sriharikota",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhYTRLQUhSTXJ5SHY0SEw3cV9leWNhSkZKcWJVNmp4eEh2eE9YejFTZl9XY1ZxN1NoMG1UazFXcVk2RksxMWJHY1pQMlFIQ3pxek5DYlh5N3RxUnJ4X3Bn?oc=5",
+   "s": "Britannica"
+  },
+  {
+   "d": "2026-11-30",
    "c": "International",
    "h": "PM Modi holds bilateral meeting with Ethiopian counterpart Abiy Ahmed Ali on sidelines of BRICS Summit",
    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2RxLWUwX01PMmlfdzhKckNMUEhFRkxaZWNwYUxGdFVlVzI0cC1aM2hPcjhKTlhsenF1S1pTMnRZN004bllRcC1MRFI5clNkbGFzdmNZOTA4b3VOT05iRkhqRDNCbUdGSEhEakV3QUpwNW9fbXp6aHZuNEY2UGFZTWw4VkludEZ5Z05Neko3OW9KWUoySVZIanhQUkNqQVpnNlRBdW94VjJDaFZ3UjRPZlpkb25UZU5xUC1SOTkyZmFPRDI3UlZn?oc=5",
    "s": "DD News"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "International",
+   "h": "PM Modi meets Nigerian Vice President on sidelines of 18th BRICS Summit",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdXlka3FQRmlRT1RWY0xMMEZ1Y1RfUll3MTVQQ1l3ZWlCXzg1NHdzVUpnVE8zeEJZeEgxd3BMeHBjbnVrZTZWeHozNEVseWstZ0RpNU5uV3pxaEtuaGFINkk0Nk9RT29iRzJpUWo2bHZBTUVsc1paUWRaWUlkak9mbVFvUF9VT2g1TkRKRlotaHhLTjNEWndsRE1fd2QwQQ?oc=5",
+   "s": "DD News"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "Polity and economy",
+   "h": "Congress MPs urge INDIA bloc parties to unite against Delimitation Bill, accuse Centre of threatening demo",
+   "u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUUdpQ19oeENCZVMyaFIyZ1Zib3IwQ21TX21LMmJIOXoxY3I1MDJOckdKMTVQRndHTWJJU1lRZnp4SHNRcDhFVnNBeFNrczBNekVJcWJqSVpjVmtmM3hCRlJ3bUdDTmhmQmZBcXFyZ1NvUWV4Y2pLUE5JTW9EMnJ1bTAxS1lJRUpSOTgyb0x0dXRadERzRGxIOUhhTDR5SHExTTd5ZFdkVk14cmNhbHVEV1BUR19Tc2tCNjRaZm15Z3hlX2ZLRlJ3RlBtVzkyekQtaFViT0NqSUFPY0FGeGNtRVE1cW1GYW8xWDJXWlRYWHVtRTZIWjFRQ3V4MG83V29PUEdNc1ZYR1ozQ3h0M3M2NjRNT2ljdDNl0gGeAkFVX3lxTE03SWJacEVtVTZ3QVdOQWxNb3lNdzZrLU9KbTZ6bTIyWDJpUFNuRzZYbU5QQzUxU2FaTkFfMmp5YXhiWm9pNjEwR1o2ZkRvaVZSTHQwd2N2bjFvcmFoc3RpSXZMS2p1V2d2dlJJbUtTcGhrN3U0RUpaX3RXU3RVSmxXUWpiTGFxT081Zml5LWJfMkVwZUUxZnBCRzRMZ0FPdy15WDk0TUZmSm5sdmNmYzN6VjRmNEY3aUczSHlicXVheWNGeG55bVZFZHN1MEpZa3dNTGhiMUlvbzBfQk9lWkptSWpzdGxRQ20zVV9NQkZLY3pTV1QxN0l0VzVzeVBnWjlCbmFLdTU1X1hWenFjR0xldU9pWF9nMEdqMDMwRGc?oc=5",
+   "s": "The Economic Times"
   },
   {
    "d": "2026-11-30",
@@ -1564,10 +2180,45 @@
   },
   {
    "d": "2026-11-30",
+   "c": "Polity and economy",
+   "h": "Lakhimpur Kheri violence: SC asks UP government to file fresh status report on progress of trial",
+   "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMDMyb0N3czlaTExPWGQzb1c5SExMVV9iclVZRVNmX01rcGdCWndTdExaT25hRGtiZTd1S0lCeTBBN0doSlMwWGhUbHNlMFlsR0pxUFE5dlR1NWhqeElrS0Q1dmFyc2R1NmY4azl4aGVaVU93bUREc3RnOFdzSTdidlkzX2hud3lWZi1fckh1OUJlcUxvWjhHV0RZWXNRRGFtajRFcUNOcUpnWVlXbjZVYlpqTUVXVVRCa2dLeno4S3dmamRLRXhuQXhBYmNyUGNGWFY0ZFRSbFA0V1dSMFZ6X0JXZ1hSYnBPZm02SkhhQV9tY0tLV3hlR2ZEc1V6XzdzdUNxVNIBigJBVV95cUxPMllfR1o3Zll1aFZLOVgwR0ExcTlac0RsQkFmeEozcGx1UHB5T1JLNVp1RlFUYkoySGh4SVlza1ExZEZLcUJHR0xvWVZVY2xnRjQ4R0I2TGpsQzh5eVlmTXpFNFB0blFuTGRncC1mdXR6QWxpcGtLSmItSkhqb01KYUFMZ2g3Z2wzdmRmTlFLS3N3d0VOVm4wOTdsSW5QSmxnSm9SUFkxYmhGbUtCLWZxQ0FaZFlteVRodXdORWVjYWE5MV9WamV3N0lLREpEbm9fck5DaDlCSnNXR2taZ01Uay1DbVJxcVIwZkNnYzFWY3lSOHoxMkpITEliM05fZDRzcDFnSmVyTGN2UQ?oc=5",
+   "s": "The Economic Times"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "Polity and economy",
+   "h": "Allahabad high court lawyer alleges threats over wildlife filming pact",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUTd4SVRjc205TFJBcHIxM2hKZ05zZ2xteXltdDV1OE1yQ3RPa2ljZGZNLUpBbUZSRTdiNmllQzJZWDZkeHZPRTU4QVhYZ095SWI2al85SHJrUll1WWdVQmEzREJoRTh0aW0wU1NvR1ktWTlBOGRxR0NuWWx2ZEd4QTA4UDJleEkzNzNIREsteFk3amNDU1IwQWV5SVp0NU1mRzNFMXo5clA4V3NwOS1famloOVJHaXhGVFJsQWtZc3lLeEZadmxyMGpxcnN5TkF4eUl4VFYybjJKRWNqRHU3b9IB5gFBVV95cUxNLUR0S1ZRYzZsR1F4eEJWeVNYNUZIOTBNUGNTT1hrV1VjMW03eDlXWmxwWWpmZjJnZmliWWxRVFpXZ180bmY2c2UtRmJJdUJrZjREZHFDQmJGbEhoMExjR1FTajRQR1lad3lvS3JDaEl4cEtCbjJXQXZLWVBPa2Y2VXN4X2c2SU0tcUhlbW9JOHFVdjF3VGJEUTNsS3lrVzg4RmdWUWlpVmdPWkY0RldJVmNSS2s1NmIxUmdEQXNDVVFUZHJsdEtvSXBMN0NmeWdORnNtYUlEX0E1d0tuUVF3eE0yTUVSQQ?oc=5",
+   "s": "The Times of India"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "Polity and economy",
+   "h": "'SC must review its order': TN Congress as top court directs deepam lighting at Deepathoon",
+   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX25MUnpKZmdLZ0ZVQjdRZzJNb1JxaWhVZTdRdHJiVWpzZGpxbWZXZTlMMzdNVmRUV0VBYi0xUEFNSzExZ2xsTkJid1RZZkYzNjZMdEZMSEdudUFXTk10X2lUV1IwZFJfcWZwTlpkM21POWxBMUJwbFZZdEJkSjM5OGNaMEducWFQbFF4all6Sl9uRHlKRlRFYURFbWFfR1ZVSzcyMjNaRmJOMUFWN3NoODZBRTB5OWVMeW0yU2RDR0FkOWdjT1pSd0tqU1dFZDV4eDJMQmRBTnppV0xvSFpoMmY3U0plRDRsMExV0gHwAUFVX3lxTE5FXzdkZHZ2Q3BIY2pTNTJUSktDekVwazJIdl9IRVlHRC1fUVlyUEVXRjQyaWVGRGtEcHBjRlBYbGZQZGlkUThpTnVMcm1nWmNCTFoyb2tfTzRPcDRDWUFfX0M1MFBKa05COVN4QzJiMHc3QndKQmdubkV1LVZ5aVE1Q0tkbWQtcnR4T2YtdGNkdldPbjNRZkgxT2x4WkhDTFJnYTNvalhkWlFkUjlXZU54VV9adEUybFVmMGJBLWdoZG9WdTlreGVybHNhc1RmTGxPUUJseFdnTU4yb0VwNW10UmE1TjJTMW1ZRVU2VHlXNw?oc=5",
+   "s": "The Times of India"
+  },
+  {
+   "d": "2026-11-30",
    "c": "Environment",
    "h": "DRI seizes suspected Cheetah hide in Maharashtra, raising questions over project Cheetah security",
    "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRGNwSHMzRjZQdFRBc0xJeC02aUotcl9aMG1hLVE5cXd4WHNERHJ2V2lZMktDRzdVZjhkNVhiSmVFUjBTTi1ydUJEMUlwWTE5a1hpQ29OQzR0TElDNkpPUzgxT0dfRmdvVm9DOWVtcVZjQ19uV041WnJYUk9rMDdQUkNZVEhYOHZQLUtheGpnOHRUa0VaNTJ1RUNTUElVTVljYW5wNjNLdENXTUw4dG1MVWJGSUQ4T01vVjFUeVRKZ3otLUdzZUNLSkl4VURVeDRiOWg0RGZPaC1GbHBDWEpPTmRrUzZpSElwYnZ6aVNyUkFmY3ZxYXfSAYMCQVVfeXFMTWNqUUU5MVV2a1VlWlAyWGZJOHR6a0xCcGtoQXM0NFN1YzMwUWNacTRicmpoZS02aVk0LU90Yzk0S1hFcUhMZXZFV0FTMnBlN0otUGdRMXIzNHA4RzlDdlNvMHc3b0JVeDJsMmkzNkR4VVJUTDJteDlsWVVNbEFrSUxDY1cxT0tjMGtHUFpsNDJ3QlJiVEpWcE9LRXFQNVIzZFo0eGgxb1VUcXFwUURwTWZrX19pY2RwLTF6Q1BCYnBKbEoycmdyWXU5a3hrYkFTaW1XSG5HdXM1MmVQVURkem5jbW9EX1dHdlZzdEJDaVpsWGkzZnJYRnBBVjdMSW9uOGZHaw?oc=5",
    "s": "The New Indian Express"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "Defence",
+   "h": "India-France joint exercises key to improving interoperability, paving way for more Ops: French Rear Admiral Bossu",
+   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUnFDSEJFNS1DOS1lM2ZnSldTbzlMWGZySDZVNTdLNmJnX3J6RkxYdW4yRlQ4eWJab01BcXJDSlJhQXdSZ09RWGE0WW12amlkbnBkWkZWamo0bTZQWndabDRZeWdVTmRQLVVFX3pXMTU0WUtNdkpnc3owQkVaWWlDQ0hRQzl2R3g0OTdDUEdLT1FIQXBVS25sZkFyWVF4LV9HWEVwZ240S2ZXMk56V2xXSHpvNUt1dDFLeFV4QzNPODBSTldZRDdFaS1ncmtNZGZlM1IxMnNXamhiZ3pyNFZXT0UyM2pfYmxwOXFNN052YnFqTldIUmlQclo0T0FjdFdI0gGGAkFVX3lxTFA5MXZ5SXRhQWZpNm9MeXN0UWhRLWxIVENkOEwtTFU1cEhoYWdYNGZCd2VJUGZ1VUY0R0trUGM4aUVud2huazVmVjY0V0FrTmltdXY0NVRUVjFPQnZmQ3h1RUxOeXZKVkgybTF6MUgyLWdFTTRpcTZCWXFFcmRNYVkzNC1aZ2N5STN1eTQ2cjhYbE5IWnhUYmxnU1ItRXhxVzFON1VWcEFzS3JxeDNuWFFQY1JDOFJudWYzMmx2ZU42TFRkN3U3YmxJZHd6R2VHUUpwY01STm5fcm43V0tRWGVEZUlfT3VJX2RYMWgzSlhrQTNFaWZKWHYtRFJQQ2hOMVNiUTRHT3c?oc=5",
+   "s": "Devdiscourse"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "Defence",
+   "h": "India and UAE agree to accelerate co-development & co-production of next generation defence equipment at 14th JDCC meeting in Abu Dhabi",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOczdNYW5EX0YwMGlQVEU4VE1mWWEzaGVneWFCV2thZ2NUek1OdU5peDgtTnNpaU9TT0tYZnIzQXNhdDY0a0lOcWpNVkNhbngxYWk3X0pueFdKSkxGZFBYNXlWZHpLVUlmNFBKd2stUEt3dkJUMzRxZGIxMFE?oc=5",
+   "s": "pib.gov.in"
   },
   {
    "d": "2026-11-30",
@@ -1721,13 +2372,6 @@
    "c": "International",
    "h": "PM Modi arrives in Norway for historic visit, India-Nordic Summit in focus",
    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2Y2SzJXOVhVd0FDMU1CWEg4cnZuYnF6NmlOTFZqci1Za3ZYTEZTMDdwdWNLUnRKWm05ZEpmMGVhTm1zUEhzV09hbXhLLUdVMks5M0cxdEJrQ3BrTFg2UmV1WkpDcmVld0FQMGZ3Q3E1Y2hHN0paSVJndFppMlFYUEVpZ045Q21hY1VFMHNocklqUzBaaWx3?oc=5",
-   "s": "DD News"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "International",
-   "h": "PM Modi meets Nigerian Vice President on sidelines of 18th BRICS Summit",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdXlka3FQRmlRT1RWY0xMMEZ1Y1RfUll3MTVQQ1l3ZWlCXzg1NHdzVUpnVE8zeEJZeEgxd3BMeHBjbnVrZTZWeHozNEVseWstZ0RpNU5uV3pxaEtuaGFINkk0Nk9RT29iRzJpUWo2bHZBTUVsc1paUWRaWUlkak9mbVFvUF9VT2g1TkRKRlotaHhLTjNEWndsRE1fd2QwQQ?oc=5",
    "s": "DD News"
   },
   {
@@ -1992,16 +2636,9 @@
   {
    "d": "2026-11-29",
    "c": "Defence",
-   "h": "Raksha Mantri addresses 15th Convocation of Defence Institute of Advanced Technology (DIAT), Pune",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EMDRHb3BfSEpJWVpIajdEQVp4clpreGxIRzIzNGVZQ3F6cWZvdEFCR01KSm9NdG1PdVZXVVd3Q0w0dll2NEpLWDdKeFRPTnhUaEp3M1lDWHJZblpmRENDTjNNN3U1ZmQt?oc=5",
-   "s": "www.pib.gov.in"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Defence",
-   "h": "IAF and Navy Officers Complete Advanced Navigation and Weapon Systems Flying Courses at Air Force Station Begumpet",
-   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeGItLWhiRTN5QkwtbEYtNnhRa18tSFdzOFZWZjVjaDc2U3Z1UV82MnRYVUdGdTB2VzNQUjRudTV3WTZlcU9ISlJzcFN6UDEyb244V1dDdDBGTDlNdEZGNHBxUWlSbHBKQXB4ZUc2YnNqbkNQVm5RWEpVV0FDalB5RndEQks4QkFfSEQtc3J4YzlQSnhTalJsQzRlSFhwU0NqQVBnOEpQM1p1NkhZNGdHRjloTTZFX05PaVlMc3Y2NWttaE9jdXNycHlmbl9XUG9ORGVVSWt0YUZlaWlsVXJzM0NuR3Z4ODA?oc=5",
-   "s": "SSBCrack"
+   "h": "India to Deploy Russian S-400 Air Defence System on Tense Jammu and Kashmir Border Following Major Combat Successes",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQWRaZVhpSzNFeXdsTVVER2RGVURSeXN2QW9BY05TNEJtTGw3STEzYnRDMHJ5U25wZTNneXpUaWlLUjVRcXJEQ0l2czA1Z1d6emRGZXhUeThvSG9uUFB5Tms0Ym9Dbk5IRVhDbWY1TnJ5R0xDblE3Sjg5bjZ4NDV1d2wwd2wwa2xwSTdv?oc=5",
+   "s": "Military Watch Magazine"
   },
   {
    "d": "2026-11-29",
@@ -2009,6 +2646,34 @@
    "h": "Raksha Mantri reviews Passing Out Parade of 151st Course, Autumn Term 2026 at NDA, Khadakwasla",
    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KVGhfR1Q0bUFrakhwZDZXVjJNa2pkWnlEeEtHMldvT1laUmxBeHBvYkRKU08tRXpJZ2FBVERBWHlMZWRzbmgtZGYtVVJjZDEzbjlaOTQ2UXZmN0FxMENSemVrZGF1dzhq?oc=5",
    "s": "www.pib.gov.in"
+  },
+  {
+   "d": "2026-11-29",
+   "c": "Defence",
+   "h": "Raksha Mantri addresses 15th Convocation of Defence Institute of Advanced Technology (DIAT), Pune",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EMDRHb3BfSEpJWVpIajdEQVp4clpreGxIRzIzNGVZQ3F6cWZvdEFCR01KSm9NdG1PdVZXVVd3Q0w0dll2NEpLWDdKeFRPTnhUaEp3M1lDWHJZblpmRENDTjNNN3U1ZmQt?oc=5",
+   "s": "www.pib.gov.in"
+  },
+  {
+   "d": "2026-11-29",
+   "c": "Polity and economy",
+   "h": "‘Congress proposed no alternative’: Stalin rebuffs Rahul, Kharge on delimitation bills",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcjRJM3NsQjFPaUlYZW82WU9CMklEZUFRcEFBdFY0ZE45Z2dKR0JVdGZNaUxQZG9EQ2JpUUFpQ0pUOExYSzdLdFNmRlFxUW5JRWRzX09EWERYRmlCTGN2SGR5WTBLNVRrTEhITUVObE5hZkM4VnlzZlNNY0pnMS1OS1daS21mNXRRejN2LWRTMm16dHp6MXhJZ2hNOC1ZMEV0dUJSMUtLSWFrY001SVdnRHNKNldzeWFzSWhSblFOVDA3MzBfLUJOYl9wQjFvMU1EYnZQWGR4WTBpQ2lQSVJmdklGUHB0Z9IB6wFBVV95cUxQbGVQTlRPU1lJNUpvYU5MY3l1OU45V2VXWnBmbHdBWENWUkhmdGRWLUNWZ1pLazRVUzdXcU9MV3FYRnhtcHFOVjluamd3VzZtMnVVMzNnTldkUWEtNWZlNXdJd29qdERmQmFnTDFyblFSXzk4X2dVZFF1VUdjSV80VXRDNFRaWmVfckNxakdWSmxSSkp5MXljdGZsNmVBbWJTUDVDanV0c2lqNFpjQTVERXMwa2ZINEZmY0JONlhTSjJmSUxLd0VDT1BiRXFGZk1WMGluRHliaXUyd01QXzd2cHk3VmdiV2FaRGp3?oc=5",
+   "s": "The Times of India"
+  },
+  {
+   "d": "2026-11-29",
+   "c": "Environment",
+   "h": "Madhya Pradesh on alert after DRI seizes suspected cheetah skin in Navi Mumbai; state seeks NTCA probe to",
+   "u": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPanhjZm8zVDNFRmEzb3dKM18tY0RNcllvOFpDOEFBdWYzRUxYZnBScUIxU0V0bER3VEQ4NXl3TDBQbjhlOFlnLU5XMzBRMTJ3OEtZTTR0OEhXcUh0aUdINVFIUWkyZlR5dVdFbDdPVjBUN09pQV83Tk9ORlpUR3c4bTVYVHVic0owaW0wSEFtZDdBRThkTGxyblROS3lMOFFIYksyUkNYanhGcHdHRFNLcE82RUJjempRb1FwZE82VUlrV2ZPZ3JUendyQS10T29PSlhKb0xQMU9oTnBmc0VBcWFZTlF0bVpPbEprQ05vaElweVVSdWJuajVoUXdkZ3dKai1iTnl1RVVvc3hyRlZGZ0NBMExOZkhyeUp1TXRtXzhfMWpjTGdvTjNRMXpHd19laUNzeGRMWVAwaGtMUTA3aTRlZURoVUtDdGpuLVNLWUl6REFzWm81a1M4TmFWNDNpc3VudlNpZU44Z2040gHyAkFVX3lxTE1sSTFQREp6cGFrOWJrNDhXeG1IdzR4SmN0QmVIZFRvZ0plMzJaaUo5WEV5OTFRZEQ4bndOaW9sNzRZVGgxR3lBb2EzUDAwQ282cXJ0ejlCN2ZLZHlsVzlrTVJUZE5hWkFGNFZCTFdrSkFBLVVTdm4yMnRqZ3I1TWRES1htQWx1RkU2SnlhT3loSDZ0MFZpb0ZNQ3RoQ0Vxbm11SThsMEJTcUp3X2Z5YXVHQTVmVWFvMkp6OGpqY0F6dXNPZ29maDlPTnlZc2JaVjFaYlVnVjdHeEROZW1qekVhbi1ZNThrd01oQ3RiQzFjNDc5eUJidzBTSG5fWFhmS2JvWFVoUzBWTTVCdXYyUFZjdnZickdpbFRiWENvU0VNUGZXVFlNVW5teUV1ZjFHUkdYZGx0SUJwcmZrNm9pd3RPal9vUmhsS1hQeDNWUzVZMFhoS0NpZy1lcVd6OXVwVWhpTU9RRXVUM2dFbnptaEVmZkE?oc=5",
+   "s": "The Times of India"
+  },
+  {
+   "d": "2026-11-29",
+   "c": "Defence",
+   "h": "IAF and Navy Officers Complete Advanced Navigation and Weapon Systems Flying Courses at Air Force Station Begumpet",
+   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeGItLWhiRTN5QkwtbEYtNnhRa18tSFdzOFZWZjVjaDc2U3Z1UV82MnRYVUdGdTB2VzNQUjRudTV3WTZlcU9ISlJzcFN6UDEyb244V1dDdDBGTDlNdEZGNHBxUWlSbHBKQXB4ZUc2YnNqbkNQVm5RWEpVV0FDalB5RndEQks4QkFfSEQtc3J4YzlQSnhTalJsQzRlSFhwU0NqQVBnOEpQM1p1NkhZNGdHRjloTTZFX05PaVlMc3Y2NWttaE9jdXNycHlmbl9XUG9ORGVVSWt0YUZlaWlsVXJzM0NuR3Z4ODA?oc=5",
+   "s": "SSBCrack"
   },
   {
    "d": "2026-11-29",
@@ -2023,13 +2688,6 @@
    "h": "Military Digest | When Nehru frowned upon invitation for Savarkar to visit NDA",
    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa3dNMkdYVE5jZzY2MnpYS3E4OHRQbmhaRWxSZ2RHNWtkeFlfUlBfZjE5TDk4LTBKV2ZMazVRWERGYjlhRHR1eUtBRUpjVklyV1BIaVdIMHZRM1lMazQ4Wk9KMW44M3JmbGduUFMzTW94d1BHbThYTmM1REdEYzViajZOQjdQUHVnYW0xM1VCaGZHWG9EbXd5VE1CT19pMHJMemVxVS1DQ0RYV1pnZG81M2puR1VzQ2Yz0gG_AUFVX3lxTE5kbmNNWnlBemVyd0tTazRSS2QtMFBQMDZuQjR6V0c3blpHWXlKeXJrR0V5WExPWjd2czVrWkUwajNPUVktMEk4OW1fVWJMakhJajRFa2dSOVJuQjZLZmZUbUpjc1dtX1NBUm9BWEFNaTBYbWsyNm14TnZkM0xCbXBfWmNITzNYMUhFN2NxemV1M0VuaHotUGlyWlplalpnaFRHNG5DOEV1VXZFbDQyN3I2bGYzSi05V01Zem5vVU5j?oc=5",
    "s": "The Indian Express"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Defence",
-   "h": "India to Deploy Russian S-400 Air Defence System on Tense Jammu and Kashmir Border Following Major Combat Successes",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQWRaZVhpSzNFeXdsTVVER2RGVURSeXN2QW9BY05TNEJtTGw3STEzYnRDMHJ5U25wZTNneXpUaWlLUjVRcXJEQ0l2czA1Z1d6emRGZXhUeThvSG9uUFB5Tms0Ym9Dbk5IRVhDbWY1TnJ5R0xDblE3Sjg5bjZ4NDV1d2wwd2wwa2xwSTdv?oc=5",
-   "s": "Military Watch Magazine"
   },
   {
    "d": "2026-11-29",
@@ -2051,13 +2709,6 @@
    "h": "As Trump, Xi and Putin met, India was more than a spectator",
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHFRWTVPRVd5OHJTRGwwNUkxRXdzTnB2dEJjMzl3N1ZoWUNqSnYxZ3VwVk1HcWU1ZnktTkFuVU9hVURCaThkRXlmckRXcUZ2X3lWWnJtc0c3SW1PcFMzQkc5TV80cE0tbjdvQUVJWkkxakE3eGIxMWFvdENBcHF2dGZLMF9nZDRIbzFSTjYzbHFoZnA0UzRkek9MM3BmNjBwN2dz?oc=5",
    "s": "https://www.indiagazette.com/"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Environment",
-   "h": "Madhya Pradesh on alert after DRI seizes suspected cheetah skin in Navi Mumbai; state seeks NTCA probe to",
-   "u": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPanhjZm8zVDNFRmEzb3dKM18tY0RNcllvOFpDOEFBdWYzRUxYZnBScUIxU0V0bER3VEQ4NXl3TDBQbjhlOFlnLU5XMzBRMTJ3OEtZTTR0OEhXcUh0aUdINVFIUWkyZlR5dVdFbDdPVjBUN09pQV83Tk9ORlpUR3c4bTVYVHVic0owaW0wSEFtZDdBRThkTGxyblROS3lMOFFIYksyUkNYanhGcHdHRFNLcE82RUJjempRb1FwZE82VUlrV2ZPZ3JUendyQS10T29PSlhKb0xQMU9oTnBmc0VBcWFZTlF0bVpPbEprQ05vaElweVVSdWJuajVoUXdkZ3dKai1iTnl1RVVvc3hyRlZGZ0NBMExOZkhyeUp1TXRtXzhfMWpjTGdvTjNRMXpHd19laUNzeGRMWVAwaGtMUTA3aTRlZURoVUtDdGpuLVNLWUl6REFzWm81a1M4TmFWNDNpc3VudlNpZU44Z2040gHyAkFVX3lxTE1sSTFQREp6cGFrOWJrNDhXeG1IdzR4SmN0QmVIZFRvZ0plMzJaaUo5WEV5OTFRZEQ4bndOaW9sNzRZVGgxR3lBb2EzUDAwQ282cXJ0ejlCN2ZLZHlsVzlrTVJUZE5hWkFGNFZCTFdrSkFBLVVTdm4yMnRqZ3I1TWRES1htQWx1RkU2SnlhT3loSDZ0MFZpb0ZNQ3RoQ0Vxbm11SThsMEJTcUp3X2Z5YXVHQTVmVWFvMkp6OGpqY0F6dXNPZ29maDlPTnlZc2JaVjFaYlVnVjdHeEROZW1qekVhbi1ZNThrd01oQ3RiQzFjNDc5eUJidzBTSG5fWFhmS2JvWFVoUzBWTTVCdXYyUFZjdnZickdpbFRiWENvU0VNUGZXVFlNVW5teUV1ZjFHUkdYZGx0SUJwcmZrNm9pd3RPal9vUmhsS1hQeDNWUzVZMFhoS0NpZy1lcVd6OXVwVWhpTU9RRXVUM2dFbnptaEVmZkE?oc=5",
-   "s": "The Times of India"
   },
   {
    "d": "2026-11-29",
@@ -2149,657 +2800,6 @@
    "h": "Former civil servants, activists seek 30-day consultation on 132nd Constitution Amendment, Delimitation Bills",
    "u": "https://www.thehindu.com/news/national/former-civil-servants-activists-seek-30-day-consultation-on-132nd-constitution-amendment-delimitation-bills/article71755306.ece",
    "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "Eight minors detained for attacking couple at Mumbai’s Kurla garden",
-   "u": "https://www.thehindu.com/news/national/maharashtra/eight-minors-detained-for-attacking-couple-at-mumbais-kurla-garden/article71757177.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "Bengaluru Police inspect 1,154 spas and massage parlours; 91 notices issued, 11 violations detected",
-   "u": "https://www.thehindu.com/news/cities/bangalore/bengaluru-police-inspect-1154-spas-and-massage-parlours-91-notices-issued-11-violations-detected/article71757160.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "Oocyte racket: Two senior Oasis Fertility executives held, ₹487 crore transactions under scanner",
-   "u": "https://www.thehindu.com/news/national/telangana/oocyte-racket-two-senior-oasis-fertility-executives-held-487-crore-transactions-under-scanner/article71753824.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "NIMHANS to host first international conference on suicide prevention",
-   "u": "https://www.thehindu.com/news/national/karnataka/nimhans-to-host-first-international-conference-on-suicide-prevention/article71754799.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "Keralam govt. issues order reconstituting endosulfan cell",
-   "u": "https://www.thehindu.com/news/national/kerala/keralam-govt-issues-order-reconstituting-endosulfan-cell/article71754926.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "Over 80% of U.P. supports BJP; remaining 20% free to back Congress, SP: Yogi Adityanath",
-   "u": "https://www.thehindu.com/news/national/uttar-pradesh/over-80-of-up-supports-bjp-remaining-20-free-to-back-congress-sp-yogi-adityanath/article71756970.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "For the first time, two women cadets top their streams at NDA",
-   "u": "https://www.thehindu.com/news/national/for-the-first-time-two-women-cadets-top-their-streams-at-nda/article71757057.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "New Bills will expand Presidential electoral college, dilute value of MP-MLA votes",
-   "u": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "Delimitation in India’s strategic periphery: a national security blind spot",
-   "u": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-in-indias-strategic-periphery-a-national-security-blind-spot/article71754170.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "Fish floating feed plant to be set up in Gorakhpur at an investment of ₹250 crore",
-   "u": "https://www.thehindu.com/news/national/uttar-pradesh/fish-floating-feed-plant-to-be-set-up-in-gorakhpur-at-an-investment-of-250-crore/article71756961.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "Denied ticket for Punjab polls, AAP Chamkaur Sahib MLA Charanjit Singh joins SAD",
-   "u": "https://www.thehindu.com/news/national/punjab/denied-ticket-for-punjab-polls-aap-chamkaur-sahib-mla-charanjit-singh-joins-sad/article71757087.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "El Niño and north Tamil Nadu’s agrarian crisis",
-   "u": "https://www.thehindu.com/news/national/tamil-nadu/el-nino-and-north-tamil-nadus-agrarian-crisis/article71755601.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "Drug addiction major challenge to dreams of youth: PM Modi",
-   "u": "https://www.thehindu.com/news/national/140th-episode-of-mann-ki-baat-pm-modi-on-november-29-2026/article71757079.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "Calcutta High Court extends interim protection to TMC MP Abhishek Banerjee till February 26 in six criminal cases",
-   "u": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-extends-interim-protection-to-tmc-mp-abhishek-banerjee-till-february-26-in-six-criminal-cases/article71734029.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "Case filed against Abhishek Banerjee for allegedly publishing fake videos of West Bengal police",
-   "u": "https://www.thehindu.com/news/national/west-bengal/case-filedagainst-abhishek-banerjee-for-allegedlypublishingfake-videos-of-west-bengalpolice/article71756962.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "Polity and economy",
-   "h": "Thirteen killed as speeding SUV rams into heavy vehicle in Jharkhand’s Ramgarh, PM announces ex-gratia",
-   "u": "https://www.thehindu.com/news/national/jharkhand/several-killed-as-suv-rams-into-heavy-vehicle-in-jharkhands-ramgarh/article71756895.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Defence",
-   "h": "Why has India’s Rafale inventory become controversial?",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1obHE1RW5fNndsbGZBV1R1QS1RN2IwclNBOEdyd3NHS3YycHY4d1FEUHVJbVZ5SXNuVkh6OU9Xb2pwNV9NVnMyTzBYN3VZUi1hR3RyQURVaGpnTUlaUjlVZzM1anNhR0Z4RXBQUnZGRGZHRE9JVndWOG9CTQ?oc=5",
-   "s": "DefenceXP"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Defence",
-   "h": "Indian Air Force Holds Air Defence Commanders’ Conclave, Air Chief Marshal Ashutosh Dixit Calls for Enhanced Operational Readiness",
-   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWWdxNmpCVmhPdGVpMUlzZHFfLWlQSENXMnZyQy1LVkgyQVFMRjZTZjdNaWRpQW9XNWFUSHVKdXoxRDIxNjBqakhGTkR2OFRYYnlDLUItWFdERWJZZkxZTWF4VGk3VHk2SjVCU05RLUYzNzczMDd0RUlFRDhVdG1QNmt3bHpOdk9DcmJrZHpJLS1XVEtCTDVJbXZwaGt5bHdIXzB4UWlIOXhEWUNEWFlhZTRWV0pST09jbnc5WnI1TlhrT3V2LWdva2tGYlY1RGpDUS1CTlVMQUZEXy1WNERJbjRoNFFYbWhZQTlpVFZqQ3lVTnhDNTgyb1pR?oc=5",
-   "s": "SSBCrack"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Defence",
-   "h": "“Can You Prove It?” Certifying Machines That Learn",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSTZ6cnpwMkZSM1RvQ0pOM3ZjYmxTWHMyWWswRUhIM2hJZGpPcWo0VmZIQVNSWHVVOHZBZXNXdzB5RlVoOHBQamFVdDE4eTlqTzlFQkp2Yl91elpweXhhbmM5aUZLY0FmN0p6M040UlhFbjVpX0Jtek5oc0JKWFNSNFJSYlhOUQ?oc=5",
-   "s": "Indian Aerospace and Defence Bulletin"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Defence",
-   "h": "Air Chief Marshal Ashutosh Dixit Addresses 65th Aerospace Medicine Conference",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV05mcDhJOEthNFN6TFN2Q1Uzc0x2RVdzbFdDa3RzM3ZjY0hqeXZyUkxFZC1CR2JaS0dRLW1haERabmZ0NlNzTlVkNHZudzBQWVhHaFJtVHVrckdWX2NsUkVFR2hzVjhaMVdURWRWX3h6TzVIbHN0eTd3cWxsZExobDhSVEZlNFgteDN2SVFHa2dHMjFyNUZ0VHVNUXRhaVR3eTZiTVlKRkZJMmVSYkV4SFM3SXAtUQ?oc=5",
-   "s": "SSBCrack"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Defence",
-   "h": "Indian Navy receives final Project 17A frigate Vindhyagiri from GRSE, built in 68 months against 84 for Nilgiri",
-   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQ1ZZYklDVE9iTG5TTzhodmtzSlhLUGdFY211VFhaN0dVRHYycU94WDkxZnQ4T3MydEFSRVNPUk1BTzR3YldJMTZrT2tabE01ZDg5N2pKSjk0ZVZaUHltNlBaWDVMSHlUaEZ3TDlDSUl0YjNYeXZnQ202Q2V2eFBzRUJmeGZYdGNnWi0yNVZPRk1fX0VnSENzR1Z4UnMxTjBnWklfMEM2MldRclpXa3VubjBrX1lCTGFtdlZPZDRqckc2ZWx3aWlNei12Sk11cDM5VlBRenQtdEladS1ybndpNDIxTkl5dw?oc=5",
-   "s": "India Sentinels"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Defence",
-   "h": "396 CARE TAKER OFFICERS PASS OUT FROM NCC OFFICERS TRAINING ACADEMY, KAMPTEE",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JekhZbXFUbXZsMVhFV0U3a21LZ1hrTFdSMjlZTzd6MmxidjhGUXdTR3hYOGhUcDg0MDVGdWZnMmdjVTE3YV91SHJvdW95RVRzTzRRNEZ0U3dWTFYzdlZuUDlXMHdsb0g3ZUU5c3JCS3pvRjZPcjhPMENWM18?oc=5",
-   "s": "www.pib.gov.in"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Defence",
-   "h": "Phase-I of DHTI’s first international capacity-building programme for officers of Fiji’s Ministry of Defence & Veteran Affairs concludes at Suva",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41Q2J6bThORzVRQllpelpEd19lNWNmMDdnYjF3aTI2STZXaTk2NDNnb1dkZjc2ZG9tOXhDSFhOX3I5b1hCUDIzTVhYc1A1VTViZ1U1LW1BTDllMW83TC1mRUl0T0FzV1Za?oc=5",
-   "s": "www.pib.gov.in"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Awards and events",
-   "h": "Olympic medallists, sporting icons, celebrities and global leaders to converge in Jaipur for Game Changers Vision 2026",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQWtpeUpXbG1Fa1A2Um5IelNwM1hNOGp5cG9SeWNSTTI2ZkdHSXZhMTBRbWdzSEJtZDVrS2JLblZaSWZxSmtFeXdTNXVndGVPLWxrNGJNNm9vNTNUZ19HeVRjc3BQa0FONGJOWWstczdLTzlCbVhlUUVQTjdIZjdWcWF3?oc=5",
-   "s": "Khel Now"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "President Murmu clears key procedural step for tabling of revised Delimitation Bill in Parliament",
-   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPa2VkRjZISWhka3B1TVQ4RHJCNHoxRHh6NUdTd2JvZzVKS1VOTzF2LXJEblhmdVY3WUFLM2dRa01vVDItUGhtUnVlNmROT1VubTFNWXpQYkV1ZE1iRmdrMjlJSmN3ZFg3OUdqT0paUE5tWm9xa2tWOEl1NXV5a3l0S1k5MUZlU1FrTEJXNUNpT2g2djkyRFZONnlsM1BuakJqT3dJbGo0RHZQWlRWQjY0bXRDak5DWDU5TGUwNXdUR2lhWndhbjU2aG5OQ0ptNk9JVmpmWWFvUjlxVXIwejNiQnJkTEk0VGUzeFpBSHpEQUpiUU5qdW5vZNIB_gFBVV95cUxOWUNKcUJjbUVnRDdFeTEzdGlnY3ZibUZObjA2aHRvV2VmQkd5SThOT3YyOVBYNVFTcnhGRWV5YmMzaVl3X0lMY1M1ZlRBR193WTJTcjFqcnA1cGRoYzNVLWdGTkFXMEM4b0JMdVVTd2hzdlE1UU05TDNqb0czQ3dpMzJySFdYeWd2VXNva0NCX1BRdlhYMVU0NnBSY0ZvMGNybHYzZTN4S3o2OHpHTC1jRU5QQXE1bE16TGlua0o3ZzhGSW1XenhvTGxqbl8wUEpXaUFVenhwYXo1SndGRW5lUXYxR3VXNDdXYkRGWFhPYUlpdjh1Z0NUXzJrSzBmZw?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "'Delimitation Bill won't pass': Congress MP says opposition will 'unite to defend' Constitution",
-   "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYWFyc0o2SHMxb2V2aEVNWXZQcGNVV3g2SFFidFc4dk9jZlc0S2JkT3UyMThwbnlwR19VWDhsTDg5SEtJNGpUV2ZFTU5nM3ZZUVAxOFRLZFV0MkktZ2RuYnR3OHZoellmMkhRdjRjVjhyb3d3MGViekExZHdSTVhvNTVsbjF2WWdITHZqTmZPWUdEU2dOR2lLWUFpeGJEX3R3bmJPdVBUU0VET2VKbHR4UjBFa2RUTlZRMVk5REhlZkFNcjZYS3Y3SXZxdjlmTkhHLWdqcTNiaG1vdmZKTHpyU29PYW5hX1RfMHJoRTZn0gHzAUFVX3lxTE1JWWwtcV9HV25QSEc1WjRGbndrcE1rdjlZWVUwNFZwQ01XeGlqaU91YzVNN3RBM2QtUEZLUDhXNWF6WlYwZC1rVzcyOEFta1VjZnowMU1iQXBzY3UwX1Vkdm50RFFMak1WbWNyUm1qdllMS3VfVVREMlFaUHlKTEx6ZlhINXBoSGNfbFRHN3U3YURyQTRaeWVkU0VyUC1ic3FsZ2o5Nl9zNzBBUi1RaWd0dk1ic0xPRGZPVmxNS19TMm5fS1d0MVpzeHZkU0hKYmlrVTU1NFhqc1FrTXNvdjdTdVZoZ3psMjVIbHNoWFhPWDFmMA?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "'Shift stance, set aside politics': Kiren Rijiju urges Congress to back Delimitation Bill",
-   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcFNiZzliSDhQQTE3eml5SElmOGhTN2dnNjhGSW9GWWxTM0QzdS1KYnR3SWl1X3hiWjVHTkt0UVlfeUowb0Y3Q0J4SjdmUDRGR3dqeldYVlMxeWcxRHNIMWpIakNYUVEyOVluQXpiNk5LWndCZXl5bUo3NlhCTWlfNDVucUloeXdnWElIam1aX3dBNVUwQlM1M2g0cFZiY0tmY0hjaElJZGgxRy1sZG1QbFRLVk40YzdpU1ZKellVbjhEbUViZURwZWdGamJRelhmVmtWajJYMS11N0luUVVEa1RFeEpSeEZs0gHuAUFVX3lxTE5VRjUzeFAyWFZzODluRU9iem5sdEpEcG02bWVhU0lfUzlwUjVfMUFDMEZmM2dXVkN1NWVuMmp2dGVLdGNWRzlTTzdDQVZRZ0JSbG1GWFIxUmNzd2hXSGJCeUNYYmtBdkduYkhIUDJyN0FBYTdzdmtqSV9ubHJlNjlSSkR3aWJvUTNndGoyTWN5V0NzM0R0SFVwaWxBYWFnVDJjZHBLOUlMMkRKZklHNXRfTjNGOThVeWNSTGFLdjJGQldlcGMxNlhyYUJ1eUdVUmtzSmswWlZkNmlsam16bEVqdG1KY0hzemlfV3pCMkE?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Concerns rise over delimitation bill widening north south gap and gerrymandering - India Today",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbU9GOTRmRHl0QTJtbzZ3VkZfRjFOYW9FUlRzTkVCdTNnOHV1YlVMc3lycDk0dHB5cTcxSGxKRlV1bDR1WkdobUV4eUdCcGZiTU9DXy1nN29HRzgydjIwdUlKYzFoSXI0a1gxMDAtTUtNWXVzdUN2U0RCbWxycjAzS0ZxY2RpM3FicDFOMmxVZ2ZTcDQtVVF4a3NmVVA0Nk5mWmhkWjJ0bWR6OUs4VmNNVl9Va2kyem0ycEduMUtFT01GaGpCeDdEbVNXOWgyS2ZyVUHSAdcBQVVfeXFMUE5JcWhyN1ZvZC1DVFIybUFFSjJiUFhHLXNJTTNHMFhLZzNZb0xrNFZMZ1gxU0VVNjRYUF94WGg2WTF2SG1qb2liVzNIc1puVkVRc3R6X1FUZEJCeUpzTVVmNEpKTC1ZMmZ6WUtRUktDRlJCWXo3VjY4eGpxWmpnbFA1Qzdtbl80b0V3Uk91VXc5Nm1EbC1LN3RPSmF2TzgzTDBUQlM1ZHMxcTZNM2hRWDRkcDhoaGVYaDd0b0xMTWp5ZUw1dmFTcjh3YW13aGRLd0Foc0FCWUk?oc=5",
-   "s": "India Today"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "'No compromise on TN's share of seats': Stalin to chair meeting of DMK MPs ahead of delimitation Bill",
-   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPLVNMVXhEdDlxSHRPbmllcnZ5VWVsajFXdXA4R2FDUDUzUWZHR1FIblVfdlNlcE9ZMkZxekVVVGtDWDhuT0xCTlR1VWNpYm5vakVzMnVHZEl0eENId2txYmM3dkI1aWVrcHRLR0RnczhqX1E0alV4VGt1NE05bW1qUkRLb3FjMm5BQ1EwaGwyWS1CMDZHS0IzSjhwVDRxZzVsZ2RFeEg1OTVGM0NFQ3cybkMxS0dlRmtfYzV3TDFQUDZSUTFNQjRnUlZEQ2NfNlZOS0Zra0gyVEF5NjJPZ05RanY5SHhUcWg2MV9MRWVNSXd5WmFwSy1yWdIB_gFBVV95cUxOT1BQR3ZwR2FPa0RNZzFvaE5hbFV3di1YdjY2c1BYVE9YdE1WOFB4UWdpYWNOaFVjOEFIbjluOWcxcE5UMTB0U0g4Zk1vUnBaVWFHZHJ5cWZEc1NaTHI2dnhjZ2JLX05XeFZCM21WM19XYWFRaC1xVmc5REdjRi1JVkdjaldyaF9uNXhXWS1IS0tidXRoSkhmRkZoMGlvYVpldFVBS01xUVFYOTdXd2lKVDlwdlZxWEtuVjhndkdHeTVuSGR4T01SZXJ3Wldvc3VDenlTU3FURlFQUXR4T3RPSUhOM1JXS1NZUmxRSmVXOUl3dXlYOTZxTllSeTYwUQ?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "'Historic blunder': Congress's Imran Masood warns DMK, NCP over delimitation Bill support",
-   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbXM0bU9XV1NPUVgxQlN5RUQ1VEU3Y3RuSXl0RmV4clZlYzNhcTFTTW1qTkNEVTRQNkZMbWJoeTIzNjM0WjhfcUo3LW5IdFpzWTNDRFc1cWFtaF9Ld3BhYlNZdzJLTnQ1N2QtVkdCd1F0MnV0cDNpRHhsdmw2bDJHYjZLdUZjd21pSDczTXBucU5iYnZfbkxGS1luNWtJZFl3T2U1WkxxTmlfZXFlVUhJYURyXzhSSUZuNDRIY2IxaHJfVVc4SVhYcWJrWDdoNUNTa0dEZ2pRVmMzOUJRZkRXMk5pTFVIb1XSAewBQVVfeXFMT0lnWEsyRzdRMFNrbmpJUzlTOXlIckIyODl5LXIwTkFBM2M5aXJTaFgwajh4WWxVakFGa1RwTFpBTlZURnNjTTJNR25LeHRic0dkdjdoOVZTQ2VldHZXejRkcGtZUmxHOHlSR3JhNERqYlNhYVZGT1BVVGVwM1dYNnZWUEhnMW10TE9XV3Y0T0ZfRjdXbVVtS2otdi0yMHViRkdKSnd3V3ZjbEJfZlpBYTlkNFZkTGNBRVVGRERxajdvVUdxWkdnekNIb3VPZUlvMVNWRHI2WER4djdybTc0RzFpWnlVTzJiNUNaVW4?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Defence",
-   "h": "PM to participate in Closing Ceremony of Birth Centenary Celebrations of Bharat Ratna Dr. Bhupen Hazarika on 29 November",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rLUkzdHhMTDFRUFBVT1pxa0FPczJESzBnTmR2dFpjUThxcWhwSTBvdUJrd2hHd2tTMWQxSEJaSzZndFJZOXVYVklVby02ZG42X0hwMTlMT0NGQ3dpanpOOHpCWjZGZFdhcm5ydlB5b0ZaVnJULU93bzlWY28?oc=5",
-   "s": "pib.gov.in"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Defence",
-   "h": "Union Ministers Smt. Annpurna Devi and Shri Jayant Chaudhary launch NAVYA 2.0 in Haridwar",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NR2NSZTI2ck9tOUl5VG1zdkZoSVo3NFdxOXd0TDNvR28xTGEya3BpY0pLcm5oLUczR29La0pXc1RMS1lLVWpUeE5lYTNERnhFT09PWWM1LW0zZGN2UTlKVzVSWkthdXVDaU5r?oc=5",
-   "s": "www.pib.gov.in"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Science and space",
-   "h": "ISRO invites Indian firms to build Mission ANTARIKSH facility",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdU10eFVHOXMzWU8yNVlmd21NWWJtd3lTcjI3WXNGaUdGTjhIOGFtN1F6bWpIX29zT0ZvMmdEOElzSWpRV1B0WUltYWwyVzBjcVdKVFA5WWFGNU5tMFZneXhuMHNmQUp3MzRFOVhmNVhET1AwUTJ0aTRIemVfdHdTT0NyVVNVazVfQkVyc2ZkM0xRMnhaVk5wTXVuUExuN1AwWUowSC1KZw?oc=5",
-   "s": "Inshorts"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Science and space",
-   "h": "ISRO eyes December-January Gaganyaan launch",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFBxdEZxampqdWRSSDhPLXMwLTNZN0ozQzY5VDFpU19yVHhnUGRDNkc2WVA3ZDJTTFhtSFdfM0ZjQnRLM05jOW5lSnU2X043MzFaWFdlTlBmSVpfYW5nLVoxdUpMODJrSXRPb1F4ZlY5MXdHNUw3YXZpV283NUMyamV4ZFRndC1fNnMtRA?oc=5",
-   "s": "mahamedianews"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Science and space",
-   "h": "Gaganyaan Astronauts Help Engineer India's First Crewed Spacecraft Ahead of 2028 Flight",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeDNId2R1ZmZzcXg4RUFjOHF4QmY0VVBiOU44S09yZURIaE9wdnZ4a3VUNDZnUUpEUXlxX2R6V29IcThVa3JaaXJuc0trTEZoeGpqUGl3WkJjblJKWHNJekY4UzJLTkNFV19rVjdlZ0FSdGV2Q1pURXZwVXgzckhBVnRIZWhIQVN3dTNTU0Z4RjFKN2V3NU95S2ptMHlYYXRINnQ3TjJqTFhJakhacUQ3MWcwalY4a2N3N0JHakxUN1lEQQ?oc=5",
-   "s": "Industry Odisha"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Cabinet Clears Delimitation Bills Lok Sabha Seats to Rise by 50 Womens Reservation Targeted for 2029",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHhXNlY0WmkyRm5Gb0UtRWlyNGJ6TkNHNzVRN3Z5LTgwUGdRbDJQRHVyVTRtbUpBR3dWWHBCUkRpODlsRDFZX0k1Z0hpZ183cW1YXzhqR0FaNXhiMmdqb3ZQYzA5blFsWUM3azhnN1NBazdnNElfNHpxQ1FjaWRTdWVNNDlUSGxVTDRYRlBWdWh4VTZuRVBIalhtV0l1WExzSHBFSXlyOUVWTkE1UXMwLTNRdXRpT09sQzJNWEpENTBqNngyRUlHS0FDcw?oc=5",
-   "s": "LawStreet Journal"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Awards and events",
-   "h": "Chandigarh: PU drops Ratna awards, to confer honorary degrees at convocation",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWDN3ZDRPbWMzYWdpMDEyYVZ4NjBYTUR1MHM3S0VfX1Y0R3JRelhuLWx4LXQ5TzRMX0NHUnNRNGxSaUxzcS1sQThaZ0c4b1NrSTN2VmUwcFhpUmNHVUhjTmpZQU9qWHZGM0RQNzJqQVFvVWt1OWs1V1lrLVBYWlg4bWRPZkpvYjRjN0xOakFqbUlrQ1FqZlZYSlByRktvOFJIZkdJTHM3eThzOWJJTENGNTJqdUJsc21iWkxEZ9IBwAFBVV95cUxPMUdKSFBwcm5VOGlrYXBNVmFza1VCZGdzcngwVDV5TjNjY3RqSEg0REdja2ZneENrMXpmN2JCOEx1aTZUb0szaDJMc0xkbjg1dTU5MTgxUENKaFJYOWFsdVJLd0tia19nX3BCcmh2X2doTTVEQ0diLW9JdlNGNGZlN0N0TFN2ZDVlNXM0RVNoRUNjZEZ1RlAzd09NV0k1NUdFWUx0STEzQmZUTk52VkxocTBteUI5S1d6SHByRE9XcEo?oc=5",
-   "s": "The Tribune"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "International",
-   "h": "India and Philippines could move towards a Comprehensive Strategic Partnership: Ambassador Josel Ignacio",
-   "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQTU3MXhrT01HZm5JcWV3aEx3d0hjWE5ZR1lEZ2tvTUlGYTlmTTV6eTI3bkVEc0tJdl9CVUpqeDB2UnlUZ3VkR0Z6RWxDVWdLcmp0eWtQWGlNdjZ5XzJqTHlIdUFWeERxdXdwMnNVdTA3b0NCOXlzMUpfNkZ0S0dnTU5QV0UtSFUyNEtmX3IwbWp0WDVtNWcwZ3JqNVBWaHp2bXVzOFNMX0hrZE9xdUlkcE9TSGplbjFDOXlQNVZXT2JGV0ZsYWpKaUdvQzZLZ3BsQXZxb1V2NUF5d0NFWjJvZU1ETXZxVHZQVElXeVVXd0VHbVo5REF0Q3hRcHd2Z0Y2TjFGWGctNlDSAY4CQVVfeXFMTTNGUGpWUm8zQWRSMlM3dWN5cDZBdHpiSjBWSjVmUnlBUmdJVTlrd0hnOXljVmZxOEFmTTdIc0NhX2gyN2d5OE5nV3F0OG5RX3JvTHZkQ25xQmtCTXJYbHhydjV2Rkh0QVVjejVNNW1ZZVlpeDRwUGVkaE16al9ERFhta2hpaVpERUl6ME01bGtqQTFpTDVSSkgzY0RsQWxjbC1RbU9wemVPRzFsUlhsRFQ3bXQtc2lpMEdueS1Ockd0WDVjcWJkUjc4TmJ5TFJvd09FVGJvbjFkTVc5N1BxcUhGdUNuNkgtQkRkaTBsY0RJeWVVM0pJWkxjNGhIb25wWEVWTWhadjhJTzdwSmx3?oc=5",
-   "s": "ET Government"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "'Made promise to Nari Shakti': PM Modi pushes for delimitation Bill after Cabinet nod",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOclpqdkNqNkpTUXdtSTdGNkdEcHVOVlhwVS11dXRyNWhKYXhKTzdTN25lQ05tOEZFbVRlNnMzUFE3bnF6VkYyLVhCRDF1X2JSS0pHOUc4SzNvWWU2MzJFZnVZa0ZNeU5zMG51TnVoenlGcDhtQnMtbFg0R05xaDg1cTlscGsySzdRNlVJS3V2RUl1SlotQkRzeGVEaXRPM09PQS1KNllOMVRyRkJwZVVQWm9wWDlranNvbi1YOFZZR1F6NjE3cjd3ZVE0eTFhN3d3WUF5d1o4Z05DMU05MEdTV2VwblnSAeoBQVVfeXFMTU1UOG1oZE1Da2R6YnM1MGNDcE5yeGt5cFM4aW54M0hYeHRFVHFDRlY5a1VVYXRZNmo3YmJCeXp4Yk1mODJxVUtZVkVZcURMYkMtaFBPRTV4NENsbHBuaXhnS19fYk1lRWY2aEhmREUyakJ0MkdTM1E1SERNWi1zXzJWMy1LVkJVaThGeVZiLTJhczdXTUY0RlR1Mk1wMXNVZnNWTG53SVV3UE5BRmp3cFJRVVAzM3hQOUc3a2xpNmx4NlN6UlhsUUtMTnFkYmpWaFJKVVdEMGZjUG5DdzhmMjJld25iMkppWjFB?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "131st vs 132nd Amendment Bills: What has changed in the Centre's fresh delimitation proposal",
-   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNS1NGeC05TXV0ZUN0VUt4cF95SVpnR21pQnY0WlR2dFNRWDNteGR0OE9GSlg0QWl3TVJtd0o2T0c0aTF5Y0QxQV9qRE9tYkxJeTVsQjQ2OGRQeld1Y0ZremtDYkhwOXhlazlCTGxWdHJwV252NTFIQ0czTS1DWFpfZTluQVB0MFFLaXk4Rk9DX29WV2ZMM0VXbm5XbW45QnVGekxNaFBWN3hUU1E4MGVZVHBpTkJRNjdVRHdWcm1zZzBHbUZSZG4xbkMtb0prcU43ODlJTmhqRllEdkxvLVgxbWJwMmNKd2RJbUQydi00VdIB9AFBVV95cUxOOFd5Ni1VZjcxSExzVkdwdC1DRktZRG9Pc1E5NGlyRWZScU9ydS1xWkYzYkVVVTFzd0Z3WXlGU0VVbkVRb21pV0VKOERpQXJ4UnV6MmVFd19uWldxSENZR1FaWXdwTlRRU3Jneno5Sm1mc0tUaXlsUWNrTTM5UkgzWUJGWmF4VzdFZW8yR3FPOHVJYlN5U1VFRm9HZnZFdHppdGxpVlowTG1ob19KakVYN2FtemVEOHI2cnpSWXBMY2Yxc0pCeHp4OHJ1Q202ZU80dUNmMnRBTHIwUUE3bUx2UkxxSWUxY2JQZng2R1FGT1BCWlRq?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Govt lines up 3 new legislations for passage in Special Session of Lok Sabha",
-   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdHNiWnVBVTh5dnA1eXVyd3Q2VGVMRV9sTF9PWTdYdUhQNkZWTEVETVYzdWNOaU51MXQyUnlaWVlYbVl2b2VjV2lKaVBCWEtFWUg4T1JpVUdlNnZmREtxYUt6OFNDb2JkdUlnQWpNdGpVTFNYTkJ2aHhBaEhVaFJnQTIwa1BOeG5YbDk0M3cwQkZWTmwzeTE2MmtfQ0FKWnlXWl8xczdlOGZBckRmajVNMlFZTDdtOWRLb1dncVhVbmZ5QWZ2RXRTMUFnUGtNYjBwNlA2OHpBLWhubVNF0gHiAUFVX3lxTE9BbDdiVkZ3aENKOC1wNG80Q3o1OVZ6NkNHUGxLeEpESjZKVnFtd3NhVG94TmRSczBkLWNqaWNXdUhYa204YWFEWi1rM2Zlc0J2em1NZjNSQUNNNHdWQ3NHejVpRldZc21xLUhXaVZqV3RsaWVMZy11bm5NRlRubHdpQlJoV2ZtZF95S2FvSzNkWVZpR05walBCQlY1M196ZFQweDdXOXZWc2R3eGZFdlg0Q3NqNXMyaWwxODFOaVpVVmZBS2txWk9EbjE4U2I5X2JJemtrSzlXM2RGX2ZQMloxX2c?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "DMK formally backs Centre's delimitation Bill, Stalin calls it 'major victory' for Tamil Nadu",
-   "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcGF6bGpXT21VbEFyN1ZXMTVfUU5RbzRrZjI0Z2xBMGFNcFZ0eE5MM2hTRUl1TDl3MnNnQngwd1JGa2Fqdk0zZnJMeEd3WU5RTjB4SWRkZTE5WUZOeW9zQUlHdUZaTWUxYm53T2RYU3lJai1qTVU0TkMza1RFbjFvQmFVdkxwMFFZdW80QlhIaU0tdVJIMk5FbkJUbXJid1J0YW92RGNVdDBublRQMHhSdEhHalJzeXpNYWZSZnhLbnp3NlQzLXViV0EwQWJHYUxVR0l6dnRWQ3BuZ2xNVGRBaXAyQWxpWFcxM1VnTFJR0gHzAUFVX3lxTE9vZC0zZUt0WFdEaFZvd19aYVZFNXhlQ0NtS2ZObHJSV0JzVGE3VEVuVnpYbDYxblJLODV1c0hZSkhnb01PbGVFOUg1bDlpbmgzU2tlS3NhS1otOVRTaWpXZllZLVNmQy0xLWRqWHlzUGFMQXFMRy1Sck5QMm5RYjhvSnl2cHF1ejY3TFVpSmxmOGI4X184eUJsaTEyWmJvdXNGQ0pld1ZiZUFHblpmclNiYktyaWZaM280UU1lVkJNY0dzaE1tWnJCdTNUZGlBR1FQc3FjMnV3Yk5xNGotTUlFQm41SkVUdHktemxPdXpSZUl6bw?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "'All MPs should support it rising above party lines': Suvendu Adhikari on delimitation Bill",
-   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcnc2LWY5RVo1RkdJQ1BkalZDY0F1WEtIakdtRlQ0N2hqMGZSN2VWcmZnT1NaeU9EQ09IaHQ2dGd2Nk8zRk1ZTEl0eHBuNmNWbnNWem96dEJzWUJESU9mWjBZbGZnZ3NOWUV4LUtrSlBaOGdaRGhydmV3aXlFVU44U1U3SHVtQTV1ZFdoSEdYdE13S3RFN0I3TFM3LW15WE5qMkN1UUczZUxCdFJKU2pPMkVvUGZrOXlQclc3T19QUENIRGZldHpQNk84VUxyVVpTZ0Ywc1JicDF4N283NVd5MzB1OUl0cWZLTUpfNtIB8gFBVV95cUxQWVBEUnVWcmpJWmZCOEpZMEIwbW1IcEEwUjQzNk9VWjdyWlJ3bGhnazRaSEJsaFNyR09GR3pRTXpETExVTDE0OHd5SXM5YWdvcUF0NERrUXI1V3hKMXFvR25CQmE3bzBVSTBPRmF3YktDQ2ZLUTJoaXkyZl9BVkcyMkFydkJyRXRtUlNxZlVPaVRoM1kxaHhZZXNqX2hXOTNzZjRnT3lwbjdLUUEyUTNnaHlMaktrV0xqY0xrejAteURNaDc2VzJPdFI1UEZ5OUxmd284NndMa0poamloeFhPSnlGR2Q5U0dQRWlncXREOE1tUQ?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Environment",
-   "h": "Tamil Nadu - Culture, Arts, Cuisine",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12dHNVbG9yTEp0OW9mQnVoV3FjM3ZXalNiM0MzLU5mMHdRLTJrVm9wcm41MmlaTThiRGZ3MGFaS0Z2MV9LOUpGdVdWdDg0UmJob2QtZm02V2JuWGlhdERTc2s2YWRzUVVP?oc=5",
-   "s": "Britannica"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Defence",
-   "h": "India, Japan Air Chiefs take Tejas sorties during joint air exercise in Jodhpur",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHJnUlhnMTZ4YXI5bW1qZ09YVW5vNHFjYk1YNWE1a1oxdlBaeWxlbVlKMTRJUXQxTENhdk84SkROVTZ5OWNLT3djSE1uYUtMeDh3czVvN2FfNjZidF9NZkkzdU1kTmZ2V1dPODdDNTBwRWU2X1hONUdtd091Ni1sS0h4VmNpcDFORjhqbTljblZLMXY4LXVJSnp0M1NGUS11U0M3MjJibw?oc=5",
-   "s": "News On AIR"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Women are 49% of India, but only 14% of Parliament now",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTC16RmdNSlNDM0Ftd3FaaVFvdzI0MHozanhER1ZjQ09wMFVhR1BLb2FRNWV1VUJ0ZFFsWVhwTVE0Rmd1TFZVd2c2RGI2WERPMlJncEN0QjRWQWpvWlBQMm9kZDI5Zk1PLVFGQW9uUUFGR2VfMnZBTExBRnl1ZW9kcVFGeW5iQ3FfNmlxX2VWOFpHbGQ2RUhfV2JIQVM1a2JFcUhoN3dEUE9MSVE2NHdGT24tcXpQUm03U05j0gHAAUFVX3lxTE55R2RWbGEyTUtDYkFhMEZMSkZPTUdrNnowejdPUEIxOGIzazZUM1Q4dkdDTjJEM3V6dWdxc1dZY1RXajA3S3VzMzJQdDlyUTRMNVNXN01UYlhGZE53NmRXS012a3pMeXJCdU9WbXNTa2lNLThTZ2Y1MWl1cWVmLTJWdzhvZVRVRjlMVHUwMnN1bUEzR1hNTzRRQjdZVlRub29zSjRfWXlhUmhqTWF5VUhCNDNNdWcyVkZTSElySHVORw?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Delimitation Bill: How Numbers Stack Up In Lok Sabha",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGRrNUJPMGgyMkpJNE1kMHVjb0hZdVFaY0ZQNVdWYkVSYjA5UDdCX0hjWVA4N0FlNTN2UTgtcGdnUURvc1lNa0R2Q2tTN0hQbm11NXlEWHk0SGNWRi1TMGNFR1RWcjA4dms3M0hLNTIwLWdmS1hfWUhCQkpBNV9YYzRzZkI1WlFMNzl0Q2RtTk1XbEdLdG1KSGdHdlJ2YjdCS1Br0gGjAUFVX3lxTE0wZGs1Qk8waDIySkk0TWQwdWNvSFl1UVpjRlA1V1ZiRVJiMDlQN0JfSGNZUDg3QWU1M3ZROC1wZ2dRRG9zWU1rRHZDa1M3SFBubXU1eURYeTRIY1ZGLVMwY0VHVFZyMDh2azczSEs1MjAtZ2ZLWF9ZSEJCSkE1X1hjNHNmQjVaUUw3OXRDZG1OTVdsR0t0bUpIZ0d2UnZiN0JLUGs?oc=5",
-   "s": "Rediff.com"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Delimitation Bill Faces Crucial Numbers Test In Upcoming Parliament Special Sitting",
-   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVm9LRHlNbkZEQXFGUmVzT2cyTjEyeHJSX2VmX3h2dk4tN041dGM5WXBMMEVRSEVlZ1ZJUGJMbWNEVnlQSTl1ZTBtWjBONTJGZ0xHVHlRakFCZkJKZ2R1NlNuVS1NRHFmVFREdlhuY1JpSFp6VmVVc1l0ejdsZzhzSDlMVzFnb2NBOG4yRncyNzNwbXMzNjl3Vk94MmpKWDJxeXYzeFg1WERjaTNEOU9lcUROZkMzQ2hNcnI0eXZnNFcwOXdzWk9hSUhya2kwQ0VWeHQ3QWdjbGFzTnhXX3dRU1lzOGQ4eGdrak1McVRyOUVHRm5y0gH6AUFVX3lxTE9zUHlIUjRIcmhpSWwtWlVzVHRDMGoyeUZaelNjSUEtdmRONGplak9DMWJkRVEtX3pleWRKSWNKZzhPMThENFpDeklvOHdiN1pwdUUwV2NyLTVWc1UzS0pzaTNmTV9FRldVMFdNWHVhVF9NYkpELWNsaS16Z3BiRk9uWG9VcDBmWFBQT3prTTR6czBWYzc1Y0trN19DZ3pteXptVnhIbmJqVU1wMDhnZThiTG1VWVdnWVdkdUJtc3E5WkQ2VjUtQ1VoMEhqSnd0NGxCNjZXSXFZZ2dNdXpCSmczVzZiNlFHRTZ2ZGVBRzJXY1ZGX21qcDNUUkE?oc=5",
-   "s": "ETV Bharat"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Union Cabinet releases the draft delimitation bill ahead of the Parliament’s special session. What do the numbers game look like in the house",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMNlUzdzJFV0FvU2c5SDIzQUdwdTdvTmJyQmYySFNkMzc4MWZWLXFSZ3V4c2h6cW5jMHEyTko2cHNKckVkMW1pZHJHZzRueXlBVWZPaERITnJMcXdoMVZLRDlBZ2NRTHZydFNER1FZY3lNNFJCbm80ZWRkLXTSAYoBQVVfeXFMUGZSYThkMUN0WUlBTEg0ZXpYb2xlQXZ0bEZHMmh5c2RncTB6aS1jakVvdjA5YWxabm5tOGZSN1FxTjhVbE1nclg3THBjaEFaY3hXb0FKaERZOFZXcmpJRG01bENrN2FkNDNKLWdzUnJ0R20xa0gzLWNhREpHT0I0NU54NmM4SlZzNzV3?oc=5",
-   "s": "NewsGram"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Defence",
-   "h": "Raksha Mantri interacts with graduating cadets of NDA, Khadakwasla on the eve of Passing Out Parade of 151st Course",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BZVUxSTBUZmVQdXZBWkxkWHVERXdKaEtvZ3ZBZ3A0eVBiOFV4NHV0SVZMZmtOVS1ETmZQelJBVGtFa2J5UE5tTFhGZFZaUWEzemdhZ0U4MTRYVUtrbncxeUpIc1p3XzFlWTBwLWhERmFDRHRMUHNTcDVB?oc=5",
-   "s": "www.pib.gov.in"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Environment",
-   "h": "7 Best Places in India to Watch Migratory Birds This Winter",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc1VId3lEaHV6dzIwOEhHVVdfZ3lWTWgxLWdTS1hSdDRPSVZ2SHIzZWxGZnlta1FiTEtmNjNIZHJ5bGxnQUN6RUw1eDN2cEZ6VEQydXkxZ3h6S1hWbmQ5YWUzOVRnYzFRSnd1ZktrV2hySTZxbnJXT0s2X19KejdEYmRvYUhqSi03YUxWdlhpRXc1Y0JvblpvcV9TUTgxa0FqaVNWNlZXeGo4ZHFNOXhrT9IBvgFBVV95cUxPNzZ2bFhQT0tSNnZhckJlQVBGeTFPVGlQMmxrWVhKc1EtUDIyOGRQZXctQ3B1ZTdaaTlKcTNoUkJVNlZOekpVZXZtZmtPUUF1QlFlVV9RaG83cjNFeVM1OU9xbXE4TFRrVy1ONElkcXRiUDVQdWtldE9fQlFQRGNEX0NhcmVPcGJaN3g5dXh1TDY0eHJCbmQtS3o5ZWx4emp3SGV0U0JFYkdCejFpaXV2aGptSnFJZVJsbnJnVlZR?oc=5",
-   "s": "Outlook Traveller"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "the women's reservation bill passes as the 106th constitutional amendment in 2023 - India Today",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGNUaER1V2FwcERRNF85T190X1c3cDRRa2ZNWkxnUkF6UXNObmE4bXMtV0JFdnl5dlh3ZnM2enhfRVdoaTU5c1RIMmp2M1c0a1ZYZkJwSVNfdjNtR1hvS0lhcnotUHh1R1RNeU1YdVBkRlhGUUVQc3NfcjdtclgwNDh3eTRkVUJnczFFQXBteDI3a2QyQmZQT0MtNDBldzlFeXBoeG1iM3R2UURGWHdsemhJU0c0NjJUQzZ1NkpTWmIwT2gxRmE2ektFV2ZkR2JfT2tuUNIB2gFBVV95cUxNUk5WQ3BXanJvRkRxdlA5amNwM2hXWUY1b051LTNfYmVSQlZGTWhxcGtDX2RGWjc1WEVYSGgza19CT2kxMlVqckhuWXdlOUg4a1NWT29fZEVnbzhwekZrdFZkWC1VRjU3VENjaE5oZTh5LUhxV3k4TGNaUzdmTjV1SWpDREZ1T3ctd0VaM0pULW53STkxZGxMOWV3TEhQeUR2c21zZmpCYlFqVkNqTFVhQ0lxQ002aHJuZnlCaHlsYTB3Q0VRZk1WNzVKUG5IaDMxQy1QbjRRaTE4QQ?oc=5",
-   "s": "India Today"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Supreme Court clears way for Hockey India election on December 5, sets aside Orissa HC orders",
-   "u": "https://www.thehindu.com/news/national/supreme-court-clears-way-for-hockey-india-election-on-december-5-sets-aside-orissa-hc-orders/article71754025.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Palaniswami calls TVK Kallakurichi MLA’s arrest a victory for AIADMK’s sustained agitations",
-   "u": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-calls-tvk-kallakurichi-mlas-arrest-a-victory-for-aiadmks-sustained-agitations/article71753633.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Karnataka to launch ‘Delhi Chalo’ protest if Centre fails to release drought relief: Karnataka CM D.K. Shivakumar",
-   "u": "https://www.thehindu.com/news/national/karnataka/karnataka-to-launch-delhi-chalo-protest-if-centre-fails-to-release-drought-relief-karnataka-cm-dk-shivakumar/article71753746.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Delimitation Bill a bid to reduce political representation of south Indian States: Chennithala",
-   "u": "https://www.thehindu.com/news/national/kerala/delimitation-bill-a-bid-to-reduce-political-representation-of-south-indian-states-chennithala/article71754017.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "AP to set up Skill India International Centre at Rajamahendravaram",
-   "u": "https://www.thehindu.com/news/national/andhra-pradesh/ap-to-set-up-skill-india-international-centre-at-rajamahendravaram/article71751849.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Delimitation Bill LIVE: This Bill is dangerous to democracy, says Kharge; DMK announces support for Centre's proposal",
-   "u": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Thirupparankundram row: 'Deepathoon' lamp lighting likely at 5:00 p.m.; access restricted to select witnesses",
-   "u": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-28-2026/article71753437.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Former High Court judges review arrangements at Thirupparankundram ahead of ‘deepathoon’ lamp lighting",
-   "u": "https://www.thehindu.com/news/national/tamil-nadu/former-high-court-judges-review-arrangements-at-thirupparankundram-ahead-of-deepathoon-lamp-lighting-crpf-takes-over-security/article71753979.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Fresh tension erupts at SRFTI as police removes makeshift stage set up by students",
-   "u": "https://www.thehindu.com/news/cities/kolkata/fresh-tension-erupts-at-srfti-as-police-removes-makeshift-stage-set-up-by-students/article71753767.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Methil Radhakrishnan receives Ezhuthachan Award, Keralam’s highest literary honour",
-   "u": "https://www.thehindu.com/news/national/kerala/methil-radhakrishnan-receives-ezhuthachan-award-keralams-highest-literary-honour/article71753774.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Mission Chakkakompan: Coexistence Collective slams operation to radio-collar problem tusker, demands probe",
-   "u": "https://www.thehindu.com/news/national/kerala/mission-chakkakompan-coexistence-collective-slams-operation-to-radio-collar-problem-tusker-demands-probe/article71753829.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "INDIA bloc leaders meet at Kharge’s residence to discuss joint strategy ahead of Parliament’s special sitting",
-   "u": "https://www.thehindu.com/news/national/parliaments-special-sitting-india-bloc-floor-leaders-deliberate-joint-strategy/article71753841.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Devotees gather at Thirupparankundram foothills under tight security",
-   "u": "https://www.thehindu.com/news/cities/Madurai/devotees-gather-at-thiruparankundram-foothills-under-tight-security/article71753537.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "KCBC panel expresses concern at delay in announcing UDF govt’s liquor policy",
-   "u": "https://www.thehindu.com/news/cities/Kochi/kcbc-panel-expresses-concern-at-delay-in-announcing-udf-govts-liquor-policy/article71753760.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Supreme Court refuses to entertain plea to reduce minimum age for contesting elections",
-   "u": "https://www.thehindu.com/news/national/supreme-court-refuses-to-entertain-plea-to-reduce-minimum-age-for-contesting-elections/article71753945.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "₹7.86 crore fund fraud puts SC/ST welfare spending in Keralam’s Palakkad district under scanner",
-   "u": "https://www.thehindu.com/news/national/kerala/786-crore-fund-fraud-puts-scst-welfare-spending-in-keralams-palakkad-district-under-scanner/article71753543.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "FSSAI finds coliform bacteria in second Bisleri water sample; company seeks review of ‘conflicting’ test results",
-   "u": "https://www.thehindu.com/news/national/india-finds-bacteria-in-second-unsafe-bisleri-water-sample-document-shows/article71753671.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Polling for 30 wards in Patiala, 15 in Baghapurana and seven in Dharamkot underway in Punjab",
-   "u": "https://www.thehindu.com/news/national/punjab/polling-for-30-wards-in-patiala-15-in-baghapurana-and-seven-in-dharamkot-underway-in-punjab/article71753696.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "President Murmu says maritime domain increasingly important in interconnected world",
-   "u": "https://www.thehindu.com/news/national/kerala/president-murmu-says-maritime-domain-increasingly-important-in-interconnected-world/article71753670.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Bhupen Hazarika: The voice that gave philosophy a song",
-   "u": "https://www.thehindu.com/entertainment/music/bhupen-hazarika-the-voice-that-gave-philosophy-a-song/article71753911.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Lok Sabha seat freeze is no longer linked to population stabilisation",
-   "u": "https://www.thehindu.com/news/national/lok-sabha-seat-freeze-is-no-longer-linked-to-population-stabilisation/article71752281.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "DMK MPs’ meeting demands fair delimitation based on 1971 census",
-   "u": "https://www.thehindu.com/news/national/tamil-nadu/dmk-mps-meeting-demands-fair-delimitation-based-on-1971-census/article71753766.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Centre’s delimitation fix steadies Yogi Adityanath’s nerves ahead of polls",
-   "u": "https://www.thehindu.com/news/national/uttar-pradesh/centres-delimitation-fix-steadies-yogi-adityanaths-nerves-ahead-of-polls/article71753568.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "Polity and economy",
-   "h": "Thirupparankundram row: Palaniswami condemns TVK-led govt. over Supreme Court’s remarks",
-   "u": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-row-palaniswami-condemns-tvk-led-govt-over-supreme-courts-remarks/article71753623.ece",
-   "s": "The Hindu"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Defence",
-   "h": "Institute of Aerospace Medicine Hosts 65th ISAM Annual Conference in Bengaluru",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGVEcXRSYTc4VUZpTlBqUk1Rc0R5MU4yMjk4WmhNXzcweGlCYXBQRG9TeGowSGFVYkZfbmVBemRJUWZTQWZzTmtXVGNhY0VtZ1VaNWZQc0NVLVF0S01BYUhXaFZUU0VNTXI1WmZ5SzExcklBdmlIWmJrSU1xU21nZGc2MDZUZkQ1SVI5Nnc4LUg4YnJTRkZKMm9KNW5pTDgxdXgzN1hkWQ?oc=5",
-   "s": "DD News"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Defence",
-   "h": "India's fifth S-400 to be deployed facing Pakistan border by February: Report",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXRTT2l0U1RraDc5WDJmcG8tZmZ4cmxBcl84TXRGZ29tNXhSTkhZNWhYVlVSTG1Ga05tMjIxVWV0ZXZILTJaOGxhRm5NYWNNbFdqZHJKbU1qNGVwbXdQR2RmdndsQ0tMWXhfZlRTU1UzQ2g0S1hZZ2JlTmVIZ05KVUNzSmpseVJlUFl6UmZFaDJMWmNxOXNOeDVEd0k5MmxwOGs5dHQ0YUtTdUVhX3JxeGN0a2RsbkNnbTRrZVBVQWFCMVgz0gHKAUFVX3lxTFBCLWdpWk9hMEhRSzhvd1c5VVBSVjRaWklxdXRobzBvT2FMdEFjeEhQSEhVZEo4QWRFWXRBMUhnbV9LZUtQNjNhOUtfU3M2WDNzc3NWRVpjYklsdGtwUTFiSDdNMUJYamZteVgyVG1lTTFWZTlJMl94ZnFIa3dBMUg1UzhHcjZ4WlNYM2VrSFBzVGItVUtzN3dVSGM2S0o1TWxHQ1dLWk94Y0pVbVZtNmo0enpXSHJ1ZG1ad21LMGFlc1BLSW52b2lMZ3c?oc=5",
-   "s": "The Week"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Defence",
-   "h": "India to Deploy Fifth S-400 Air Defence System Along Pakistan Border by February 2027",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkVNLWl4OWFyeUIwWVQtNkVNb2ZWUGF4eFFGNndNOTRrRGVUU1QzRS1VSmhuQzlhUlR5NmhGenduT1VSZnpaRmNXbkQtSWQ4YlNhc2s2aUt2THhLSkRWSllnQWtxQW5ndHJGajdnemo0Y1Rfamc2RnhlNW9JQjJYc2ZRS3RtVFJfbDZueG5TR0ZCVjhfY1NNZlQ5eEpfT1NDaU1tWDRrRGtIajh6MHpkeGVoczRuTWlVN3NuX0YwMXY?oc=5",
-   "s": "SSBCrack"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Defence",
-   "h": "India Takes Defence Export Ambitions Global, Showcases Indigenous Military Platforms to Journalists from 32 Countries",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONWh1d2ZHSWpKX2hhdzBkMGpaZENMX24ySFVHNUpoeXptZUdDeklVc2dGQ1pQUHFTZjB6TjBXWU92SkphRUhpU010SUxFMkp1Vl9XVndOYThYNGRuMHJZVzA0ODktSWRzVVF1bEc3NnNGZ3BDOEI5UE5rUlROUzdqcDRUZXNnNHExS2RkZVl4TlpNS201UGpYeEVyZ1lCR0RXY1JLcHY5Unl6SmVldVp0cTZUelpITzBJeGdjREpiZWFCOWFUQmo4Zm9MeFNrR0Mzdk9lM1pWa2M?oc=5",
-   "s": "Bharat Shakti"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Defence",
-   "h": "India's post-Sindoor outreach gets bigger: 33 foreign defence journalists get rare access to military...",
-   "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxONnJNTzVyYUNwVFNISTJhRzlyVm4yM3d0b3lUT1hEcjRON21nVmZsZjM2elBFMmROOFhQZE1hVUVOUGVGWWdnX3FqZjJfcWh1bGx6eGVweHNUbkw0UWZtT2VMWE9pdFpMb05MbDdjeG9kcDRkTnRkTV9yYjRfZnN0RHZBVzhQRFFNNDJGVFZ2N0lhMUVtWU9aSDJZS1RhMTFfTzZ4UUsyeVllRjUtOVdLemFoNmVVUE96QS1TMTRfcTdMVktXem5UZGVteEo3dmg2YUdsRlVQRmFNa05Wd0hPN2RnQkpiQjMweWZlTXZndlAwTHgwdWpIZXpvZ1lNZXZXUnd2MXZFVmJFTFlsd3k0d2R5MkF1ZFhicFlCSdIBogJBVV95cUxQV2g2ZlpWenhUdnJYWHZJbE5LdThILXhMLUhvaDhDMkM1UW1hdDZhSjNXb1Vsd2JZclhncllQaDJzdU5jOGhPckoxSzAyOFRpdVFHZUhfd1M1RlY2TmktcERhWDZoOHpTM3h4R0xtd0p2UDJZeFY1ZlV0RXROMVNFZ0FSS0RCM0ZEZm9Wdzhsc2lhdkIxX2d6RXpSOWdqUEVUcE5LR05RV1ZSRjJkTnlneHRBYUE4ZjlybzZJS1R4aGtiSUZ1VDI0aFFEbURtdXFTV29JM1dfRkdQRUwySUFJYTB6amRXZ01DeXl6cU9PTUFnTENkSkxJT3VKZk5jaFczVzQ4MnlfY0RDeG9JWmF0cWd6YmZLTURabm9XNDJBVWxpZw?oc=5",
-   "s": "Moneycontrol.com"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Defence",
-   "h": "Vice-President Shri C. P. Radhakrishnan to inaugurate the fifth edition of Kashi Tamil Sangamam 5.0",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVC1POFQyR09MU0dBUFpja2JoQUx0cDI1bTNiZFAxZV94R2hZSVAwaDMzeVNlckhxaUFMR0JyWndtUW1kOGNOd0JFMkRtRHdRdmJ0R3lXZXJNbzc3SVlsUFlLaVRiMkxJazZQcjZqSHVOcTJJNUxGeVJaR01nSHp4VmtB?oc=5",
-   "s": "www.pib.gov.in"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Awards and events",
-   "h": "Rohit Sharma | Life, Cricket, Career, Records, Awards, & Facts",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xd0dFWWhDMjMwN211dmNCZXdFWENaWjc5ZXUxcm8xSUs0cWozNEoxRHJlZ0hiOHN1YlBmSjNtdDY3NlhLUEE4VUR6Ny14ZHVOLWlsa2RfVGpUQnlZd0E?oc=5",
-   "s": "Britannica"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Polity and economy",
-   "h": "Union Cabinet approves key amendments to the Constitution Amendment Bill on delimitation and women's reservation ahead of special Parliament session - India Today",
-   "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWW9jeS1qd3hYQjZ1LUktMTFJS3pMX01udExVNjNJWFFad3FoS2IwaDdiSXg4bjZJbEZfWnZpRERkUmdrWkpmWnd3VlI1blJfN1JtV2lqdTBVb3FULVl5bFlGQVZsSmJ3XzhGQktlTUhXby0zZDBzeXFtYkNNMEZLend5WUlmbVZCTGJ5R3dxX1E3bEhBYWJyaTczU2s3X1BnTl83WFdtMnVWcGZudzQ5UVhqTGlwVUVmVHhBQVNFQUVQTlhIeERHMUU2MzQ4NnM0X2Zrb1JCWXlVaDg4eDR6QldlWTNaTjduaUdKODVEbGR3X00wamfSAfsBQVVfeXFMTVB1MVVTZmJYV2tRMDhnMTFmeV9aT1ByVmpZaGZ4ckpuenJmaEhMbm9JdEp4NmtfMjNyLVRCNGdBVEdvVVFvVjVfcy1PeHM5aHIzaGJLS1lfM3YzdVdyOEp6UUJQYnhhNXQ5OFlHN3FRNUJVRG5iQ0N0UVczSWxpRTVHT0hoQk8zZEhPbm5DQVNmeVhmbmE1TjhWNHE2aWxVY1h0N056V3EtWTgyWTNMVlVOak52VFRETFZPNGJUNURNRmpwZDJTYXZyekZWS0tDLU1LU3ZIX2VKNGxiZHl6eWI3Sms0WnJWcF9vSUFrdW5RdTNqdVhBZTk0aWs?oc=5",
-   "s": "India Today"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Polity and economy",
-   "h": "Cabinet clears 50% increase in Lok Sabha seats across states, ceiling to remain till 2051: Sources",
-   "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWVEtSXphalJjaVhoYzRVcUUtOWFsc05Ca05HRWxPWUNEYWVQNUs5dk5ORG9iM1BXVy1JQklrU1pkSzZJenVveFFvQjlsMDVJakRfRWhDVmFRT3lqdzFYSVljNTZLOXBLXzFUaXhKLW9lQXZSMTNQZ3RtdUtaN0UzemFibmpIWWU4SUxLWG9KTWgxS1VSTFd6WnJOTGI2TXp1TjdCenMydHRHOVhCLV94emFXNUNGWnFDTDczcEp0M1R3d3FXZFRNRUhvWVVRVlhhZzdqNVduS0VHOVA2eDhZNlkwZDZPUDlfZTltZjItLVRVVkNPWWfSAfsBQVVfeXFMUHp3cFhLU3NDdkxVUGFBMWp6RzZsdDN4ZlY0WHctS2QxV1ZyZ0gySFdkTVVOWHp1Q2xfcUhuaWJjYnZmSTE4N1pVSlZmR08tWXdkQVB1ZXhxQU5Pcjg1R0tJODhyVll5eVVUbThYdkdBUkF1YUg2SGJJNHRzazYtR1dmMmlUbkpMdzhVODV3SGJZT1lFMS1HOGpZOWpYeWlEZjRMLXZnaEhEVEp2U05JczFVd3E5WFdCYmI0Vl8wWFBFeHV6WUVNS19QcG1qMXhxY1ZnYm9Sd3Z2dFA4cGVGNGxkSWpRV1N5NTZvbXZPejVET3laeWpBaWZmWk0?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Polity and economy",
-   "h": "Delimitation Bill: DMK U-Turn Sparks Fury - India Today",
-   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcUUzV3dJMlFYR2o2U2E2NUc4LWI3Nkd5YlNIODZRUm9hT1M3NzNHWElaOW1zMVVQWnZ2THktTnBFbVd4VWhWV3dlM0RheDhsempJNUlLLTFkN0ItUWtUcmFmQTFLWm1SV1haX0I1VTMyN1Jqdmtqa1JMU3dIUEwtSWJfLTh2YTJVR1RSeFJBOWZ3aDV2TGFCS1NNaGJzUTFvUDJ1ZnpFemIxUTZ2UTREOWJlUlloS1JjdGNZcGMtRmhGc0lTZjQ5aGlqbEJhb0FhaGhJRkMxb1pDSUlZMUFnM0VEcEpzVzhZX3RYcjFZd2xGTmtydldxNjB1VnHSAYICQVVfeXFMTTA2LS02QVpuTG1DeWE3cFFKM2JwdlBmQUNFQVd5eWtSSk9rWXBEZEVlcWt0VkptU1RTTldqckRua0kzOWhNNmlSa3gzUXJ5ejlyNUtNSmpSTDJ0NlhjcVhjNTJoTDZPcFdlMDUyMlUwT2Y2SGxRSTBUSjBqX08tOW93YUNJejhYTzAyMndCa3ZJQzNHS1ptMEtnODBfcGNwckQ1YXFUbV8tS0FKS1ZCaFFYT0l2cUpDUnpUZ2Q2M1NLbGRrdkZvSF90eloybHU5VzFoX2NHVHBFTTNNeVRaU2NyTk1zaVRkZFZKT0R4ekQ2cUpaNFB0NnNkQ1FTVkc2VXB3?oc=5",
-   "s": "India Today"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Polity and economy",
-   "h": "Union Cabinet approves bill amending seat delimitation and women's reservation with uniform Lok Sabha seat increase - India Today",
-   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQeTZYYWMyZXAzLVpwc2F0amhHNndWcnJ4WXkwYTZYcktGZlJiYzduLWhGYlF5M0FabEhickdtaWY5M2FmalozWEx1cGlDLXRtc1lhWUFYcGZMMGs1LVVDUUtxQWJsYmhNX0NmazJ0bWFRaURXdXg4cXJCNklnc3lKRzZxX3JfbTJlcklqVjM5VkQzLU9YaWNwOWlBLXFteTBfdXVWRWNWbERydzR6ZW9UUzExSjk4Q0pCU0RaUlI3VkpKUFRsTG5zaURWdkg3UkhoS05DbDJIQ2ZaYmpTYjg1cjZfZGJ1aVJQRGduenJjbkR0bVVs0gH6AUFVX3lxTE1TbW1NYlJsZjFPT3BPUEJKLW5lV01mTV9xY2t4VnlvSTAzSlE3dlRyT2ttVm5wbS12c25TemktbWRaMko5NjFxOFFvRzBBOGhob0dRb040cVdreTZXS01RLTRSLWxQSU04cmhFVXltSmxHenNxQ3pSTDRmakd4dUZxOUI1d0pxYUZnbk9pUnptSUs5V241U0NJdzlTT1N5RnR4X3NBNXlNM0JVc2F5ZUtpQ1N4X3pXSHU1VVpCUVJGOVFrSnRfMmFtRFF0MVVxRV9ueC0tYWVwNkZFN0dlaXdydWNIT25tbmN5UmpTeVlYTXV4N1ZvMlJZekE?oc=5",
-   "s": "India Today"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Polity and economy",
-   "h": "Cabinet clears bills to raise 50% Lok Sabha seats across states, freeze delimitation till 2051",
-   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaDBubjRtZjZoRjdncC1BamZ2ZkF6VzZkbllDSkx3dFh3aWtaZ3RWNzN4SDRZRVZCdThVVDU4eE9zcVVBUFBQaHFZMGhZLVoxeTVaRm5qN1V6bTZpZU83MHd5RVJfdVJjaWFVSTBXaUM2OVg4V2ZCUGZ0ckFIRDZCU2x2bjItNkRfbUxqa0tOcGcyc1Fna0dnMlFMazZLNGxnMF84aFd0LWVWVW5PQjNqTVNkN0xnSE1PalZ5Y0VodlhsU2plYkEtNTZFZjZBUDZmcVBBbmFORGtLeXgyc1otX1FBbmpCbWJSUWZheENjVjVTd9IB9wFBVV95cUxPMmZsS01tYjUzX2V2SUVid0JDcFJkaEVvV2VTQXM1bkFucDk0VGxfSExzU1dqdVhGUU5kdXFvTEdCY2ZQMVloS2VrS1R3eXZXWlpJd1RlUGRPRzdDMjhfSmZLdFV1R0ItdHVsVEpsdHlraVFTamNFNHVLTzNsSUtZeWhJN0Z3Y3FGcFBPelh2Q05jUXJTemlaNXFaR3RZSlFWMGhDcVpWVzFGRmFzLVkyaDBxeWFKNVc5SGZaaHpDUlFiZDYyVDJOdG5aSlpldGVqY0hfX1kwZkhVQ2o2ejZOZldoS0VDY29NZ1JueWFGc1FiRHNDelJr?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Polity and economy",
-   "h": "Union Cabinet approves constitutional amendments on delimitation and women's reservation ahead of Parliament session - India Today",
-   "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSDZzR2N6YkNOdFNlNWx5bDFlXzZyb3FUai1Ea0JYdTdHcFR2Ni1lcW05Y3ZickdGbC1HR0h4TmhrZlpNd0p0NTNuWEtXU2FXU2FRZTNKM2NZY0M0SEk2MF9WY0l4cU4yUGVUb3hlUUcyeEZvN05JNXhZLVRyaVJISDZZRkZiTGlIVWprTTFLaHNudGNaY2NtMERINndUem5PVUQtZW1yUGRRbTI0T3VfWkt0U0w2eTJveFlVYXE1S0luYmtnSkZzYlJEaFJlc0JHYzZBN2lXZTAtNVFrcGJrdGEtT2JybnplTW1XdXdVUGxvaWs3am94azFhZmh1SzhZbjhhWjJBeDRMWnVu0gGSAkFVX3lxTFBLbzYyZUhrZ1lnNzJSZF9KV1ZsOWJpZUl1THUtTHJVXzZuLVdaS2dJbXRLSmRIaUJHSGhNZWx6WmNQSS1pcmZsOHdpTFFFMl9ObW9uMjNZRXYxb2xYR3FORnVCWG5EYWVNM05ocXptNlg2MUVPX0sxWWk1TGpyQXNMWWpOMnNsRU1pQWMwTkYxdFJlUVFJdzhMOXUzd0pQMFJ0MEwxUDE0VFRKc3Q4V3FLWXlpU0x6Q19HLUxwYWFSX3N3SzVwNE5iVzRXVnJOUDdUazlqQWgxUkEwcDhXa0w0LVR1c2lUSFNlN2Y3QUYxSzVneWxMUzJFZG41MldDU2ZWLWR0cWotcm5EMHZPbjhOZkE?oc=5",
-   "s": "India Today"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Polity and economy",
-   "h": "Parliament special session: Delimitation, women's quota, SIR row - what’s on the cards",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVnpwTkxwc04zLWJuUkxibWZOWGFiMjJpNkFGY1RfNTlhak93VDViUHJyNThjMWpkUVRCTklvckUxNTFUMGtJX0w5WVN3RFdhOWZkSXFRZEd3eW5KS3plb1ZwRkhMdklQZEhxX2hFZmJvbDFGLWVHa3FjNVBpQzdQSVlZNldzR29hX2pscGMwOHYxVjlLd24ydUdjSmtQdnR2THVYdGRneDRyTmFOSEpxZWZYcnJqNWVPUGFnRzNwYzJHNzdSOU9BbFdDMkVyMDRXZXdpSUFUSGFtcjBiQ1M0edIB5gFBVV95cUxOcEVzbXY3TWtjTkVkaTNxRkIzbnRYeHByTEhPYlJOU1o1Sm1MUlExT3FmSFFHRU1hejM1UXlYbkJhcGtnczlIU1hLeUk1RDJFNXhtT2MyRGY1OTVxWWVvLTlYSnVDTzBJZnBuNE9HSm5BT3VpWDhMRDFTRVJMb1JHdDVSbGJoS0JDeGhBSGt1ektZUWRxSVN5WkNGcjZlS2l4VFQ5d0I1SzFDd1JYZjFNWEhCYkRBQUgtWGdiRlhFcGZpWkRueFg5cHZRYkIwb2tKcnU1SVJ6NW5TenhyOFhvbG0xbmpYQQ?oc=5",
-   "s": "The Times of India"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Polity and economy",
-   "h": "Senior journalist and advocate discuss Supreme Court's role in Tirupparankundram Karthigai Deepam dispute - India Today",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU1Q4bkhNLVdwZTVIVktIdkduOWVZODdzWGNpTDNMVGZpU2gwSUNPVW1IV095V0tlTjBSUHVIT0t6SU4tbjFtM0NuSjlZemJoRjJCNGJ3LWJpSHdmcFo0VnRIYjYxZERhUWpOSm41ZjF5U3A2LUJHTDFqRjlWWW5RcUVweWJ6eTlqMFV1T0szMDgySzJHTlJJQkdYVldscWIzdDhWVlc5bjAzcjg2Y1NKRW85TnRHWVg1UWdrQUROclY2bnNnU1JMQ2tGdkJySi01QXo4Zkx4VF8tcEQwMDA3d01B0gHnAUFVX3lxTFBMMHN4aFJicjNOa1pLOUtDN0dmY2hINzVSTjBmR0s5OXg1eWswanZvQzlMa09uc2luYVJkU1FVRHZ4YmxDZGpaeUZuVnVZRzdoSmY1U1dadnVPMWt1VDM2a3BnUGZ0aS1FVWtfUVZzU2RnclMyRGM0NTFBTlJWOGEya2RJZ3Q2b0hDenZIMElUM29kV0o5V29uMGJCOWlXNEUyOWhtVmVYUEZCb3g1MEhwQjVrd2V4akQ3cVh1QnZONmxwaElfNS1tbUI4Q1U5cUFnQ3V4aTA5V2p1dzlrS2dsa2JUcHdKdw?oc=5",
-   "s": "India Today"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Polity and economy",
-   "h": "50% increase in Lok Sabha seats, 25-year freeze: Govt's big delimitation push",
-   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTDNtMFdqR2VOQ3VKVEljVDNBbmRuUG1uanFFQjAwalBJU1NZUkNLZW53bmpkak9nREEzdFNwQXo0Z3NNeXdNOGVWZVJIZ1VSNnVGdUdUeEo4dUpWMlVJQ2RRQUVmZGdVT0gtdzExWGY1MWlhR3JVV0lwVGVBZUpEbjV5ZmN5SHlYWHd1YjZfQmhnMTRhM1FWaVdaN2M1MDZscWdnTWJZNWlMX0NqQ2g1bnJ6Vm1WX1loYmhPWndMY1NiajU1ZVUzb0JtZEFaUFh3Nk9sdkJxWFEyMFlYMkNzMENTR0Y5RXFQ0gHuAUFVX3lxTE5hYWhza1E5UU1RLUM1R0M1V3E3WUNJSzNsQjBDYjlVUDk1V3BFRmZNNlJ5b3hsbFN3QVVDYV9ENjdvalhmbExKTHl3d1k0b3dWS3FVVDhKUVZ4THoteVVUaWZlckhFbTNaRGQ1bVJxOWtxYWlkTWdNZHBVZ1I1Q1RvYlRPZkJDZXAtN2N2a3J5NEtmWl9XS1Bfc2QxNWNMeUtLdHVVWUlNbUlEUWJmUE02dVh4S0dJRlI2S1h0aFd4R3IwRXgzakZlR0ZHOHU1cFplcXFpamlOVGlhb2QzTmh4dlUyejVrWmlPSklrcWc?oc=5",
-   "s": "India Today"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "Polity and economy",
-   "h": "Supreme Court approves lighting of Karthigai Deepam lamp at Tirupparankundram - India Today",
-   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdkFKU0p0emVkY1pVQnhvMWJ4OE9zVVBOX0VVMGc2b2NzYmxyT3cwZ3dJME1GSWZVMW1YZDdvT1J5NFh2OThlN3Y1bEZDWW0tMm5wQ3ltSzFucXBJWHQyWTRRMDNTMGNUR01SdVBZaTlBT0dhVjcxS2RmZEk2QjBkWnpxRzhDQmFVazBFYVFMM25pMVRoSnAzZ0xJdEZDcS1ibFJqMV8wQ25jVFR2czBDdlpIOUcwT0xVR0RyNE4tRmFzY1FQeW1RTVd4a3hibTUtQWEySWUwQlJVVWw50gHiAUFVX3lxTE14N215dTlxTzJXSjRYQVAyM1Z4TkNNVmNzZDNqR1dRZkk3cVlaNzh3OWEwaTVuZ25JaFlaU21DY3liMmtUUkFqQ3F1YS1jT0loM1RkMEJDekZuY3ZBWmsxR3JFMnZObnZRbmo5d3B3bzJ0NnhYV2xoZ3RDSWM1cTgyWTRZeUhuX0dXN2IxM0N1ZzNTM2YtSnUweEtlQUUyUmJIZVBPeUpjOG5tNlJ6azI4aEo3RmQ2cmMwc2hKMXJLa0NVTjNqS3hSMXBYbFVQRVlxcXBNek9Sd2dWZXFwTm9ROHc?oc=5",
-   "s": "India Today"
   }
  ]
 }
