@@ -1,1 +1,1471 @@
-[]
+[
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Synonym of 'candid' is",
+  "o": [
+   "Frank",
+   "Secretive",
+   "Rude",
+   "Shy"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Synonym of 'diligent' is",
+  "o": [
+   "Lazy",
+   "Hard-working",
+   "Careless",
+   "Clever"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Synonym of 'obsolete' is",
+  "o": [
+   "Modern",
+   "Outdated",
+   "Useful",
+   "Rare"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Synonym of 'meticulous' is",
+  "o": [
+   "Careless",
+   "Careful",
+   "Quick",
+   "Noisy"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Synonym of 'eminent' is",
+  "o": [
+   "Unknown",
+   "Distinguished",
+   "Temporary",
+   "Imminent"
+  ],
+  "a": 1,
+  "e": "Eminent = famous and respected; imminent = about to happen"
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Synonym of 'feeble' is",
+  "o": [
+   "Strong",
+   "Weak",
+   "Angry",
+   "Bright"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Synonym of 'vigilant' is",
+  "o": [
+   "Watchful",
+   "Sleepy",
+   "Violent",
+   "Careless"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Antonym of 'transparent' is",
+  "o": [
+   "Clear",
+   "Opaque",
+   "Thin",
+   "Glassy"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Antonym of 'humble' is",
+  "o": [
+   "Modest",
+   "Arrogant",
+   "Polite",
+   "Simple"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Antonym of 'expand' is",
+  "o": [
+   "Enlarge",
+   "Contract",
+   "Extend",
+   "Spread"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Antonym of 'victory' is",
+  "o": [
+   "Triumph",
+   "Defeat",
+   "Success",
+   "Win"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Antonym of 'scarce' is",
+  "o": [
+   "Rare",
+   "Abundant",
+   "Limited",
+   "Few"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Antonym of 'temporary' is",
+  "o": [
+   "Brief",
+   "Permanent",
+   "Short",
+   "Passing"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "One word for 'a person who cannot read or write' is",
+  "o": [
+   "Illegible",
+   "Illiterate",
+   "Ignorant",
+   "Innocent"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "One word for 'a person who travels on foot' is",
+  "o": [
+   "Pedestrian",
+   "Passenger",
+   "Patron",
+   "Pilgrim"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "One word for 'government by the people' is",
+  "o": [
+   "Monarchy",
+   "Democracy",
+   "Autocracy",
+   "Oligarchy"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "One word for 'a speech made without preparation' is",
+  "o": [
+   "Extempore",
+   "Rehearsed",
+   "Verbatim",
+   "Monologue"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "One word for 'a person who looks on the bright side' is",
+  "o": [
+   "Pessimist",
+   "Optimist",
+   "Realist",
+   "Fatalist"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "One word for 'a place where birds are kept' is",
+  "o": [
+   "Apiary",
+   "Aviary",
+   "Aquarium",
+   "Kennel"
+  ],
+  "a": 1,
+  "e": "Apiary is for bees"
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "'To bite the bullet' means",
+  "o": [
+   "To eat quickly",
+   "To face something difficult bravely",
+   "To get injured",
+   "To speak rudely"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "'Once in a blue moon' means",
+  "o": [
+   "Every month",
+   "Very rarely",
+   "At night",
+   "Often"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "'To burn the midnight oil' means",
+  "o": [
+   "To waste money",
+   "To work or study late into the night",
+   "To cause a fire",
+   "To sleep early"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "'To let the cat out of the bag' means",
+  "o": [
+   "To free an animal",
+   "To reveal a secret",
+   "To make a mess",
+   "To run away"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "'A blessing in disguise' means",
+  "o": [
+   "A hidden enemy",
+   "Something good that first seemed bad",
+   "A secret gift",
+   "A false friend"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "'To hit the nail on the head' means",
+  "o": [
+   "To hurt oneself",
+   "To say exactly the right thing",
+   "To work hard",
+   "To be angry"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Which word is spelt correctly?",
+  "o": [
+   "Accommodate",
+   "Acommodate",
+   "Accomodate",
+   "Acomodate"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Vocabulary",
+  "q": "Pick the correctly spelt word",
+  "o": [
+   "Definately",
+   "Definitely",
+   "Definitly",
+   "Defenitely"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Grammar",
+  "q": "Neither the captain nor the players ___ ready.",
+  "o": [
+   "was",
+   "were",
+   "is",
+   "has"
+  ],
+  "a": 1,
+  "e": "With neither...nor the verb agrees with the nearer subject (players)"
+ },
+ {
+  "s": "English",
+  "u": "Grammar",
+  "q": "The cadets have been training ___ 6 a.m.",
+  "o": [
+   "for",
+   "since",
+   "from",
+   "by"
+  ],
+  "a": 1,
+  "e": "Since for a point of time, for for a period"
+ },
+ {
+  "s": "English",
+  "u": "Grammar",
+  "q": "If I ___ you, I would accept the offer.",
+  "o": [
+   "am",
+   "was",
+   "were",
+   "be"
+  ],
+  "a": 2,
+  "e": "Subjunctive: If I were"
+ },
+ {
+  "s": "English",
+  "u": "Grammar",
+  "q": "Spot the error: 'Each of the boys have done his homework.'",
+  "o": [
+   "Each of",
+   "the boys",
+   "have done",
+   "his homework"
+  ],
+  "a": 2,
+  "e": "Each takes a singular verb: has done"
+ },
+ {
+  "s": "English",
+  "u": "Grammar",
+  "q": "Spot the error: 'He is senior than me by two years.'",
+  "o": [
+   "He is",
+   "senior than",
+   "me by",
+   "two years"
+  ],
+  "a": 1,
+  "e": "Senior, junior, superior take 'to', not 'than'"
+ },
+ {
+  "s": "English",
+  "u": "Grammar",
+  "q": "Spot the error: 'I look forward to meet you.'",
+  "o": [
+   "I look",
+   "forward to",
+   "meet you",
+   "No error"
+  ],
+  "a": 2,
+  "e": "Look forward to + -ing: meeting"
+ },
+ {
+  "s": "English",
+  "u": "Grammar",
+  "q": "The train had left before we ___ the station.",
+  "o": [
+   "reach",
+   "reached",
+   "had reached",
+   "will reach"
+  ],
+  "a": 1,
+  "e": "Earlier action in past perfect, later action in simple past"
+ },
+ {
+  "s": "English",
+  "u": "Grammar",
+  "q": "Passive of 'They are building a bridge.' is",
+  "o": [
+   "A bridge is built by them.",
+   "A bridge is being built by them.",
+   "A bridge was being built by them.",
+   "A bridge has been built by them."
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Grammar",
+  "q": "Indirect speech of: He said, \"I am tired.\"",
+  "o": [
+   "He said that I am tired.",
+   "He said that he was tired.",
+   "He said that he is tired.",
+   "He told that he was tired."
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Grammar",
+  "q": "The sun ___ in the east.",
+  "o": [
+   "rise",
+   "rises",
+   "rose",
+   "is rising"
+  ],
+  "a": 1,
+  "e": "Universal truth: simple present"
+ },
+ {
+  "s": "English",
+  "u": "Grammar",
+  "q": "He is the ___ of the two brothers.",
+  "o": [
+   "elder",
+   "eldest",
+   "older than",
+   "most old"
+  ],
+  "a": 0,
+  "e": "Comparative degree when comparing two"
+ },
+ {
+  "s": "English",
+  "u": "Sentence ordering",
+  "q": "Arrange: P: the parade  Q: at dawn  R: the cadets  S: began",
+  "o": [
+   "RSPQ",
+   "PRSQ",
+   "QRSP",
+   "RPSQ"
+  ],
+  "a": 0,
+  "e": "The cadets began the parade at dawn"
+ },
+ {
+  "s": "English",
+  "u": "Sentence ordering",
+  "q": "Arrange: P: who  Q: the boy  R: won the race  S: is my cousin",
+  "o": [
+   "QPRS",
+   "QRPS",
+   "PQRS",
+   "SQPR"
+  ],
+  "a": 0,
+  "e": "The boy who won the race is my cousin"
+ },
+ {
+  "s": "English",
+  "u": "Sentence ordering",
+  "q": "Arrange: P: to serve  Q: joined the army  R: the nation  S: he",
+  "o": [
+   "SQPR",
+   "QPSR",
+   "RSPQ",
+   "PSQR"
+  ],
+  "a": 0,
+  "e": "He joined the army to serve the nation"
+ },
+ {
+  "s": "English",
+  "u": "Comprehension",
+  "q": "Read: 'Discipline is the bridge between goals and accomplishment. A cadet who rises early, keeps his kit in order and finishes each task on time builds habits that carry him through hardship.' The passage describes discipline as",
+  "o": [
+   "A bridge between goals and accomplishment",
+   "A barrier to success",
+   "A punishment for cadets",
+   "A hardship to avoid"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Comprehension",
+  "q": "Read: 'Discipline is the bridge between goals and accomplishment. A cadet who rises early, keeps his kit in order and finishes each task on time builds habits that carry him through hardship.' Which habit is NOT mentioned?",
+  "o": [
+   "Rising early",
+   "Keeping kit in order",
+   "Finishing tasks on time",
+   "Reading newspapers"
+  ],
+  "a": 3,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Comprehension",
+  "q": "Read: 'The Himalayas act as a wall that blocks the cold winds from Central Asia and forces the monsoon clouds to shed their rain over the plains of north India.' According to the passage, the Himalayas",
+  "o": [
+   "Block cold winds and make the monsoon rain fall over the plains",
+   "Bring cold winds into India",
+   "Stop the monsoon from reaching India",
+   "Create deserts in north India"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "English",
+  "u": "Comprehension",
+  "q": "Read: 'The Himalayas act as a wall that blocks the cold winds from Central Asia and forces the monsoon clouds to shed their rain over the plains of north India.' The word 'shed' in the passage means",
+  "o": [
+   "Store",
+   "Release",
+   "Hide",
+   "Absorb"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Physics",
+  "u": "Units",
+  "q": "SI unit of momentum is",
+  "o": [
+   "kg m/s",
+   "kg m/s²",
+   "N/m",
+   "J s"
+  ],
+  "a": 0,
+  "e": "p = mv"
+ },
+ {
+  "s": "Physics",
+  "u": "Mechanics",
+  "q": "Acceleration due to gravity at Earth's surface is about",
+  "o": [
+   "9.8 m/s²",
+   "1.6 m/s²",
+   "98 m/s²",
+   "6.67 m/s²"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "Physics",
+  "u": "Mechanics",
+  "q": "A body moving in a circle at constant speed has",
+  "o": [
+   "Zero acceleration",
+   "Acceleration towards the centre",
+   "Acceleration along the tangent",
+   "Constant velocity"
+  ],
+  "a": 1,
+  "e": "Centripetal acceleration v²/r"
+ },
+ {
+  "s": "Physics",
+  "u": "Mechanics",
+  "q": "Rocket propulsion is based on Newton's",
+  "o": [
+   "First law",
+   "Second law",
+   "Third law",
+   "Law of gravitation"
+  ],
+  "a": 2,
+  "e": ""
+ },
+ {
+  "s": "Physics",
+  "u": "Units",
+  "q": "SI unit of electric charge is",
+  "o": [
+   "Ampere",
+   "Coulomb",
+   "Volt",
+   "Ohm"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Physics",
+  "u": "Electricity",
+  "q": "Resistors of 2 Ω and 3 Ω in series give a total of",
+  "o": [
+   "1.2 Ω",
+   "5 Ω",
+   "6 Ω",
+   "1 Ω"
+  ],
+  "a": 1,
+  "e": "Series: R = R1 + R2"
+ },
+ {
+  "s": "Physics",
+  "u": "Electricity",
+  "q": "Two 6 Ω resistors in parallel give a total of",
+  "o": [
+   "12 Ω",
+   "3 Ω",
+   "6 Ω",
+   "36 Ω"
+  ],
+  "a": 1,
+  "e": "1/R = 1/6 + 1/6, so R = 3 Ω"
+ },
+ {
+  "s": "Physics",
+  "u": "Electricity",
+  "q": "An electric fuse works on the ___ effect of current.",
+  "o": [
+   "Magnetic",
+   "Heating",
+   "Chemical",
+   "Lighting"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Physics",
+  "u": "Optics",
+  "q": "Splitting of white light into its colours is called",
+  "o": [
+   "Reflection",
+   "Dispersion",
+   "Diffraction",
+   "Polarisation"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Physics",
+  "u": "Optics",
+  "q": "A convex lens of focal length 0.5 m has a power of",
+  "o": [
+   "+0.5 D",
+   "+2 D",
+   "-2 D",
+   "+5 D"
+  ],
+  "a": 1,
+  "e": "P = 1/f (in metres) = 1/0.5 = +2 D"
+ },
+ {
+  "s": "Physics",
+  "u": "Optics",
+  "q": "Twinkling of stars is due to",
+  "o": [
+   "Reflection",
+   "Atmospheric refraction",
+   "Dispersion",
+   "Total internal reflection"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Physics",
+  "u": "Heat and sound",
+  "q": "Speed of sound in air at room temperature is about",
+  "o": [
+   "34 m/s",
+   "343 m/s",
+   "3430 m/s",
+   "3 x 10^8 m/s"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Physics",
+  "u": "Heat and sound",
+  "q": "Audible frequency range of the human ear is about",
+  "o": [
+   "2 Hz to 2 kHz",
+   "20 Hz to 20 kHz",
+   "200 Hz to 200 kHz",
+   "20 kHz to 200 kHz"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Physics",
+  "u": "Heat and sound",
+  "q": "0 °C on the Kelvin scale is about",
+  "o": [
+   "0 K",
+   "100 K",
+   "273 K",
+   "373 K"
+  ],
+  "a": 2,
+  "e": "K = °C + 273.15"
+ },
+ {
+  "s": "Chemistry",
+  "u": "Periodic table",
+  "q": "Chemical symbol of sodium is",
+  "o": [
+   "S",
+   "So",
+   "Na",
+   "Sd"
+  ],
+  "a": 2,
+  "e": "From Latin natrium"
+ },
+ {
+  "s": "Chemistry",
+  "u": "Everyday chemistry",
+  "q": "Gas known as 'laughing gas' is",
+  "o": [
+   "Nitrous oxide",
+   "Nitric oxide",
+   "Nitrogen dioxide",
+   "Ammonia"
+  ],
+  "a": 0,
+  "e": "N2O"
+ },
+ {
+  "s": "Chemistry",
+  "u": "Acids, bases, salts",
+  "q": "Vinegar contains",
+  "o": [
+   "Citric acid",
+   "Acetic acid",
+   "Lactic acid",
+   "Tartaric acid"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Chemistry",
+  "u": "Acids, bases, salts",
+  "q": "An acid turns blue litmus",
+  "o": [
+   "Red",
+   "Green",
+   "Yellow",
+   "Colourless"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "Chemistry",
+  "u": "Everyday chemistry",
+  "q": "Chemical formula of quicklime is",
+  "o": [
+   "CaCO3",
+   "CaO",
+   "Ca(OH)2",
+   "CaSO4"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Chemistry",
+  "u": "Periodic table",
+  "q": "Elements in the same group of the periodic table have the same number of",
+  "o": [
+   "Protons",
+   "Valence electrons",
+   "Neutrons",
+   "Shells"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Chemistry",
+  "u": "Everyday chemistry",
+  "q": "Plaster of Paris is chemically",
+  "o": [
+   "Calcium sulphate hemihydrate",
+   "Calcium carbonate",
+   "Calcium oxide",
+   "Sodium sulphate"
+  ],
+  "a": 0,
+  "e": "CaSO4·½H2O"
+ },
+ {
+  "s": "Biology",
+  "u": "Human body",
+  "q": "Normal resting heart rate of an adult is about",
+  "o": [
+   "30 beats/min",
+   "72 beats/min",
+   "150 beats/min",
+   "200 beats/min"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Biology",
+  "u": "Nutrition and diseases",
+  "q": "Night blindness is caused by deficiency of vitamin",
+  "o": [
+   "A",
+   "B1",
+   "C",
+   "D"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "Biology",
+  "u": "Nutrition and diseases",
+  "q": "Malaria is spread by the female",
+  "o": [
+   "Culex mosquito",
+   "Anopheles mosquito",
+   "Aedes mosquito",
+   "Housefly"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Biology",
+  "u": "Human body",
+  "q": "Functional unit of the kidney is the",
+  "o": [
+   "Neuron",
+   "Nephron",
+   "Alveolus",
+   "Villus"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Biology",
+  "u": "Plants and cells",
+  "q": "Green pigment in plants that traps sunlight is",
+  "o": [
+   "Haemoglobin",
+   "Chlorophyll",
+   "Melanin",
+   "Carotene"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Biology",
+  "u": "Human body",
+  "q": "Number of bones in an adult human body is",
+  "o": [
+   "206",
+   "208",
+   "212",
+   "300"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "Geography",
+  "u": "India physical",
+  "q": "The Palk Strait separates India from",
+  "o": [
+   "Sri Lanka",
+   "Maldives",
+   "Myanmar",
+   "Bangladesh"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "Geography",
+  "u": "India physical",
+  "q": "Southernmost point of India is",
+  "o": [
+   "Kanyakumari",
+   "Indira Point",
+   "Rameswaram",
+   "Port Blair"
+  ],
+  "a": 1,
+  "e": "Indira Point, Great Nicobar; Kanyakumari is the mainland tip"
+ },
+ {
+  "s": "Geography",
+  "u": "India physical",
+  "q": "River known as the 'Sorrow of Bihar' is the",
+  "o": [
+   "Ganga",
+   "Kosi",
+   "Son",
+   "Gandak"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Geography",
+  "u": "India physical",
+  "q": "The Western Ghats are also called the",
+  "o": [
+   "Sahyadri",
+   "Aravalli",
+   "Vindhya",
+   "Satpura"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "Geography",
+  "u": "India physical",
+  "q": "Oldest fold mountain range in India is the",
+  "o": [
+   "Himalayas",
+   "Aravalli",
+   "Vindhya",
+   "Western Ghats"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Geography",
+  "u": "India physical",
+  "q": "River Narmada flows into the",
+  "o": [
+   "Bay of Bengal",
+   "Arabian Sea",
+   "Chilika Lake",
+   "Gulf of Mannar"
+  ],
+  "a": 1,
+  "e": "Through the Gulf of Khambhat"
+ },
+ {
+  "s": "Geography",
+  "u": "World physical",
+  "q": "Largest continent by area is",
+  "o": [
+   "Africa",
+   "Asia",
+   "North America",
+   "Europe"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Geography",
+  "u": "World physical",
+  "q": "The Equator does NOT pass through",
+  "o": [
+   "Brazil",
+   "Kenya",
+   "Indonesia",
+   "India"
+  ],
+  "a": 3,
+  "e": ""
+ },
+ {
+  "s": "Geography",
+  "u": "World physical",
+  "q": "Highest mountain peak in the world is",
+  "o": [
+   "K2",
+   "Mount Everest",
+   "Kangchenjunga",
+   "Makalu"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Geography",
+  "u": "World physical",
+  "q": "Line that roughly follows the 180° meridian is the",
+  "o": [
+   "Prime Meridian",
+   "International Date Line",
+   "Tropic of Capricorn",
+   "Equator"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Geography",
+  "u": "World physical",
+  "q": "Layer of the atmosphere closest to Earth's surface is the",
+  "o": [
+   "Stratosphere",
+   "Troposphere",
+   "Mesosphere",
+   "Thermosphere"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Geography",
+  "u": "Economic geography",
+  "q": "Largest tea-producing state of India is",
+  "o": [
+   "Kerala",
+   "Assam",
+   "West Bengal",
+   "Tamil Nadu"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Geography",
+  "u": "Economic geography",
+  "q": "Laterite soil is rich in",
+  "o": [
+   "Iron and aluminium",
+   "Nitrogen and humus",
+   "Calcium",
+   "Sodium"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "Geography",
+  "u": "Economic geography",
+  "q": "Jharia in Jharkhand is famous for",
+  "o": [
+   "Iron ore",
+   "Coal",
+   "Mica",
+   "Copper"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "History",
+  "u": "World history",
+  "q": "The French Revolution began in",
+  "o": [
+   "1689",
+   "1776",
+   "1789",
+   "1815"
+  ],
+  "a": 2,
+  "e": ""
+ },
+ {
+  "s": "History",
+  "u": "World history",
+  "q": "The American Declaration of Independence was adopted in",
+  "o": [
+   "1776",
+   "1789",
+   "1781",
+   "1801"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "History",
+  "u": "World history",
+  "q": "The First World War began in",
+  "o": [
+   "1905",
+   "1914",
+   "1918",
+   "1939"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "History",
+  "u": "World history",
+  "q": "The Bolsheviks came to power in the Russian Revolution of",
+  "o": [
+   "1899",
+   "1917",
+   "1929",
+   "1945"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "History",
+  "u": "World history",
+  "q": "The United Nations was founded in",
+  "o": [
+   "1919",
+   "1939",
+   "1945",
+   "1950"
+  ],
+  "a": 2,
+  "e": ""
+ },
+ {
+  "s": "History",
+  "u": "World history",
+  "q": "The Second World War ended in",
+  "o": [
+   "1918",
+   "1939",
+   "1945",
+   "1950"
+  ],
+  "a": 2,
+  "e": ""
+ },
+ {
+  "s": "History",
+  "u": "Medieval India",
+  "q": "Construction of the Qutub Minar was started by",
+  "o": [
+   "Iltutmish",
+   "Qutb-ud-din Aibak",
+   "Alauddin Khilji",
+   "Balban"
+  ],
+  "a": 1,
+  "e": "Completed by Iltutmish"
+ },
+ {
+  "s": "History",
+  "u": "Medieval India",
+  "q": "The Battle of Haldighati (1576) was fought between Akbar's forces and",
+  "o": [
+   "Maharana Pratap",
+   "Shivaji",
+   "Prithviraj Chauhan",
+   "Hemu"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "History",
+  "u": "Freedom movement",
+  "q": "'Swaraj is my birthright and I shall have it' was said by",
+  "o": [
+   "Gandhi",
+   "Bal Gangadhar Tilak",
+   "Lala Lajpat Rai",
+   "Gokhale"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "Polity",
+  "u": "Constitution",
+  "q": "The Preamble describes India as a",
+  "o": [
+   "Sovereign Socialist Secular Democratic Republic",
+   "Federal Democratic Union",
+   "Socialist Monarchy",
+   "Secular Federal State"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "Polity",
+  "u": "Rights and duties",
+  "q": "Right to Constitutional Remedies is under Article",
+  "o": [
+   "19",
+   "21",
+   "32",
+   "356"
+  ],
+  "a": 2,
+  "e": ""
+ },
+ {
+  "s": "Polity",
+  "u": "Constitution",
+  "q": "The Chief Justice of India is appointed by the",
+  "o": [
+   "Prime Minister",
+   "President",
+   "Parliament",
+   "Law Minister"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Defence",
+  "q": "The National Defence Academy is located at",
+  "o": [
+   "Dehradun",
+   "Khadakwasla, Pune",
+   "Ezhimala",
+   "Dundigal"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Defence",
+  "q": "The Indian Military Academy is located at",
+  "o": [
+   "Dehradun",
+   "Khadakwasla",
+   "Chennai",
+   "Hyderabad"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Defence",
+  "q": "India's highest wartime gallantry award is the",
+  "o": [
+   "Ashoka Chakra",
+   "Param Vir Chakra",
+   "Maha Vir Chakra",
+   "Kirti Chakra"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Defence",
+  "q": "India's highest peacetime gallantry award is the",
+  "o": [
+   "Ashoka Chakra",
+   "Param Vir Chakra",
+   "Vir Chakra",
+   "Shaurya Chakra"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Defence",
+  "q": "Supreme Commander of the Indian Armed Forces is the",
+  "o": [
+   "Prime Minister",
+   "Defence Minister",
+   "President",
+   "Chief of Defence Staff"
+  ],
+  "a": 2,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Defence",
+  "q": "Indian Army Day is observed on",
+  "o": [
+   "15 January",
+   "26 January",
+   "8 October",
+   "4 December"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Defence",
+  "q": "Indian Navy Day is observed on",
+  "o": [
+   "15 January",
+   "4 December",
+   "8 October",
+   "1 April"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Defence",
+  "q": "Indian Air Force Day is observed on",
+  "o": [
+   "8 October",
+   "4 December",
+   "15 August",
+   "26 January"
+  ],
+  "a": 0,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Defence",
+  "q": "INS Vikrant, commissioned in 2022, is India's first indigenously built",
+  "o": [
+   "Submarine",
+   "Aircraft carrier",
+   "Destroyer",
+   "Frigate"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Defence",
+  "q": "BrahMos supersonic cruise missile was developed jointly by India and",
+  "o": [
+   "France",
+   "Russia",
+   "Israel",
+   "USA"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Science and space",
+  "q": "Chandrayaan-3 landed in August 2023 near the Moon's",
+  "o": [
+   "North pole",
+   "South pole",
+   "Equator",
+   "Far-side centre"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Science and space",
+  "q": "Aditya-L1 is India's mission to study the",
+  "o": [
+   "Moon",
+   "Sun",
+   "Mars",
+   "Venus"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Science and space",
+  "q": "Headquarters of ISRO is in",
+  "o": [
+   "Sriharikota",
+   "Bengaluru",
+   "Thiruvananthapuram",
+   "Ahmedabad"
+  ],
+  "a": 1,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "Environment",
+  "q": "The Paris Agreement on climate change was adopted in",
+  "o": [
+   "1997",
+   "2009",
+   "2015",
+   "2021"
+  ],
+  "a": 2,
+  "e": ""
+ },
+ {
+  "s": "CurrentAffairs",
+  "u": "International",
+  "q": "Headquarters of the United Nations is in",
+  "o": [
+   "Geneva",
+   "New York",
+   "Paris",
+   "Vienna"
+  ],
+  "a": 1,
+  "e": ""
+ }
+]

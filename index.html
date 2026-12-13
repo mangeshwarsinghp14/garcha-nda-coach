@@ -346,7 +346,7 @@ function buildGAT(total){const st=allStatic();const eng=shuffle(st.filter(q=>q.s
  const needEng=Math.round(total/3),needGK=total-needEng;const out=eng.slice(0,needEng);const short=[];if(eng.length<needEng)short.push(`English ${eng.length} of ${needEng}`);
  const gkq=[];let have=0;for(const g in GKW){const need=Math.round(needGK*GKW[g]/100);const pool=shuffle(gk.filter(q=>gkGroup(q)===g));gkq.push(...pool.slice(0,need));have+=Math.min(pool.length,need);if(pool.length<need)short.push(`${g} ${pool.length} of ${need}`)}
  return{qs:out.concat(gkq),short}}
-P.tests=()=>{const hist=S.tests.slice(-10).reverse();return `<div class="card"><h2>Tests</h2><p class="mut">Marking follows the real exam: Maths 2.5 marks, GAT 4 marks, one third deducted per wrong answer. A skipped question scores zero. Timer auto-submits.</p>
+P.tests=()=>{const hist=S.tests.slice(-10).reverse();return `<div class="card"><h2>Tests</h2><p class="mut">Marking follows the real exam: Maths 2.5 marks, GAT 4 marks, one third deducted per wrong answer. A skipped question scores zero. Timer auto-submits.</p>${(()=>{const g=buildGAT(150);const n=allStatic().length;return g.short.length?`<p class="mut">GAT question bank: ${n} questions. The full monthly paper is short by: ${esc(g.short.join(", "))}.</p>`:`<p class="mut">GAT question bank: ${n} questions. Enough for a full 150-question monthly paper.</p>`})()}
  <div class="grid">
  <div class="card"><h3>Weekly Maths</h3>30 questions · 45 min<br><button class="p" data-t="wm">Start</button></div>
  <div class="card"><h3>Weekly GAT</h3>40 questions · 45 min<br><button class="p" data-t="wg">Start</button></div>

@@ -19,6 +19,11 @@ NDA written-exam prep app: syllabus tracker, verified shortcuts, daily recall, w
 - `data/questions.json` is the shared extra question bank. Add questions there (format below) and everyone gets them on next open.
 - After changing `index.html`, bump `VERSION` in `sw.js` so phones pick up the new version.
 
+## Version 2 (branch garcha-best-v1)
+- `data/questions.json` now holds 113 checked questions (English 45, Physics 14, Geography 14, History and Polity 12, Chemistry 7, Biology 6, evergreen defence and general-awareness 15). With the 77 built-in questions the bank has 190, enough for a full 150-question monthly GAT paper with no shortfall. Before this, the monthly paper ran with only 77 questions.
+- The Tests page shows the bank size and says whether a full paper is ready.
+- Version 1 stays on `main` untouched.
+
 Question format: `[{"s":"Physics","u":"Units","q":"...","o":["A","B","C","D"],"a":1,"e":"explanation"}]` where `a` is the index (0-3) of the right option.
 
 ## Limits
